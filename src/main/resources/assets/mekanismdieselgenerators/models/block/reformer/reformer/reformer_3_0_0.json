@@ -1,0 +1,102 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/reformer/reformer",
+  "particle": "mekanismdieselgenerators:block/reformer/reformer",
+  "c": "mekanismdieselgenerators:block/construction/controller_process_side"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      13.28125,
+      8.03125,
+      13.78125,
+      8.46875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.84375,
+      9.03125,
+      14.34375,
+      9.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#c"
+    },
+    "west": {
+     "uv": [
+      15.0,
+      9.59375,
+      15.03125,
+      10.09375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.09375,
+      9.59375,
+      15.125,
+      10.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.78125,
+      13.5,
+      8.28125,
+      13.53125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.34375,
+      13.5,
+      8.84375,
+      13.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

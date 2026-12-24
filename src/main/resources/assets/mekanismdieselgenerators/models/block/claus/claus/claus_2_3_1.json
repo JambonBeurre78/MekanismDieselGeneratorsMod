@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/claus/claus",
+  "particle": "mekanismdieselgenerators:block/claus/claus"
+ },
+ "elements": [
+  {
+   "name": "thermal_3a",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    8,
+    1,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.78125,
+      4.625,
+      5.03125,
+      4.65625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      6.84375,
+      4.625,
+      7.09375,
+      4.65625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.71875,
+      4.75,
+      7.09375,
+      4.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.375,
+      2.46875,
+      11.625,
+      2.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

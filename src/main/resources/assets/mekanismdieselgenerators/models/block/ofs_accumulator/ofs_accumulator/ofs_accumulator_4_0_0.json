@@ -1,0 +1,77 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_accumulator/ofs_accumulator",
+  "particle": "mekanismdieselgenerators:block/ofs_accumulator/ofs_accumulator"
+ },
+ "elements": [
+  {
+   "name": "cheeka",
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    14,
+    12,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.84375,
+      2.625,
+      10.28125,
+      3.0
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      10.34375,
+      2.625,
+      10.78125,
+      3.0
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      11.84375,
+      2.625,
+      11.90625,
+      3.0
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.96875,
+      2.625,
+      12.03125,
+      3.0
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.09375,
+      3.9375,
+      8.53125,
+      4.0
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.59375,
+      3.9375,
+      9.03125,
+      4.0
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

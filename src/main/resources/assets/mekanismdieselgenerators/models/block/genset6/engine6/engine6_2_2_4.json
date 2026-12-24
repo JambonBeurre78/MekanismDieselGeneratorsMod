@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset6/engine6",
+  "particle": "mekanismdieselgenerators:block/genset6/engine6"
+ },
+ "elements": [
+  {
+   "name": "flywheel_housing",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    8,
+    6,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      3.6875,
+      5.1875,
+      4.1875,
+      5.5625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.9375,
+      5.1875,
+      6.9375,
+      5.5625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.0625,
+      5.6875,
+      9.5625,
+      6.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

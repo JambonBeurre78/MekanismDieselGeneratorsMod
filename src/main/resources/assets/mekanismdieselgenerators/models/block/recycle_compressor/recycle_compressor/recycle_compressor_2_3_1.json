@@ -1,0 +1,122 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor",
+  "particle": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor"
+ },
+ "elements": [
+  {
+   "name": "barrel_0",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.71875,
+      0.21875,
+      11.21875,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_1a",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      13.03125,
+      0.21875,
+      13.53125,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_2a",
+   "from": [
+    0,
+    10,
+    0
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      15.03125,
+      0.21875,
+      15.53125,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_3a",
+   "from": [
+    1,
+    13,
+    0
+   ],
+   "to": [
+    15,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.96875,
+      5.96875,
+      2.46875,
+      6.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.53125,
+      5.96875,
+      5.03125,
+      6.0625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.84375,
+      2.78125,
+      1.28125,
+      3.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

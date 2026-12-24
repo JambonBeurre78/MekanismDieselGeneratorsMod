@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment",
+  "particle": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment"
+ },
+ "elements": [
+  {
+   "name": "sf0_shell_b",
+   "from": [
+    0,
+    0,
+    11
+   ],
+   "to": [
+    16,
+    9,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.1875,
+      0.03125,
+      12.6875,
+      0.3125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.3125,
+      8.0,
+      6.8125,
+      8.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "sf0_head_c",
+   "from": [
+    0,
+    8,
+    15
+   ],
+   "to": [
+    8,
+    12,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.90625,
+      12.375,
+      11.15625,
+      12.5
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.84375,
+      12.375,
+      3.875,
+      12.5
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.0,
+      12.375,
+      5.03125,
+      12.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.78125,
+      8.0,
+      8.03125,
+      8.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

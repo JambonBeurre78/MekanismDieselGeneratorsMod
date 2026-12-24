@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.51562,
+      1.01562,
+      0.76562,
+      1.26562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.04688,
+      0.51562,
+      3.29688,
+      0.76562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "hotwell",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.14062,
+      5.48438,
+      2.39062,
+      5.67188
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cond_neck",
+   "from": [
+    1,
+    6,
+    12
+   ],
+   "to": [
+    15,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.82812,
+      6.45312,
+      12.89062,
+      6.60938
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.92188,
+      6.45312,
+      12.98438,
+      6.60938
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      12.64062,
+      7.71875,
+      12.85938,
+      7.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

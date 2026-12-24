@@ -1,0 +1,143 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "suction_hp",
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    12,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.65625,
+      11.28125,
+      5.03125,
+      11.34375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.84375,
+      11.28125,
+      6.96875,
+      11.34375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.15625,
+      11.65625,
+      13.53125,
+      11.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "header",
+   "from": [
+    0,
+    10,
+    9
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.9375,
+      12.0,
+      13.4375,
+      12.15625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.21875,
+      9.46875,
+      1.71875,
+      9.6875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.0,
+      9.6875,
+      4.5,
+      9.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "return",
+   "from": [
+    4,
+    2,
+    14
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.0,
+      12.875,
+      6.375,
+      13.0
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.21875,
+      13.25,
+      0.28125,
+      13.375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.90625,
+      12.875,
+      8.28125,
+      12.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.375,
+      12.9375,
+      9.75,
+      13.0
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

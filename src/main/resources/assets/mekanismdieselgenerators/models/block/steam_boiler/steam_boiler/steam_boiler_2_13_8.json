@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_boiler/steam_boiler",
+  "particle": "mekanismdieselgenerators:block/steam_boiler/steam_boiler"
+ },
+ "elements": [
+  {
+   "name": "platen0",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      6.69531,
+      3.58594,
+      6.82031,
+      3.67969
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.97656,
+      1.49219,
+      11.00781,
+      1.61719
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

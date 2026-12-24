@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "spl_band5_a",
+   "from": [
+    0,
+    1.96,
+    0
+   ],
+   "to": [
+    16,
+    7.04,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.10938,
+      4.48438,
+      1.23438,
+      4.60938
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.57812,
+      4.48438,
+      1.70312,
+      4.60938
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "spl_band5_b",
+   "from": [
+    0,
+    1.98,
+    0
+   ],
+   "to": [
+    16,
+    7.02,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      15.25,
+      3.71875,
+      15.375,
+      3.84375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.625,
+      3.71875,
+      15.75,
+      3.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "spl_band5_c",
+   "from": [
+    0,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    7,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      3.28906,
+      3.76562,
+      3.41406,
+      3.89062
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.49219,
+      3.77344,
+      3.61719,
+      3.89844
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

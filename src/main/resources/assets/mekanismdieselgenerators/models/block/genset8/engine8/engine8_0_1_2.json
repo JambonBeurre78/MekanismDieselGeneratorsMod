@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset8/engine8",
+  "particle": "mekanismdieselgenerators:block/genset8/engine8"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    13,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    11,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.9375,
+      6.8125,
+      15.9375,
+      7.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.875,
+      1.6875,
+      7.0625,
+      2.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "exh_man_L",
+   "from": [
+    2,
+    10,
+    0
+   ],
+   "to": [
+    7,
+    16,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.9375,
+      12.1875,
+      14.25,
+      12.5625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.8125,
+      11.6875,
+      15.8125,
+      12.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.0625,
+      12.1875,
+      1.0625,
+      12.5625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.1875,
+      4.1875,
+      1.5,
+      5.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

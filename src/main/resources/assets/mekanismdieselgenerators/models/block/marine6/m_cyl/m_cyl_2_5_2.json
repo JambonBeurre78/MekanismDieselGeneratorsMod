@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_cyl",
+  "particle": "mekanismdieselgenerators:block/marine6/m_cyl"
+ },
+ "elements": [
+  {
+   "name": "evh_0",
+   "from": [
+    12.0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6.0,
+    8.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.10938,
+      4.70312,
+      11.17188,
+      4.79688
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.67188,
+      4.70312,
+      14.79688,
+      4.79688
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.04688,
+      5.20312,
+      10.10938,
+      5.32812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

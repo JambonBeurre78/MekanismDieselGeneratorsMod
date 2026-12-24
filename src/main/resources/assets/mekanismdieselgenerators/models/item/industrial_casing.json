@@ -1,0 +1,41 @@
+{
+ "parent": "mekanismdieselgenerators:block/casing/grey",
+ "overrides": [
+  {
+   "predicate": {
+    "mekanismdieselgenerators:skin": 1
+   },
+   "model": "mekanismdieselgenerators:block/casing/green"
+  },
+  {
+   "predicate": {
+    "mekanismdieselgenerators:skin": 2
+   },
+   "model": "mekanismdieselgenerators:block/casing/blue"
+  },
+  {
+   "predicate": {
+    "mekanismdieselgenerators:skin": 3
+   },
+   "model": "mekanismdieselgenerators:block/casing/raw"
+  },
+  {
+   "predicate": {
+    "mekanismdieselgenerators:skin": 4
+   },
+   "model": "mekanismdieselgenerators:block/casing/energy"
+  },
+  {
+   "predicate": {
+    "mekanismdieselgenerators:skin": 5
+   },
+   "model": "mekanismdieselgenerators:block/casing/induction"
+  },
+  {
+   "predicate": {
+    "mekanismdieselgenerators:skin": 6
+   },
+   "model": "mekanismdieselgenerators:block/casing/hazard"
+  }
+ ]
+}

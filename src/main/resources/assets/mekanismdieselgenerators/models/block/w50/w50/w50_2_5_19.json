@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "cooler",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.35938,
+      7.32812,
+      4.60938,
+      7.57812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/pipe_insulated_core"
+   }
+  },
+  {
+   "when": {
+    "north": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/pipe_insulated_north"
+   }
+  },
+  {
+   "when": {
+    "south": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/pipe_insulated_south"
+   }
+  },
+  {
+   "when": {
+    "west": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/pipe_insulated_west"
+   }
+  },
+  {
+   "when": {
+    "east": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/pipe_insulated_east"
+   }
+  },
+  {
+   "when": {
+    "down": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/pipe_insulated_down"
+   }
+  },
+  {
+   "when": {
+    "up": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/pipe_insulated_up"
+   }
+  }
+ ]
+}

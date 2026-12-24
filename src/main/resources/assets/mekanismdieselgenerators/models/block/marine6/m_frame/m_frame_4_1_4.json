@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_frame",
+  "particle": "mekanismdieselgenerators:block/marine6/m_frame"
+ },
+ "elements": [
+  {
+   "name": "bedplate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16.0,
+    2.0,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      11.84375,
+      12.53125,
+      12.34375,
+      12.59375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.46875,
+      1.78125,
+      1.96875,
+      2.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "frame_box",
+   "from": [
+    0,
+    2.0,
+    0
+   ],
+   "to": [
+    16.0,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      4.28125,
+      8.59375,
+      4.78125,
+      9.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

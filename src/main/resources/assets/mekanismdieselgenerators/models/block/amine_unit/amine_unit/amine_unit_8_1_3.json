@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/amine_unit/amine_unit",
+  "particle": "mekanismdieselgenerators:block/amine_unit/amine_unit"
+ },
+ "elements": [
+  {
+   "name": "ring_96_0",
+   "from": [
+    0,
+    13,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      11.375,
+      4.90625,
+      11.625,
+      5.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

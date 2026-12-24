@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/ipump/ipump/ipump_0_0_0"
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/ipump/ipump/ipump_0_0_0",
+   "y": 90
+  },
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/ipump/ipump/ipump_0_0_0",
+   "y": 180
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/ipump/ipump/ipump_0_0_0",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/ipump/ipump/ipump_0_0_0"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/ipump/ipump/ipump_0_0_0"
+  }
+ }
+}

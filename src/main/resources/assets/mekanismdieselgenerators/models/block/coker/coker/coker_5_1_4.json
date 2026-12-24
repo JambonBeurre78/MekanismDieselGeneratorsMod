@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/coker/coker",
+  "particle": "mekanismdieselgenerators:block/coker/coker"
+ },
+ "elements": [
+  {
+   "name": "skirt",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    14
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.95312,
+      4.35938,
+      3.20312,
+      4.60938
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

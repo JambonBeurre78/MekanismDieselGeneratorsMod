@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_alt",
+  "particle": "mekanismdieselgenerators:block/marine6/m_alt"
+ },
+ "elements": [
+  {
+   "name": "stator_a",
+   "from": [
+    0,
+    12.0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      1.09375,
+      5.65625,
+      1.59375,
+      6.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

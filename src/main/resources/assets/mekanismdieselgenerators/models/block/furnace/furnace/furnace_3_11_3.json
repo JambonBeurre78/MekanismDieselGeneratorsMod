@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/furnace/furnace",
+  "particle": "mekanismdieselgenerators:block/furnace/furnace"
+ },
+ "elements": [
+  {
+   "name": "stack_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    1,
+    16,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.1875,
+      0.78125,
+      4.21875,
+      1.28125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.90625,
+      0.78125,
+      4.9375,
+      1.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

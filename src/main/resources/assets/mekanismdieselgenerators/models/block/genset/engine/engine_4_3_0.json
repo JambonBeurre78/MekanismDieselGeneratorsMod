@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/engine",
+  "particle": "mekanismdieselgenerators:block/genset/engine"
+ },
+ "elements": [
+  {
+   "name": "charge_leg_R",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    6,
+    16,
+    7
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.09375,
+      6.28125,
+      3.28125,
+      6.78125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.09375,
+      6.28125,
+      4.28125,
+      6.78125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.71875,
+      6.28125,
+      5.90625,
+      6.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.65625,
+      10.875,
+      1.84375,
+      11.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

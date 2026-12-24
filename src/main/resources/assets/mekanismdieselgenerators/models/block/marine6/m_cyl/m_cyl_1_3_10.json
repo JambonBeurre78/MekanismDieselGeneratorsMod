@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_cyl",
+  "particle": "mekanismdieselgenerators:block/marine6/m_cyl"
+ },
+ "elements": [
+  {
+   "name": "fuel_rail",
+   "from": [
+    2.0,
+    0,
+    0
+   ],
+   "to": [
+    5.0,
+    1.0,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      2.26562,
+      6.85938,
+      2.51562,
+      6.875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.54688,
+      6.85938,
+      3.79688,
+      6.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.48438,
+      2.26562,
+      4.53125,
+      2.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "plat_up_w",
+   "from": [
+    0,
+    6.0,
+    0
+   ],
+   "to": [
+    16,
+    8.0,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      3.26562,
+      2.32812,
+      3.51562,
+      2.57812
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.82812,
+      0.64062,
+      4.07812,
+      0.89062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

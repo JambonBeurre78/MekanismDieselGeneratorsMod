@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier/fuel_purifier_2_0_0"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier/fuel_purifier_2_0_0",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier/fuel_purifier_2_0_0",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier/fuel_purifier_2_0_0",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier/fuel_purifier_2_0_0"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier/fuel_purifier_2_0_0"
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/petrolunit/petrolunit",
+  "particle": "mekanismdieselgenerators:block/petrolunit/petrolunit"
+ },
+ "elements": [
+  {
+   "name": "skid",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.9375,
+      1.0625,
+      1.9375,
+      2.0625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.8125,
+      1.0625,
+      4.8125,
+      2.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      8.125,
+      0.375,
+      9.125,
+      1.375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "doghouse",
+   "from": [
+    1,
+    13,
+    0
+   ],
+   "to": [
+    15,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.4375,
+      8.75,
+      14.4375,
+      8.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.4375,
+      9.25,
+      1.4375,
+      9.4375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/tdi/tdi",
+  "particle": "mekanismdieselgenerators:block/tdi/tdi"
+ },
+ "elements": [
+  {
+   "name": "block",
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      9.46875,
+      0.59375,
+      9.96875,
+      1.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "oil_pan",
+   "from": [
+    0,
+    7,
+    2
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.375,
+      4.28125,
+      13.875,
+      4.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      14.625,
+      0.53125,
+      15.125,
+      0.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

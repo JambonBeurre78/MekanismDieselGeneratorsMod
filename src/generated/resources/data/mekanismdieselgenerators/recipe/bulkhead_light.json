@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "G": [
+      {
+        "tag": "c:glass_panes"
+      },
+      {
+        "item": "minecraft:glass_pane"
+      }
+    ],
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "L": [
+      {
+        "tag": "c:dusts/glowstone"
+      },
+      {
+        "item": "minecraft:glowstone_dust"
+      }
+    ]
+  },
+  "pattern": [
+    "IBI",
+    "GLG",
+    "III"
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismdieselgenerators:bulkhead_light"
+  }
+}

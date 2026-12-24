@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/alkylation/alkylation",
+  "particle": "mekanismdieselgenerators:block/alkylation/alkylation"
+ },
+ "elements": [
+  {
+   "name": "wash_head_a",
+   "from": [
+    9,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    1,
+    7
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.875,
+      6.29688,
+      0.98438,
+      6.3125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      1.01562,
+      6.29688,
+      1.125,
+      6.3125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.76562,
+      6.29688,
+      1.85938,
+      6.3125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.29688,
+      5.90625,
+      13.40625,
+      6.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wash_head_b",
+   "from": [
+    10,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    10
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      14.89062,
+      5.90625,
+      14.98438,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.14062,
+      5.90625,
+      15.29688,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.15625,
+      5.51562,
+      11.25,
+      5.67188
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

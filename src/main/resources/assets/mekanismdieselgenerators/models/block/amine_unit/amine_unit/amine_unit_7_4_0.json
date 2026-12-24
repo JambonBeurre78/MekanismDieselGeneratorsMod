@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/amine_unit/amine_unit",
+  "particle": "mekanismdieselgenerators:block/amine_unit/amine_unit"
+ },
+ "elements": [
+  {
+   "name": "reg_shell_c",
+   "from": [
+    12,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.73438,
+      8.04688,
+      0.79688,
+      8.29688
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.85938,
+      3.39062,
+      10.89062,
+      3.64062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor",
+  "particle": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor"
+ },
+ "elements": [
+  {
+   "name": "skirt",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.84375,
+      4.84375,
+      8.34375,
+      5.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ring",
+   "from": [
+    0,
+    8,
+    1
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.5,
+      6.125,
+      3.0,
+      6.1875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.75,
+      0.03125,
+      6.25,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.25,
+      2.0,
+      8.75,
+      2.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pedestal",
+   "from": [
+    0,
+    10,
+    12
+   ],
+   "to": [
+    12,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.15625,
+      5.59375,
+      11.53125,
+      5.71875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.96875,
+      5.59375,
+      11.09375,
+      5.71875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.71875,
+      2.59375,
+      3.09375,
+      2.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_2b",
+   "from": [
+    0,
+    15,
+    10
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.40625,
+      6.03125,
+      10.53125,
+      6.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1.53125,
+      6.03125,
+      1.71875,
+      6.0625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0.65625,
+      4.09375,
+      0.78125,
+      4.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

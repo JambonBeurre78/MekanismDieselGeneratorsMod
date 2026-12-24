@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant",
+  "particle": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      4.14062,
+      1.95312,
+      4.39062,
+      2.20312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.42188,
+      0.51562,
+      4.67188,
+      0.76562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "valve_skid",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      6.76562,
+      5.03125,
+      7.01562,
+      5.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

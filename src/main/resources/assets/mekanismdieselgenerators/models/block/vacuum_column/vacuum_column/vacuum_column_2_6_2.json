@@ -1,0 +1,152 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/vacuum_column/vacuum_column",
+  "particle": "mekanismdieselgenerators:block/vacuum_column/vacuum_column"
+ },
+ "elements": [
+  {
+   "name": "cone1_a",
+   "from": [
+    0,
+    1.98,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      1.32812,
+      4.57812,
+      1.57812,
+      4.82812
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cone1_b",
+   "from": [
+    0,
+    1,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      10.1875,
+      2.85938,
+      10.4375,
+      3.10938
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cone1_c",
+   "from": [
+    0,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      2.65625,
+      2.9375,
+      2.90625,
+      3.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cone2_a",
+   "from": [
+    0,
+    9.96,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      14.20312,
+      3.82812,
+      14.45312,
+      4.07812
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cone2_b",
+   "from": [
+    0,
+    9.98,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      3.78125,
+      2.89062,
+      4.03125,
+      3.14062
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cone2_c",
+   "from": [
+    0,
+    10,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0.125,
+      3.0,
+      0.375,
+      3.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

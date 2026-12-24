@@ -1,0 +1,50 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Issue description
+      description: What happened, and what did you expect to happen? Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Build ...
+        2. Fill the tank with ...
+        3. See the problem
+  - type: dropdown
+    id: mc
+    attributes:
+      label: Minecraft version
+      options: ["1.21.1", "Other (say which below)"]
+    validations:
+      required: true
+  - type: input
+    id: neoforge
+    attributes:
+      label: NeoForge version
+      placeholder: "21.1.235"
+    validations:
+      required: true
+  - type: dropdown
+    id: mdg
+    attributes:
+      label: MDG version
+      options: ["1.5.1", "Older release (say which below)", "Dev build"]
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other relevant versions / mod list
+      description: Create, Mekanism, and anything that could interact.
+  - type: input
+    id: log
+    attributes:
+      label: Crash report or latest.log
+      description: Link to a gist or pastebin, not a pasted wall of text.

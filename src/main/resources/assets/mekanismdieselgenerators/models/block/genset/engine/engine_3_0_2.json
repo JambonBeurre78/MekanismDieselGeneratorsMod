@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/engine",
+  "particle": "mekanismdieselgenerators:block/genset/engine"
+ },
+ "elements": [
+  {
+   "name": "skid",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.5,
+      1.03125,
+      2.0,
+      1.53125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.03125,
+      3.03125,
+      4.53125,
+      3.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "oil_pan",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      2.84375,
+      9.09375,
+      3.34375,
+      9.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

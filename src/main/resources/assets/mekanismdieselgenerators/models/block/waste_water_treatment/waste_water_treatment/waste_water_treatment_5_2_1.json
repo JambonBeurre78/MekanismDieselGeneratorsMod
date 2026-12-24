@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment",
+  "particle": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment"
+ },
+ "elements": [
+  {
+   "name": "sf0_shell_b",
+   "from": [
+    7,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.0625,
+      0.8125,
+      14.5625,
+      1.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

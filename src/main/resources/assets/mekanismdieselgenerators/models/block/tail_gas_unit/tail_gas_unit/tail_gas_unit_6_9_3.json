@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit",
+  "particle": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit"
+ },
+ "elements": [
+  {
+   "name": "que_shell_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6.17188,
+      0.73438,
+      6.32812,
+      0.98438
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.73438,
+      0.73438,
+      9.75,
+      0.98438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "que_shell_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    16,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.35938,
+      0.73438,
+      8.45312,
+      0.98438
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.95312,
+      0.73438,
+      9.04688,
+      0.98438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "que_shell_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    1,
+    16,
+    10
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10.625,
+      0.73438,
+      10.64062,
+      0.98438
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.95312,
+      0.73438,
+      7.10938,
+      0.98438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

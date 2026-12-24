@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/engine",
+  "particle": "mekanismdieselgenerators:block/genset/engine"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.15625,
+      6.46875,
+      1.65625,
+      6.96875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.46875,
+      3.78125,
+      7.96875,
+      4.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "front_cover",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.65625,
+      4.96875,
+      4.15625,
+      5.46875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.34375,
+      4.96875,
+      4.84375,
+      5.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "water_pump",
+   "from": [
+    0,
+    0,
+    -0.02
+   ],
+   "to": [
+    10,
+    8,
+    6
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      7.03125,
+      0.34375,
+      7.28125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0.53125,
+      7.03125,
+      0.84375,
+      7.28125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.34375,
+      7.03125,
+      2.53125,
+      7.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

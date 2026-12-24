@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset8/engine8",
+  "particle": "mekanismdieselgenerators:block/genset8/engine8"
+ },
+ "elements": [
+  {
+   "name": "base_tank",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    15
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.4375,
+      11.6875,
+      12.4375,
+      12.0625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.375,
+      3.0,
+      3.375,
+      3.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.0,
+      0.0625,
+      6.0,
+      1.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flywheel_housing",
+   "from": [
+    0,
+    7,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.5625,
+      5.5625,
+      3.5625,
+      6.125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.6875,
+      5.5625,
+      5.6875,
+      6.125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.6875,
+      6.8125,
+      3.6875,
+      7.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

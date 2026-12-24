@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump",
+  "particle": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.53125,
+      3.6875,
+      12.03125,
+      3.78125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.34375,
+      3.6875,
+      7.84375,
+      3.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.03125,
+      1.53125,
+      0.53125,
+      2.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.59375,
+      0.03125,
+      2.09375,
+      0.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_2b",
+   "from": [
+    15,
+    15,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.03125,
+      4.09375,
+      0.0625,
+      4.125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.21875,
+      3.75,
+      14.34375,
+      3.78125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.46875,
+      0.03125,
+      7.5,
+      0.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

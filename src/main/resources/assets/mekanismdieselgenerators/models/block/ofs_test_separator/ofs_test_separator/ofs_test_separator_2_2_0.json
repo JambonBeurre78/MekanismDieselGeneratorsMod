@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_test_separator/ofs_test_separator",
+  "particle": "mekanismdieselgenerators:block/ofs_test_separator/ofs_test_separator"
+ },
+ "elements": [
+  {
+   "name": "v_2a",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.75,
+      4.15625,
+      9.25,
+      4.25
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.25,
+      1.21875,
+      8.75,
+      1.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

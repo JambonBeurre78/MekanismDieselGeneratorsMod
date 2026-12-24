@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/digester/digester",
+  "particle": "mekanismdieselgenerators:block/digester/digester"
+ },
+ "elements": [
+  {
+   "name": "gas_header",
+   "from": [
+    0,
+    8,
+    6
+   ],
+   "to": [
+    16,
+    12,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.40625,
+      9.875,
+      0.90625,
+      10.0
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      1.34375,
+      9.875,
+      1.84375,
+      10.0
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.46875,
+      9.875,
+      2.96875,
+      10.0
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.59375,
+      9.875,
+      4.09375,
+      10.0
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

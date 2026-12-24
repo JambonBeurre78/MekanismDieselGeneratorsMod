@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor/motor",
+  "particle": "mekanismdieselgenerators:block/motor/motor"
+ },
+ "elements": [
+  {
+   "name": "cover_0",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    12,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      1.92188,
+      5.15625,
+      2.17188,
+      5.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

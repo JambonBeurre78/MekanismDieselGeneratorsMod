@@ -1,0 +1,44 @@
+{
+ "textures": {
+  "ins": "mekanismdieselgenerators:block/powercable/insulation",
+  "h": "mekanismdieselgenerators:block/powercable/tin_h",
+  "v": "mekanismdieselgenerators:block/powercable/tin_v",
+  "end": "mekanismdieselgenerators:block/powercable/tin_end_8x",
+  "lug": "mekanismdieselgenerators:block/powercable/tin_lug",
+  "particle": "mekanismdieselgenerators:block/powercable/insulation"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    3,
+    3
+   ],
+   "to": [
+    13,
+    13,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#v"
+    },
+    "south": {
+     "texture": "#v"
+    },
+    "east": {
+     "texture": "#v"
+    },
+    "west": {
+     "texture": "#v"
+    },
+    "up": {
+     "texture": "#end"
+    },
+    "down": {
+     "texture": "#end"
+    }
+   }
+  }
+ ]
+}

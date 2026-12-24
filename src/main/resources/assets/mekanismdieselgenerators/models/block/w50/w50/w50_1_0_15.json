@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "frame",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.14062,
+      3.70312,
+      0.39062,
+      3.95312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.42188,
+      1.45312,
+      1.67188,
+      1.70312
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flywheel_housing",
+   "from": [
+    4,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.14062,
+      6.29688,
+      1.32812,
+      6.42188
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      1.35938,
+      6.29688,
+      1.54688,
+      6.42188
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.26562,
+      6.29688,
+      2.45312,
+      6.42188
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

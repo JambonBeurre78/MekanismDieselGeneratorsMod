@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fcc/fcc",
+  "particle": "mekanismdieselgenerators:block/fcc/fcc"
+ },
+ "elements": [
+  {
+   "name": "drum_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.92188,
+      0.76562,
+      8.17188,
+      1.01562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

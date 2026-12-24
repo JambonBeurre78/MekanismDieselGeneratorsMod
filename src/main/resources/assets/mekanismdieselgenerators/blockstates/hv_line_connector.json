@@ -1,0 +1,67 @@
+{
+ "variants": {
+  "axis=z,kind=pin": {
+   "model": "mekanismdieselgenerators:block/hv/conn_pin"
+  },
+  "axis=x,kind=pin": {
+   "model": "mekanismdieselgenerators:block/hv/conn_pin",
+   "y": 90
+  },
+  "axis=z,kind=hang_top": {
+   "model": "mekanismdieselgenerators:block/hv/conn_hang_top"
+  },
+  "axis=x,kind=hang_top": {
+   "model": "mekanismdieselgenerators:block/hv/conn_hang_top",
+   "y": 90
+  },
+  "axis=z,kind=hang_mid": {
+   "model": "mekanismdieselgenerators:block/hv/conn_hang_mid"
+  },
+  "axis=x,kind=hang_mid": {
+   "model": "mekanismdieselgenerators:block/hv/conn_hang_mid",
+   "y": 90
+  },
+  "axis=z,kind=hang_bot": {
+   "model": "mekanismdieselgenerators:block/hv/conn_hang_bot"
+  },
+  "axis=x,kind=hang_bot": {
+   "model": "mekanismdieselgenerators:block/hv/conn_hang_bot",
+   "y": 90
+  },
+  "axis=z,kind=earth": {
+   "model": "mekanismdieselgenerators:block/hv/conn_earth"
+  },
+  "axis=x,kind=earth": {
+   "model": "mekanismdieselgenerators:block/hv/conn_earth",
+   "y": 90
+  },
+  "axis=z,kind=bushing_base": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_base"
+  },
+  "axis=x,kind=bushing_base": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_base",
+   "y": 90
+  },
+  "axis=z,kind=bushing_mid": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_mid"
+  },
+  "axis=x,kind=bushing_mid": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_mid",
+   "y": 90
+  },
+  "axis=z,kind=bushing_top": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_top"
+  },
+  "axis=x,kind=bushing_top": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_top",
+   "y": 90
+  },
+  "axis=z,kind=bushing_lv": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_lv"
+  },
+  "axis=x,kind=bushing_lv": {
+   "model": "mekanismdieselgenerators:block/hv/conn_bushing_lv",
+   "y": 90
+  }
+ }
+}

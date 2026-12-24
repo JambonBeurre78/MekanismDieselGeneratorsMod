@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/furnace/furnace",
+  "particle": "mekanismdieselgenerators:block/furnace/furnace"
+ },
+ "elements": [
+  {
+   "name": "convection",
+   "from": [
+    12,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.09375,
+      3.09375,
+      13.21875,
+      3.21875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.65625,
+      5.59375,
+      1.78125,
+      5.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof",
+   "from": [
+    10,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.96875,
+      9.5625,
+      12.15625,
+      9.6875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.59375,
+      9.5625,
+      15.78125,
+      9.6875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.65625,
+      4.78125,
+      3.84375,
+      4.96875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.59375,
+      3.09375,
+      5.78125,
+      3.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

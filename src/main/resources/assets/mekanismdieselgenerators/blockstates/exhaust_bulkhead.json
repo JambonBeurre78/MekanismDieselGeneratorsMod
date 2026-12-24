@@ -1,0 +1,15 @@
+{
+ "variants": {
+  "axis=z": {
+   "model": "mekanismdieselgenerators:block/exhaust/bulkhead"
+  },
+  "axis=x": {
+   "model": "mekanismdieselgenerators:block/exhaust/bulkhead",
+   "y": 90
+  },
+  "axis=y": {
+   "model": "mekanismdieselgenerators:block/exhaust/bulkhead",
+   "x": 90
+  }
+ }
+}

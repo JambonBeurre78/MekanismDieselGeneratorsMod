@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "E": {
+      "item": "mekanismdieselgenerators:hv_earth"
+    },
+    "H": {
+      "item": "mekanismdieselgenerators:hv_hang"
+    },
+    "L": {
+      "item": "mekanismdieselgenerators:hv_pylon_kit_large"
+    },
+    "X": {
+      "tag": "mekanismdieselgenerators:fuel_tank_core"
+    }
+  },
+  "pattern": [
+    "EHE",
+    "XBX",
+    "XLX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:hv_pylon_kit_xl"
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "reflux_frame",
+   "from": [
+    1,
+    0,
+    4
+   ],
+   "to": [
+    15,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.53906,
+      0.30469,
+      14.64844,
+      0.42969
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.13281,
+      0.30469,
+      14.22656,
+      0.42969
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.42969,
+      0.30469,
+      14.52344,
+      0.42969
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

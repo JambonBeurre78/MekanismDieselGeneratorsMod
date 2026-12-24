@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/amine_unit/amine_unit",
+  "particle": "mekanismdieselgenerators:block/amine_unit/amine_unit"
+ },
+ "elements": [
+  {
+   "name": "reg_shell_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.14062,
+      8.29688,
+      1.20312,
+      8.54688
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.70312,
+      3.64062,
+      11.73438,
+      3.89062
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "reg_reboil_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    3,
+    16,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.46875,
+      10.53125,
+      12.51562,
+      10.78125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.90625,
+      10.53125,
+      10.96875,
+      10.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.78125,
+      9.59375,
+      5.82812,
+      9.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

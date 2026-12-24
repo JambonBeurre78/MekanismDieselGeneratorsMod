@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant",
+  "particle": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant"
+ },
+ "elements": [
+  {
+   "name": "radiant",
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.35938,
+      4.75,
+      14.60938,
+      5.0
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

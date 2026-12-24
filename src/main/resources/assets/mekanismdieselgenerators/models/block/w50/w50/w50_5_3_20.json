@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "stator_0",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    2,
+    6,
+    10
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.98438,
+      7.20312,
+      12.01562,
+      7.29688
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.67188,
+      7.20312,
+      8.82812,
+      7.29688
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.51562,
+      1.01562,
+      11.54688,
+      1.17188
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

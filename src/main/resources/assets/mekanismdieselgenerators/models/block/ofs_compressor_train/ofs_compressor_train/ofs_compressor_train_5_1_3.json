@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "walls",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.96875,
+      8.34375,
+      6.46875,
+      8.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

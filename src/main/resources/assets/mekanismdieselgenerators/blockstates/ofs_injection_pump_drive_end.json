@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump/ofs_injection_pump_1_1_3"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump/ofs_injection_pump_1_1_3",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump/ofs_injection_pump_1_1_3",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump/ofs_injection_pump_1_1_3",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump/ofs_injection_pump_1_1_3"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump/ofs_injection_pump_1_1_3"
+  }
+ }
+}

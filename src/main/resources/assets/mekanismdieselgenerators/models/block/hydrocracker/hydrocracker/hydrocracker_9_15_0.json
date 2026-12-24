@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrocracker/hydrocracker",
+  "particle": "mekanismdieselgenerators:block/hydrocracker/hydrocracker"
+ },
+ "elements": [
+  {
+   "name": "frac_shell_c",
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    5,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.39062,
+      2.64062,
+      7.46875,
+      2.89062
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.54688,
+      2.64062,
+      3.60938,
+      2.89062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

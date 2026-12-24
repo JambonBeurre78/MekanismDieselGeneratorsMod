@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/cooltower/cooltower",
+  "particle": "mekanismdieselgenerators:block/cooltower/cooltower"
+ },
+ "elements": [
+  {
+   "name": "lower",
+   "from": [
+    7,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.65625,
+      7.15625,
+      2.9375,
+      7.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.46875,
+      5.78125,
+      12.75,
+      6.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "lower",
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    7,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.71875,
+      7.15625,
+      3.8125,
+      7.21875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.34375,
+      7.15625,
+      1.71875,
+      7.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.6875,
+      5.78125,
+      13.78125,
+      6.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "upper",
+   "from": [
+    6,
+    2,
+    6
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.46875,
+      1.40625,
+      8.78125,
+      1.84375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      11.03125,
+      1.40625,
+      11.34375,
+      1.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

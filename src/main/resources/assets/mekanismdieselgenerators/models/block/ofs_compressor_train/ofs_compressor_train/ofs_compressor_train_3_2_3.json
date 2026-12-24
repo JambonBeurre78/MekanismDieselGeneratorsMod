@@ -1,0 +1,140 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "walls",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    12,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.71875,
+      10.40625,
+      2.21875,
+      10.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof",
+   "from": [
+    0,
+    12,
+    0
+   ],
+   "to": [
+    16,
+    15,
+    13
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.09375,
+      13.25,
+      5.59375,
+      13.34375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.5,
+      3.5,
+      10.0,
+      3.90625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      12.625,
+      2.09375,
+      13.125,
+      2.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "louvre1",
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    8,
+    13
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.59375,
+      5.84375,
+      1.09375,
+      6.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.90625,
+      14.1875,
+      7.40625,
+      14.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "house",
+   "from": [
+    0,
+    15,
+    0
+   ],
+   "to": [
+    12,
+    16,
+    8
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      3.15625,
+      7.53125,
+      3.53125,
+      7.5625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.15625,
+      7.53125,
+      5.40625,
+      7.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

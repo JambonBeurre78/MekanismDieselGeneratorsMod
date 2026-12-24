@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "C": {
+      "item": "mekanismdieselgenerators:cooling_tower_casing"
+    }
+  },
+  "pattern": [
+    "CBC",
+    "BBB",
+    "CBC"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanismdieselgenerators:cooling_tower_louver"
+  }
+}

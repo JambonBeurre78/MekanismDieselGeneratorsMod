@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/turbine/t_alt",
+  "particle": "mekanismdieselgenerators:block/turbine/t_alt"
+ },
+ "elements": [
+  {
+   "name": "stator",
+   "from": [
+    0,
+    0,
+    6.0
+   ],
+   "to": [
+    16,
+    2.0,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.46875,
+      0.03125,
+      6.96875,
+      0.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.03125,
+      2.09375,
+      4.53125,
+      2.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cooler",
+   "from": [
+    4.0,
+    2.0,
+    10.0
+   ],
+   "to": [
+    16,
+    12.0,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.71875,
+      3.40625,
+      14.09375,
+      3.71875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.03125,
+      4.40625,
+      0.21875,
+      4.71875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.96875,
+      3.40625,
+      2.34375,
+      3.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

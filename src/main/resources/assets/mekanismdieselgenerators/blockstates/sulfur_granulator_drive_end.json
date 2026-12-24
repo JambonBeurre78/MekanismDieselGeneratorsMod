@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator/sulfur_granulator_4_0_4"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator/sulfur_granulator_4_0_4",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator/sulfur_granulator_4_0_4",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator/sulfur_granulator_4_0_4",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator/sulfur_granulator_4_0_4"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator/sulfur_granulator_4_0_4"
+  }
+ }
+}

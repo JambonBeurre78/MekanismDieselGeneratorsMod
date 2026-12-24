@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "tfmg:heavy_oil",
+   "required": false
+  },
+  {
+   "id": "tfmg:crude_oil",
+   "required": false
+  },
+  {
+   "id": "createdieselgenerators:crude_oil",
+   "required": false
+  }
+ ]
+}

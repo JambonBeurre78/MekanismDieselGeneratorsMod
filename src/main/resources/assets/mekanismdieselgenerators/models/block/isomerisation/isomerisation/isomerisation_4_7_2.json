@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/isomerisation/isomerisation",
+  "particle": "mekanismdieselgenerators:block/isomerisation/isomerisation"
+ },
+ "elements": [
+  {
+   "name": "dih_shell_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.03125,
+      4.26562,
+      7.28125,
+      4.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "to_col",
+   "from": [
+    2,
+    8,
+    4
+   ],
+   "to": [
+    16,
+    14,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.23438,
+      10.9375,
+      1.45312,
+      11.03125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      1.48438,
+      10.9375,
+      1.70312,
+      11.03125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.60938,
+      10.71875,
+      9.82812,
+      10.84375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.01562,
+      10.71875,
+      10.23438,
+      10.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

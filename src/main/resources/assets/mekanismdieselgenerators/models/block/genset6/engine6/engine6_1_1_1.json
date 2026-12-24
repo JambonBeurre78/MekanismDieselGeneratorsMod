@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset6/engine6",
+  "particle": "mekanismdieselgenerators:block/genset6/engine6"
+ },
+ "elements": [
+  {
+   "name": "head",
+   "from": [
+    0,
+    15,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      8.75,
+      1.5625,
+      9.75,
+      2.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "gtceu:natural_gas",
+      "required": false
+    },
+    "mekanismdieselgenerators:dry_gas",
+    "mekanismdieselgenerators:compressed_gas"
+  ]
+}

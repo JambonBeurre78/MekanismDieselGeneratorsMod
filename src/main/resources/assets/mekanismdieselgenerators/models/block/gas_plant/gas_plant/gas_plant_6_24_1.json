@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "spl_shell_a",
+   "from": [
+    12,
+    0,
+    11
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.41406,
+      0.72656,
+      0.44531,
+      0.85156
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.25781,
+      0.72656,
+      3.29688,
+      0.85156
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

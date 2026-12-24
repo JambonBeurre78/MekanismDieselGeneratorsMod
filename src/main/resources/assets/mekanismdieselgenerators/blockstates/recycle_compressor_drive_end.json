@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor/recycle_compressor_2_2_4"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor/recycle_compressor_2_2_4",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor/recycle_compressor_2_2_4",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor/recycle_compressor_2_2_4",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor/recycle_compressor_2_2_4"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor/recycle_compressor_2_2_4"
+  }
+ }
+}

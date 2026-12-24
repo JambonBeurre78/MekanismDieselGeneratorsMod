@@ -1,0 +1,125 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "hp_end_2a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    2,
+    7
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      7.96875,
+      14.0625,
+      8.09375,
+      14.125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.0625,
+      13.90625,
+      15.28125,
+      13.96875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.09375,
+      9.6875,
+      10.21875,
+      9.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "hp_end_3a",
+   "from": [
+    0,
+    2,
+    0
+   ],
+   "to": [
+    4,
+    4,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.71875,
+      14.0625,
+      8.84375,
+      14.125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.90625,
+      14.0625,
+      5.03125,
+      14.125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.65625,
+      11.78125,
+      14.78125,
+      11.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "scrubber_0",
+   "from": [
+    5,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    14
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.9375,
+      8.90625,
+      6.28125,
+      9.40625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.03125,
+      8.90625,
+      0.46875,
+      9.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

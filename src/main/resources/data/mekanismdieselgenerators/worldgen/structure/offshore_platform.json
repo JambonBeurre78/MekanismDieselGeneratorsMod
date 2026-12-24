@@ -1,0 +1,7 @@
+{
+  "type": "mekanismdieselgenerators:offshore_platform",
+  "biomes": "#mekanismdieselgenerators:has_structure/offshore_platform",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

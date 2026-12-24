@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant/hydrogen_plant_8_0_10"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant/hydrogen_plant_8_0_10",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant/hydrogen_plant_8_0_10",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant/hydrogen_plant_8_0_10",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant/hydrogen_plant_8_0_10"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant/hydrogen_plant_8_0_10"
+  }
+ }
+}

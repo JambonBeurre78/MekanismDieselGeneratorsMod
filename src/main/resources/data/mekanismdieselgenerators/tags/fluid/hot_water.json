@@ -1,0 +1,7 @@
+{
+ "replace": false,
+ "values": [
+  "mekanismdieselgenerators:hot_water",
+  "mekanismdieselgenerators:flowing_hot_water"
+ ]
+}

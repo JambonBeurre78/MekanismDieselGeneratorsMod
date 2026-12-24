@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:biodiesel",
+    "mekanismdieselgenerators:flowing_biodiesel",
+    {
+      "id": "gtceu:bio_diesel",
+      "required": false
+    }
+  ]
+}

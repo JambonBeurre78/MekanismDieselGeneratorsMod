@@ -1,0 +1,151 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "0": "mekanismdieselgenerators:block/mmm/oil_pumpjack_base",
+  "1": "mekanismdieselgenerators:block/mmm/oil_pumpjack_light_off",
+  "2": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen0",
+  "3": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen1",
+  "4": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen2",
+  "particle": "mekanismdieselgenerators:block/mmm/oil_pumpjack_base"
+ },
+ "elements": [
+  {
+   "name": "anim_pitman_0",
+   "from": [
+    24,
+    -14.219999999999999,
+    3
+   ],
+   "to": [
+    26,
+    25,
+    5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.09375,
+      1.65625,
+      8.15625,
+      1.71875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.09375,
+      1.65625,
+      8.15625,
+      1.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "anim_pitman_1",
+   "from": [
+    24,
+    -14.219999999999999,
+    19
+   ],
+   "to": [
+    26,
+    25,
+    21
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      8.0,
+      1.65625,
+      8.0625,
+      2.881875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.09375,
+      1.65625,
+      8.15625,
+      1.71875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.09375,
+      1.65625,
+      8.15625,
+      1.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

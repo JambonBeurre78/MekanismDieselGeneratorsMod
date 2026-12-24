@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/aircomp/aircomp",
+  "particle": "mekanismdieselgenerators:block/aircomp/aircomp"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    14
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      3.8125,
+      4.1875,
+      4.8125,
+      4.4375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.9375,
+      0.9375,
+      1.9375,
+      1.8125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.8125,
+      0.0625,
+      4.8125,
+      0.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.4375,
+      0.9375,
+      9.4375,
+      1.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "sump_rib",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    8
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.8125,
+      4.1875,
+      9.8125,
+      4.4375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.4375,
+      2.3125,
+      2.4375,
+      2.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

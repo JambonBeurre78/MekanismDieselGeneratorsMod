@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/reformer/reformer",
+  "particle": "mekanismdieselgenerators:block/reformer/reformer"
+ },
+ "elements": [
+  {
+   "name": "r0shell_c",
+   "from": [
+    14,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.96875,
+      4.78125,
+      6.03125,
+      5.28125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.40625,
+      4.78125,
+      1.46875,
+      5.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

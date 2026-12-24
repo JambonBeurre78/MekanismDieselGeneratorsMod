@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water",
+  "particle": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    14,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      5.65625,
+      0.46875,
+      5.75
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.53125,
+      5.65625,
+      14.84375,
+      5.75
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.03125,
+      0.03125,
+      10.46875,
+      0.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.53125,
+      0.84375,
+      13.96875,
+      1.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "S": [
+      {
+        "tag": "c:stones"
+      },
+      {
+        "item": "minecraft:stone"
+      }
+    ],
+    "X": {
+      "item": "mekanismdieselgenerators:exhaust_pipe"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "SXS",
+    "PSP"
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismdieselgenerators:exhaust_bulkhead"
+  }
+}

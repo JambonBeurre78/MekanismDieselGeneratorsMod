@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/storage_tank/storage_tank",
+  "particle": "mekanismdieselgenerators:block/storage_tank/storage_tank"
+ },
+ "elements": [
+  {
+   "name": "rim_b",
+   "from": [
+    12,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.89062,
+      4.23438,
+      4.14062,
+      4.25
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.60938,
+      1.07812,
+      14.67188,
+      1.32812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

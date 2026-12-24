@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/alkylation/alkylation",
+  "particle": "mekanismdieselgenerators:block/alkylation/alkylation"
+ },
+ "elements": [
+  {
+   "name": "dib_shell_c",
+   "from": [
+    12,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.26562,
+      1.20312,
+      7.32812,
+      1.45312
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.70312,
+      1.20312,
+      1.73438,
+      1.45312
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

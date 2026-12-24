@@ -1,0 +1,122 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/generator",
+  "particle": "mekanismdieselgenerators:block/genset/generator"
+ },
+ "elements": [
+  {
+   "name": "core",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.53125,
+      2.46875,
+      11.03125,
+      2.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rib_0",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.40625,
+      0.46875,
+      6.90625,
+      0.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "endbell_front",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.71875,
+      4.15625,
+      7.21875,
+      4.65625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      8.84375,
+      4.15625,
+      9.03125,
+      4.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "coupling",
+   "from": [
+    6,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.65625,
+      4.03125,
+      13.96875,
+      4.53125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.03125,
+      4.03125,
+      15.09375,
+      4.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

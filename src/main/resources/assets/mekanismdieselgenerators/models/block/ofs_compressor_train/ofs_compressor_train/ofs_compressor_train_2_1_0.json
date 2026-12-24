@@ -1,0 +1,180 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "c": "mekanismdieselgenerators:block/construction/controller_offshore_side"
+ },
+ "elements": [
+  {
+   "name": "louvre0",
+   "from": [
+    0,
+    0,
+    3
+   ],
+   "to": [
+    16,
+    16,
+    4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.09375,
+      4.40625,
+      15.59375,
+      4.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    12,
+    4
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.125,
+      13.90625,
+      10.625,
+      13.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller_trim",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    4,
+    12,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.34375,
+      5.84375,
+      14.46875,
+      6.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.125,
+      14.28125,
+      3.25,
+      14.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller_trim",
+   "from": [
+    12,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    12,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.15625,
+      5.84375,
+      14.28125,
+      6.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.28125,
+      14.28125,
+      2.40625,
+      14.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller_trim",
+   "from": [
+    4,
+    0,
+    1
+   ],
+   "to": [
+    12,
+    4,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.90625,
+      8.90625,
+      10.15625,
+      9.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller_screen",
+   "from": [
+    4,
+    4,
+    1
+   ],
+   "to": [
+    12,
+    12,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.0,
+      4.0,
+      12.0,
+      12.0
+     ],
+     "texture": "#c"
+    },
+    "up": {
+     "uv": [
+      2.71875,
+      14.28125,
+      2.96875,
+      14.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

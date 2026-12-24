@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_hp_separator/ofs_hp_separator",
+  "particle": "mekanismdieselgenerators:block/ofs_hp_separator/ofs_hp_separator"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.53125,
+      5.9375,
+      3.03125,
+      6.03125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.53125,
+      0.03125,
+      2.03125,
+      0.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6.09375,
+      0.84375,
+      6.59375,
+      1.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "v_2b",
+   "from": [
+    0,
+    14,
+    11
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.375,
+      5.96875,
+      11.875,
+      6.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.25,
+      3.0625,
+      1.75,
+      3.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

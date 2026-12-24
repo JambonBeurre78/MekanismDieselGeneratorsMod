@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/blending/blending",
+  "particle": "mekanismdieselgenerators:block/blending/blending"
+ },
+ "elements": [
+  {
+   "name": "tank_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    4,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.46875,
+      1.59375,
+      2.59375,
+      1.71875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.46875,
+      1.59375,
+      3.59375,
+      1.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "head_b",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    5,
+    10,
+    5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      14.6875,
+      3.84375,
+      14.84375,
+      4.03125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.03125,
+      4.21875,
+      0.1875,
+      4.40625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.4375,
+      2.25,
+      8.59375,
+      2.40625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.3125,
+      1.59375,
+      9.46875,
+      1.75
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

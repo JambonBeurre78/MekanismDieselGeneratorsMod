@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "#c:lubrication_oil",
+   "required": false
+  },
+  {
+   "id": "tfmg:lubrication_oil",
+   "required": false
+  }
+ ]
+}

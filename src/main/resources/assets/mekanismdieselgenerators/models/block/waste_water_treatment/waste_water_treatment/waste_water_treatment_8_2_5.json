@@ -1,0 +1,173 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment",
+  "particle": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment"
+ },
+ "elements": [
+  {
+   "name": "tank_a",
+   "from": [
+    0,
+    0,
+    7
+   ],
+   "to": [
+    9,
+    6,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      11.1875,
+      0.3125,
+      11.375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tank_a",
+   "from": [
+    9,
+    0,
+    7
+   ],
+   "to": [
+    12,
+    6,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.6875,
+      11.1875,
+      1.78125,
+      11.375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.71875,
+      11.1875,
+      1.0,
+      11.375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tank_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    6,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      14.65625,
+      6.8125,
+      15.15625,
+      7.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rim_a",
+   "from": [
+    0,
+    6,
+    6
+   ],
+   "to": [
+    13,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.46875,
+      11.8125,
+      3.875,
+      11.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.46875,
+      12.375,
+      3.78125,
+      12.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.4375,
+      8.0,
+      3.84375,
+      8.3125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.5625,
+      8.5625,
+      5.96875,
+      8.875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rim_b",
+   "from": [
+    0,
+    6,
+    0
+   ],
+   "to": [
+    6,
+    11,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      8.09375,
+      11.1875,
+      8.59375,
+      11.34375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.84375,
+      4.78125,
+      7.03125,
+      5.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

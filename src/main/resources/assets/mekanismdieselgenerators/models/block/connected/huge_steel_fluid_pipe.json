@@ -1,0 +1,197 @@
+{
+ "loader": "mekanismdieselgenerators:connected",
+ "family": "pipe",
+ "multipart": [
+  {
+   "when": {
+    "core": "node"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/core_node"
+   }
+  },
+  {
+   "when": {
+    "core": "x",
+    "glass": "false"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/core_x"
+   }
+  },
+  {
+   "when": {
+    "core": "y",
+    "glass": "false"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/core_y"
+   }
+  },
+  {
+   "when": {
+    "core": "z",
+    "glass": "false"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/core_z"
+   }
+  },
+  {
+   "when": {
+    "core": "x",
+    "glass": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/glass_frame_x"
+   }
+  },
+  {
+   "when": {
+    "core": "x",
+    "glass": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/glass_sleeve_x"
+   }
+  },
+  {
+   "when": {
+    "core": "y",
+    "glass": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/glass_frame_y"
+   }
+  },
+  {
+   "when": {
+    "core": "y",
+    "glass": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/glass_sleeve_y"
+   }
+  },
+  {
+   "when": {
+    "core": "z",
+    "glass": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/glass_frame_z"
+   }
+  },
+  {
+   "when": {
+    "core": "z",
+    "glass": "true"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/glass_sleeve_z"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "north": "pipe|port",
+      "glass": "false"
+     },
+     {
+      "north": "pipe|port",
+      "core": "node|x|y"
+     }
+    ]
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/arm_north"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "south": "pipe|port",
+      "glass": "false"
+     },
+     {
+      "south": "pipe|port",
+      "core": "node|x|y"
+     }
+    ]
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/arm_south"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "east": "pipe|port",
+      "glass": "false"
+     },
+     {
+      "east": "pipe|port",
+      "core": "node|y|z"
+     }
+    ]
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/arm_east"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "west": "pipe|port",
+      "glass": "false"
+     },
+     {
+      "west": "pipe|port",
+      "core": "node|y|z"
+     }
+    ]
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/arm_west"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "up": "pipe|port",
+      "glass": "false"
+     },
+     {
+      "up": "pipe|port",
+      "core": "node|x|z"
+     }
+    ]
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/arm_up"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "down": "pipe|port",
+      "glass": "false"
+     },
+     {
+      "down": "pipe|port",
+      "core": "node|x|z"
+     }
+    ]
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/steel/huge/arm_down"
+   }
+  }
+ ]
+}

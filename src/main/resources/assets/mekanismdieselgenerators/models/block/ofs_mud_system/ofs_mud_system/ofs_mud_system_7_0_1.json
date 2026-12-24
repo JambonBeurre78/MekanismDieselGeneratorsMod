@@ -1,0 +1,98 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_mud_system/ofs_mud_system",
+  "particle": "mekanismdieselgenerators:block/ofs_mud_system/ofs_mud_system"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      3.53125,
+      0.53125,
+      4.03125,
+      1.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.59375,
+      1.03125,
+      10.09375,
+      1.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tank1",
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    14,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      15.03125,
+      4.46875,
+      15.53125,
+      4.875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rib1_2",
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    2,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.5,
+      5.375,
+      9.0,
+      5.78125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.0,
+      5.375,
+      11.5,
+      5.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

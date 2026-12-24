@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant",
+  "particle": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant"
+ },
+ "elements": [
+  {
+   "name": "radiant",
+   "from": [
+    0,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.39062,
+      5.8125,
+      7.64062,
+      5.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof",
+   "from": [
+    0,
+    8,
+    3
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.5,
+      6.25,
+      14.75,
+      6.3125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.96875,
+      2.79688,
+      4.21875,
+      3.0
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.53125,
+      4.0,
+      5.78125,
+      4.20312
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

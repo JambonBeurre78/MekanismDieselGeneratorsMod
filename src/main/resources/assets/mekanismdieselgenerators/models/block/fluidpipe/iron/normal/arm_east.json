@@ -1,0 +1,39 @@
+{
+ "textures": {
+  "side": "mekanismdieselgenerators:block/fluidpipe/iron_side",
+  "in": "mekanismdieselgenerators:block/fluidpipe/iron_normal_in",
+  "particle": "mekanismdieselgenerators:block/fluidpipe/iron_side"
+ },
+ "elements": [
+  {
+   "from": [
+    12,
+    4,
+    4
+   ],
+   "to": [
+    16,
+    12,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side"
+    },
+    "south": {
+     "texture": "#side"
+    },
+    "east": {
+     "texture": "#in",
+     "cullface": "east"
+    },
+    "up": {
+     "texture": "#side"
+    },
+    "down": {
+     "texture": "#side"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_turbine/steam_turbine",
+  "particle": "mekanismdieselgenerators:block/steam_turbine/steam_turbine"
+ },
+ "elements": [
+  {
+   "name": "stator_2b",
+   "from": [
+    0,
+    10,
+    0
+   ],
+   "to": [
+    1,
+    16,
+    11
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.6875,
+      8.04688,
+      11.70312,
+      8.14062
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.01562,
+      8.32812,
+      6.1875,
+      8.42188
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.65625,
+      4.32812,
+      2.67188,
+      4.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pedestal3",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.98438,
+      3.92188,
+      14.14062,
+      4.17188
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      11.76562,
+      3.92188,
+      11.85938,
+      4.17188
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.89062,
+      3.92188,
+      11.98438,
+      4.17188
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

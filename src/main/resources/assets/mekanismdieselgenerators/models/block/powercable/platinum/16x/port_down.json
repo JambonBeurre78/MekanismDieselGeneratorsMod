@@ -1,0 +1,71 @@
+{
+ "textures": {
+  "ins": "mekanismdieselgenerators:block/powercable/insulation",
+  "h": "mekanismdieselgenerators:block/powercable/platinum_h",
+  "v": "mekanismdieselgenerators:block/powercable/platinum_v",
+  "end": "mekanismdieselgenerators:block/powercable/platinum_end_16x",
+  "lug": "mekanismdieselgenerators:block/powercable/platinum_lug",
+  "particle": "mekanismdieselgenerators:block/powercable/insulation"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    1,
+    2
+   ],
+   "to": [
+    14,
+    2,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#v"
+    },
+    "south": {
+     "texture": "#v"
+    },
+    "east": {
+     "texture": "#v"
+    },
+    "west": {
+     "texture": "#v"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    1,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#lug"
+    },
+    "south": {
+     "texture": "#lug"
+    },
+    "east": {
+     "texture": "#lug"
+    },
+    "west": {
+     "texture": "#lug"
+    },
+    "up": {
+     "texture": "#lug"
+    },
+    "down": {
+     "texture": "#lug",
+     "cullface": "down"
+    }
+   }
+  }
+ ]
+}

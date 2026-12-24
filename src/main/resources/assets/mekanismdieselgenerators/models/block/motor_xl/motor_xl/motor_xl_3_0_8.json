@@ -1,0 +1,122 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor_xl/motor_xl",
+  "particle": "mekanismdieselgenerators:block/motor_xl/motor_xl"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.28125,
+      3.84375,
+      1.78125,
+      4.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.34375,
+      0.40625,
+      4.84375,
+      0.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "frame",
+   "from": [
+    0,
+    6,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6.90625,
+      6.90625,
+      7.40625,
+      7.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "shield_nde",
+   "from": [
+    0,
+    12,
+    2
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.8125,
+      6.71875,
+      14.3125,
+      6.84375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.40625,
+      12.21875,
+      7.90625,
+      12.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pedestal",
+   "from": [
+    0,
+    6,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.75,
+      9.78125,
+      6.25,
+      10.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/loading_arm/loading_arm",
+  "particle": "mekanismdieselgenerators:block/loading_arm/loading_arm"
+ },
+ "elements": [
+  {
+   "name": "cabinet",
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    8,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.3125,
+      5.4375,
+      10.1875,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      10.3125,
+      5.4375,
+      11.1875,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      11.3125,
+      5.4375,
+      11.75,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.875,
+      5.4375,
+      12.3125,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.5625,
+      10.8125,
+      2.4375,
+      11.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

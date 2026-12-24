@@ -1,0 +1,122 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/engine",
+  "particle": "mekanismdieselgenerators:block/genset/engine"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    8
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      6.15625,
+      3.90625,
+      6.65625,
+      4.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flywheel_housing",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.4375,
+      0.40625,
+      14.9375,
+      0.90625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0.71875,
+      4.96875,
+      1.21875,
+      5.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "airbox_V",
+   "from": [
+    4,
+    8,
+    0
+   ],
+   "to": [
+    12,
+    14,
+    8
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      12.65625,
+      0.03125,
+      12.90625,
+      0.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "manifold",
+   "from": [
+    2,
+    14,
+    0
+   ],
+   "to": [
+    14,
+    16,
+    8
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.78125,
+      8.46875,
+      4.03125,
+      8.53125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.09375,
+      8.46875,
+      4.34375,
+      8.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

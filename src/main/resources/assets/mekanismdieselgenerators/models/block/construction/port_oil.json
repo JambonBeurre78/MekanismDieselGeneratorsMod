@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "mekanismdieselgenerators:block/construction/port_oil_side",
+  "top": "mekanismdieselgenerators:block/construction/port_oil_top",
+  "bottom": "mekanismdieselgenerators:block/construction/port_oil_bottom"
+ }
+}

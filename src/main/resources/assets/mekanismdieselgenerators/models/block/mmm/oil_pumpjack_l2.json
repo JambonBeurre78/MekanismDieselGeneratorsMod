@@ -1,0 +1,220 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "0": "mekanismdieselgenerators:block/mmm/oil_pumpjack_base",
+  "1": "mekanismdieselgenerators:block/mmm/oil_pumpjack_light_off",
+  "2": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen0",
+  "3": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen1",
+  "4": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen2",
+  "particle": "mekanismdieselgenerators:block/mmm/oil_pumpjack_base"
+ },
+ "elements": [
+  {
+   "name": "post_0_hi",
+   "from": [
+    8.5,
+    2,
+    6
+   ],
+   "to": [
+    11.5,
+    22,
+    9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.3125,
+      0.0,
+      15.40625,
+      0.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.3125,
+      0.0,
+      15.40625,
+      0.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "post_1_hi",
+   "from": [
+    8.5,
+    2,
+    15
+   ],
+   "to": [
+    11.5,
+    22,
+    18
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.1875,
+      0.0,
+      15.28125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.3125,
+      0.0,
+      15.40625,
+      0.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.3125,
+      0.0,
+      15.40625,
+      0.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "bearing",
+   "from": [
+    6.5,
+    22,
+    7
+   ],
+   "to": [
+    13.5,
+    26,
+    17
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.0,
+      0.875,
+      8.21875,
+      1.0
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      8.0,
+      0.875,
+      8.21875,
+      1.0
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.25,
+      0.875,
+      8.5625,
+      1.0
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      8.25,
+      0.875,
+      8.5625,
+      1.0
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.59375,
+      0.875,
+      8.8125,
+      1.1875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.59375,
+      0.875,
+      8.8125,
+      1.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

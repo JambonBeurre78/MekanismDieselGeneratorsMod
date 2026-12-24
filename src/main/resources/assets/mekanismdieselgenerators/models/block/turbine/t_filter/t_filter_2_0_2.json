@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/turbine/t_filter",
+  "particle": "mekanismdieselgenerators:block/turbine/t_filter"
+ },
+ "elements": [
+  {
+   "name": "house",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.8125,
+      4.6875,
+      2.8125,
+      5.6875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.6875,
+      2.9375,
+      12.6875,
+      3.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "plenum",
+   "from": [
+    0,
+    0.0,
+    12.0
+   ],
+   "to": [
+    16,
+    12.0,
+    16.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10.4375,
+      5.8125,
+      11.4375,
+      6.5625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.5625,
+      8.6875,
+      1.5625,
+      8.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.6875,
+      8.6875,
+      3.6875,
+      8.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

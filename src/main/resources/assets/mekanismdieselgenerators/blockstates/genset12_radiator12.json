@@ -1,0 +1,184 @@
+{
+ "variants": {
+  "cell=0,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_0_0"
+  },
+  "cell=0,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_0_0",
+   "y": 90
+  },
+  "cell=0,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_0_0",
+   "y": 180
+  },
+  "cell=0,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_0_0",
+   "y": 270
+  },
+  "cell=1,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_1_0"
+  },
+  "cell=1,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_1_0",
+   "y": 90
+  },
+  "cell=1,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_1_0",
+   "y": 180
+  },
+  "cell=1,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_1_0",
+   "y": 270
+  },
+  "cell=2,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_2_0"
+  },
+  "cell=2,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_2_0",
+   "y": 90
+  },
+  "cell=2,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_2_0",
+   "y": 180
+  },
+  "cell=2,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_0_2_0",
+   "y": 270
+  },
+  "cell=3,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_0_0"
+  },
+  "cell=3,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_0_0",
+   "y": 90
+  },
+  "cell=3,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_0_0",
+   "y": 180
+  },
+  "cell=3,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_0_0",
+   "y": 270
+  },
+  "cell=4,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_1_0"
+  },
+  "cell=4,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_1_0",
+   "y": 90
+  },
+  "cell=4,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_1_0",
+   "y": 180
+  },
+  "cell=4,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_1_0",
+   "y": 270
+  },
+  "cell=5,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_2_0"
+  },
+  "cell=5,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_2_0",
+   "y": 90
+  },
+  "cell=5,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_2_0",
+   "y": 180
+  },
+  "cell=5,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_1_2_0",
+   "y": 270
+  },
+  "cell=6,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_0_0"
+  },
+  "cell=6,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_0_0",
+   "y": 90
+  },
+  "cell=6,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_0_0",
+   "y": 180
+  },
+  "cell=6,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_0_0",
+   "y": 270
+  },
+  "cell=7,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_1_0"
+  },
+  "cell=7,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_1_0",
+   "y": 90
+  },
+  "cell=7,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_1_0",
+   "y": 180
+  },
+  "cell=7,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_1_0",
+   "y": 270
+  },
+  "cell=8,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_2_0"
+  },
+  "cell=8,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_2_0",
+   "y": 90
+  },
+  "cell=8,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_2_0",
+   "y": 180
+  },
+  "cell=8,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_2_2_0",
+   "y": 270
+  },
+  "cell=9,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_0_0"
+  },
+  "cell=9,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_0_0",
+   "y": 90
+  },
+  "cell=9,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_0_0",
+   "y": 180
+  },
+  "cell=9,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_0_0",
+   "y": 270
+  },
+  "cell=10,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_1_0"
+  },
+  "cell=10,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_1_0",
+   "y": 90
+  },
+  "cell=10,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_1_0",
+   "y": 180
+  },
+  "cell=10,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_1_0",
+   "y": 270
+  },
+  "cell=11,facing=north": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_2_0"
+  },
+  "cell=11,facing=east": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_2_0",
+   "y": 90
+  },
+  "cell=11,facing=south": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_2_0",
+   "y": 180
+  },
+  "cell=11,facing=west": {
+   "model": "mekanismdieselgenerators:block/genset12/radiator12/radiator12_3_2_0",
+   "y": 270
+  }
+ }
+}

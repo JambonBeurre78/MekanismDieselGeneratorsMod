@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/cpump/cpump",
+  "particle": "mekanismdieselgenerators:block/cpump/cpump"
+ },
+ "elements": [
+  {
+   "name": "bearing_0",
+   "from": [
+    0,
+    5,
+    0
+   ],
+   "to": [
+    1,
+    11,
+    10
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.5,
+      3.6875,
+      12.5625,
+      4.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      13.5625,
+      3.6875,
+      14.1875,
+      4.0625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.75,
+      2.0625,
+      4.8125,
+      2.6875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6.0,
+      1.9375,
+      6.0625,
+      2.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

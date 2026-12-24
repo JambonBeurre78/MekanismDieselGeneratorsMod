@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "W": {
+      "item": "minecraft:white_wool"
+    },
+    "X": {
+      "item": "mekanismdieselgenerators:exhaust_pipe"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "XWX",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:exhaust_silencer"
+  }
+}

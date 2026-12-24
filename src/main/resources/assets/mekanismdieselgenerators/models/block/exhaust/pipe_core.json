@@ -1,0 +1,77 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/exhaust/exhaust_parts",
+  "particle": "mekanismdieselgenerators:block/exhaust/exhaust_parts"
+ },
+ "elements": [
+  {
+   "name": "core",
+   "from": [
+    3,
+    3,
+    3
+   ],
+   "to": [
+    13,
+    13,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.6875,
+      1.9375,
+      9.3125,
+      2.5625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      9.4375,
+      1.9375,
+      10.0625,
+      2.5625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.1875,
+      1.9375,
+      10.8125,
+      2.5625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.9375,
+      1.9375,
+      11.5625,
+      2.5625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.6875,
+      1.9375,
+      12.3125,
+      2.5625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      12.4375,
+      1.9375,
+      13.0625,
+      2.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

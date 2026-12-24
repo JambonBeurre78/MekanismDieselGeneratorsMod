@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_cyl",
+  "particle": "mekanismdieselgenerators:block/marine6/m_cyl"
+ },
+ "elements": [
+  {
+   "name": "jacket_5_a",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    3.0,
+    16,
+    6.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.375,
+      4.39062,
+      13.42188,
+      4.64062
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.57812,
+      5.17188,
+      6.67188,
+      5.42188
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.98438,
+      5.42188,
+      15.23438,
+      5.48438
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.04688,
+      0.01562,
+      3.29688,
+      0.26562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cyl_block",
+   "from": [
+    8,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.95312,
+      8.54688,
+      1.07812,
+      8.73438
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.07812,
+      8.29688,
+      7.32812,
+      8.48438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

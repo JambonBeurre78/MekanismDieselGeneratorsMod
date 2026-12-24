@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/petrol8/engine88",
+  "particle": "mekanismdieselgenerators:block/petrol8/engine88"
+ },
+ "elements": [
+  {
+   "name": "base_tank",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    15
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.71875,
+      3.5625,
+      2.21875,
+      3.75
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.1875,
+      1.5,
+      1.6875,
+      1.96875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.5,
+      0.03125,
+      3.0,
+      0.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flywheel_housing",
+   "from": [
+    0,
+    7,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.5625,
+      0.71875,
+      12.0625,
+      1.0
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.46875,
+      2.09375,
+      2.96875,
+      2.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

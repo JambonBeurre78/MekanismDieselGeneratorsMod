@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:tin_ore",
+    "mekanismdieselgenerators:aluminum_ore",
+    "mekanismdieselgenerators:platinum_ore"
+  ]
+}

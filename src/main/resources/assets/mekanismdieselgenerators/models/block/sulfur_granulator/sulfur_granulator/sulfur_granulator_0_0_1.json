@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.78125,
+      14.09375,
+      5.28125,
+      14.21875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.34375,
+      14.09375,
+      8.84375,
+      14.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.90625,
+      0.53125,
+      15.40625,
+      1.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.46875,
+      1.53125,
+      15.96875,
+      2.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "walls",
+   "from": [
+    2,
+    4,
+    0
+   ],
+   "to": [
+    7,
+    16,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10.21875,
+      12.28125,
+      10.375,
+      12.65625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.71875,
+      12.28125,
+      2.21875,
+      12.65625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.53125,
+      11.71875,
+      0.6875,
+      12.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "skin=0": {
+   "model": "mekanismdieselgenerators:block/casing/grey"
+  },
+  "skin=1": {
+   "model": "mekanismdieselgenerators:block/casing/green"
+  },
+  "skin=2": {
+   "model": "mekanismdieselgenerators:block/casing/blue"
+  },
+  "skin=3": {
+   "model": "mekanismdieselgenerators:block/casing/raw"
+  },
+  "skin=4": {
+   "model": "mekanismdieselgenerators:block/casing/energy"
+  },
+  "skin=5": {
+   "model": "mekanismdieselgenerators:block/casing/induction"
+  },
+  "skin=6": {
+   "model": "mekanismdieselgenerators:block/casing/hazard"
+  }
+ }
+}

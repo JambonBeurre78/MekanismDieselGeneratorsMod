@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "gtceu:lpg",
+      "required": false
+    },
+    "mekanismdieselgenerators:propane",
+    "mekanismdieselgenerators:flowing_propane",
+    "mekanismdieselgenerators:butane",
+    "mekanismdieselgenerators:flowing_butane"
+  ]
+}

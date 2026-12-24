@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/turbine/t_encl",
+  "particle": "mekanismdieselgenerators:block/turbine/t_encl"
+ },
+ "elements": [
+  {
+   "name": "skid",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    16,
+    4.0,
+    16.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.46875,
+      4.96875,
+      8.96875,
+      5.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.5,
+      2.53125,
+      2.0,
+      3.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.03125,
+      0.03125,
+      4.53125,
+      0.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "walls",
+   "from": [
+    0,
+    4.0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    14.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6.84375,
+      4.53125,
+      7.34375,
+      4.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/vacuum_column/vacuum_column",
+  "particle": "mekanismdieselgenerators:block/vacuum_column/vacuum_column"
+ },
+ "elements": [
+  {
+   "name": "ring",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    15,
+    2,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      12.5,
+      6.34375,
+      12.75,
+      6.375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.75,
+      0.25,
+      10.98438,
+      0.5
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

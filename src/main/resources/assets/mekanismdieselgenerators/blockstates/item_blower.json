@@ -1,0 +1,24 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/itemtube/blower"
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/itemtube/blower"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/itemtube/blower",
+   "y": 90
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/itemtube/blower",
+   "y": 90
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/itemtube/blower"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/itemtube/blower"
+  }
+ }
+}

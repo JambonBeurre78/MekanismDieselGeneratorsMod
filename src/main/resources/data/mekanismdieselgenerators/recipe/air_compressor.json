@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "P": {
+   "tag": "mekanismdieselgenerators:steel"
+  },
+  "B": {
+   "tag": "c:buckets/empty"
+  },
+  "C": {
+   "tag": "c:ingots/andesite_alloy"
+  },
+  "S": {
+   "item": "create:shaft"
+  }
+ },
+ "pattern": [
+  "PBP",
+  "CSC",
+  "PPP"
+ ],
+ "result": {
+  "count": 1,
+  "id": "mekanismdieselgenerators:air_compressor"
+ }
+}

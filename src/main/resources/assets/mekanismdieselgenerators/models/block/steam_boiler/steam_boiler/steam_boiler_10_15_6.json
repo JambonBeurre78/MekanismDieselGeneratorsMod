@@ -1,0 +1,131 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_boiler/steam_boiler",
+  "particle": "mekanismdieselgenerators:block/steam_boiler/steam_boiler"
+ },
+ "elements": [
+  {
+   "name": "belt3_e",
+   "from": [
+    4,
+    4,
+    0
+   ],
+   "to": [
+    6,
+    10,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      6.53906,
+      4.24219,
+      6.66406,
+      4.28906
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.83594,
+      0.66406,
+      6.85156,
+      0.78906
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6.86719,
+      0.41406,
+      6.88281,
+      0.53906
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ce_1",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      4.53906,
+      2.69531,
+      4.66406,
+      2.82031
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flue_duct",
+   "from": [
+    4,
+    12,
+    0
+   ],
+   "to": [
+    9,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      2.77344,
+      4.02344,
+      2.8125,
+      4.14844
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flue_duct",
+   "from": [
+    9,
+    12,
+    0
+   ],
+   "to": [
+    14,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      12.94531,
+      4.46094,
+      13.07031,
+      4.49219
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.26562,
+      4.02344,
+      3.30469,
+      4.14844
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

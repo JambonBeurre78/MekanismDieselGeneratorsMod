@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/coker/coker",
+  "particle": "mekanismdieselgenerators:block/coker/coker"
+ },
+ "elements": [
+  {
+   "name": "d0band0_a",
+   "from": [
+    0,
+    3.98,
+    0
+   ],
+   "to": [
+    16,
+    9.02,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      4.25,
+      3.79688,
+      4.5,
+      4.04688
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.0,
+      3.79688,
+      5.25,
+      4.04688
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "d0band0_c",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    9,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      9.20312,
+      2.71875,
+      9.45312,
+      2.96875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.54688,
+      2.71875,
+      9.79688,
+      2.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

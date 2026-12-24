@@ -1,0 +1,568 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "half": "lower",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "lower",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_cream"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "lower",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_blue"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "lower",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "lower",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_cream"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "lower",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_blue"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "upper",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "upper",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_cream"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "upper",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_blue"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "upper",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "upper",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_cream"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "upper",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_blue"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "lower",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "lower",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_cream",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "lower",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "lower",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "lower",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_cream",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "lower",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "upper",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "upper",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_cream",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "upper",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "upper",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "upper",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_cream",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "upper",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "lower",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "lower",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_cream",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "lower",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "lower",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "lower",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_cream",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "lower",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "upper",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "upper",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_cream",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "upper",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "upper",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "upper",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_cream",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "upper",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "lower",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "lower",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_cream",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "lower",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_0_0_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "lower",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "lower",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_cream",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "lower",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "upper",
+    "closed": "true",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "upper",
+    "closed": "true",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_cream",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "upper",
+    "closed": "true",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_g/inc_g_0_1_0_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "upper",
+    "closed": "false",
+    "skin": "0"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "upper",
+    "closed": "false",
+    "skin": "1"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_cream",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "upper",
+    "closed": "false",
+    "skin": "2"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_1_0_blue",
+    "y": 270
+   }
+  }
+ ]
+}

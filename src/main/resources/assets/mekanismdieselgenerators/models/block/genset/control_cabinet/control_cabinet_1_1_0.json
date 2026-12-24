@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/control_cabinet",
+  "particle": "mekanismdieselgenerators:block/genset/control_cabinet"
+ },
+ "elements": [
+  {
+   "name": "body",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    12,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.6875,
+      0.9375,
+      15.4375,
+      1.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      13.6875,
+      0.9375,
+      14.5625,
+      1.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "door_1",
+   "from": [
+    12,
+    0,
+    4
+   ],
+   "to": [
+    13,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.6875,
+      4.9375,
+      4.75,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.625,
+      4.9375,
+      3.375,
+      5.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/radiator/radiator",
+  "particle": "mekanismdieselgenerators:block/radiator/radiator",
+  "c": "mekanismdieselgenerators:block/construction/controller_utilities_side"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.5625,
+      0.0625,
+      11.5625,
+      0.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.6875,
+      2.0625,
+      12.6875,
+      2.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#c"
+    },
+    "west": {
+     "uv": [
+      9.6875,
+      3.1875,
+      9.75,
+      4.1875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.875,
+      3.1875,
+      9.9375,
+      4.1875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.5625,
+      9.3125,
+      10.5625,
+      9.375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.6875,
+      9.3125,
+      11.6875,
+      9.375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

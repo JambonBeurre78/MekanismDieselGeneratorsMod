@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor_xl/motor_xl",
+  "particle": "mekanismdieselgenerators:block/motor_xl/motor_xl"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.28125,
+      1.84375,
+      1.78125,
+      2.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.34375,
+      2.40625,
+      4.84375,
+      2.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

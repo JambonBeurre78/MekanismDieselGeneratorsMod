@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "side": "mekanismdieselgenerators:block/fluidpipe/copper_side",
+  "in": "mekanismdieselgenerators:block/fluidpipe/copper_huge_in",
+  "particle": "mekanismdieselgenerators:block/fluidpipe/copper_side"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    2,
+    2
+   ],
+   "to": [
+    14,
+    14,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side"
+    },
+    "south": {
+     "texture": "#side"
+    },
+    "east": {
+     "texture": "#side"
+    },
+    "west": {
+     "texture": "#side"
+    },
+    "up": {
+     "texture": "#side"
+    },
+    "down": {
+     "texture": "#side"
+    }
+   }
+  }
+ ]
+}

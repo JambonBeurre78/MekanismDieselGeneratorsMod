@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "sulphur",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1,
+    11
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.21875,
+      15.0,
+      11.71875,
+      15.03125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.5,
+      9.4375,
+      2.0,
+      9.78125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.5,
+      7.59375,
+      3.0,
+      7.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pump",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    14,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.875,
+      11.71875,
+      9.1875,
+      12.15625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.5,
+      11.71875,
+      9.5625,
+      12.15625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.625,
+      11.71875,
+      9.6875,
+      12.15625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.15625,
+      12.96875,
+      10.46875,
+      13.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

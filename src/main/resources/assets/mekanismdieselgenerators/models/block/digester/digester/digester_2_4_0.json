@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/digester/digester",
+  "particle": "mekanismdieselgenerators:block/digester/digester"
+ },
+ "elements": [
+  {
+   "name": "dome_2_c",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.25,
+      8.84375,
+      9.75,
+      9.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.625,
+      2.59375,
+      13.125,
+      2.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser"
+ },
+ "elements": [
+  {
+   "name": "flange2_0",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.21875,
+      4.07812,
+      3.46875,
+      4.32812
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.15625,
+      4.07812,
+      5.40625,
+      4.32812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

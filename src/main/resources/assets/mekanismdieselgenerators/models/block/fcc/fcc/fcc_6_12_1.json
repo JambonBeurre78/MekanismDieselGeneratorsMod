@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fcc/fcc",
+  "particle": "mekanismdieselgenerators:block/fcc/fcc"
+ },
+ "elements": [
+  {
+   "name": "cover_a",
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.70312,
+      8.04688,
+      2.95312,
+      8.0625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.60938,
+      7.07812,
+      4.85938,
+      7.125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cover_b",
+   "from": [
+    0,
+    0,
+    3
+   ],
+   "to": [
+    13,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.71875,
+      7.76562,
+      7.92188,
+      7.79688
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.23438,
+      7.76562,
+      10.4375,
+      7.79688
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.28125,
+      5.57812,
+      4.48438,
+      5.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

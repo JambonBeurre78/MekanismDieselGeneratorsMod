@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_test_separator/ofs_test_separator",
+  "particle": "mekanismdieselgenerators:block/ofs_test_separator/ofs_test_separator"
+ },
+ "elements": [
+  {
+   "name": "gas_line",
+   "from": [
+    15,
+    0,
+    3
+   ],
+   "to": [
+    16,
+    5,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.96875,
+      3.78125,
+      4.0,
+      3.9375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.0625,
+      3.78125,
+      4.09375,
+      3.9375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.53125,
+      3.78125,
+      2.84375,
+      3.9375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.6875,
+      3.40625,
+      4.71875,
+      3.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

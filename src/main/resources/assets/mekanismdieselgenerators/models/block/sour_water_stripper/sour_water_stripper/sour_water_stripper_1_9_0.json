@@ -1,0 +1,80 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper",
+  "particle": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper"
+ },
+ "elements": [
+  {
+   "name": "col_shell_a",
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.34375,
+      2.40625,
+      0.84375,
+      2.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_b",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.59375,
+      2.40625,
+      3.09375,
+      2.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_c",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.96875,
+      9.125,
+      4.46875,
+      9.625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

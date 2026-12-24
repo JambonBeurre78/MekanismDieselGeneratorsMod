@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_plant/steam_plant",
+  "particle": "mekanismdieselgenerators:block/steam_plant/steam_plant"
+ },
+ "elements": [
+  {
+   "name": "blr1_body",
+   "from": [
+    8,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.57812,
+      7.29688,
+      11.70312,
+      7.54688
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.54688,
+      5.82812,
+      2.79688,
+      6.07812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

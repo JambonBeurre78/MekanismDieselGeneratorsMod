@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "cooler",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      3.73438,
+      5.79688,
+      3.98438,
+      6.04688
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cooler_fan_1",
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.26562,
+      11.10938,
+      5.51562,
+      11.14062
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      5.73438,
+      11.10938,
+      5.98438,
+      11.14062
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.64062,
+      9.20312,
+      3.89062,
+      9.35938
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

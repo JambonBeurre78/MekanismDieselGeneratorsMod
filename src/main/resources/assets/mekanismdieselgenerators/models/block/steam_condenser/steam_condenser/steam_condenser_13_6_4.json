@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser"
+ },
+ "elements": [
+  {
+   "name": "wbox_e_3a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    2,
+    8
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.95312,
+      7.59375,
+      2.04688,
+      7.625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.07812,
+      7.46875,
+      14.20312,
+      7.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.20312,
+      4.32812,
+      10.29688,
+      4.45312
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

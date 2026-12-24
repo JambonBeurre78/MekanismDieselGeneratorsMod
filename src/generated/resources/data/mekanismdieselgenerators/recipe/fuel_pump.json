@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": [
+      {
+        "tag": "c:buckets/empty"
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "C": [
+      {
+        "tag": "c:circuits/basic"
+      },
+      {
+        "item": "minecraft:redstone"
+      }
+    ],
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "X": {
+      "item": "mekanismdieselgenerators:engine_piston"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "XCX",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:fuel_pump"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:crude_oil",
+    "mekanismdieselgenerators:flowing_crude_oil",
+    {
+      "id": "gtceu:oil",
+      "required": false
+    },
+    {
+      "id": "gtceu:oil_light",
+      "required": false
+    },
+    {
+      "id": "gtceu:oil_medium",
+      "required": false
+    },
+    {
+      "id": "gtceu:oil_heavy",
+      "required": false
+    }
+  ]
+}

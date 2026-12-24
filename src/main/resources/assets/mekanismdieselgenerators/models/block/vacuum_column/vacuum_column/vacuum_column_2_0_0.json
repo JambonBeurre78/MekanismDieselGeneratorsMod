@@ -1,0 +1,102 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/vacuum_column/vacuum_column",
+  "particle": "mekanismdieselgenerators:block/vacuum_column/vacuum_column",
+  "c": "mekanismdieselgenerators:block/construction/controller_process_side"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      12.26562,
+      0.01562,
+      12.51562,
+      0.23438
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      12.54688,
+      1.01562,
+      12.79688,
+      1.23438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#c"
+    },
+    "west": {
+     "uv": [
+      14.03125,
+      4.96875,
+      14.04688,
+      5.21875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.07812,
+      4.96875,
+      14.09375,
+      5.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.95312,
+      6.5625,
+      1.20312,
+      6.57812
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.23438,
+      6.5625,
+      1.48438,
+      6.57812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

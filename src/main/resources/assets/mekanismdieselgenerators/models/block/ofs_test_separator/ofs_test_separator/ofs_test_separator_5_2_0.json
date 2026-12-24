@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_test_separator/ofs_test_separator",
+  "particle": "mekanismdieselgenerators:block/ofs_test_separator/ofs_test_separator"
+ },
+ "elements": [
+  {
+   "name": "v_2a",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    7,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.53125,
+      4.15625,
+      7.75,
+      4.25
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.90625,
+      4.3125,
+      4.96875,
+      4.40625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.75,
+      1.21875,
+      9.96875,
+      1.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

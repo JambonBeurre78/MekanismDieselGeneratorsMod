@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_centrifuge/ofs_centrifuge",
+  "particle": "mekanismdieselgenerators:block/ofs_centrifuge/ofs_centrifuge"
+ },
+ "elements": [
+  {
+   "name": "0_rail_e",
+   "from": [
+    12,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.4375,
+      12.625,
+      4.4375,
+      12.8125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.0625,
+      12.625,
+      7.0625,
+      12.8125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.8125,
+      0.8125,
+      13.0625,
+      1.8125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.1875,
+      0.8125,
+      13.4375,
+      1.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "M": {
+   "item": "mekanismdieselgenerators:small_motor_1"
+  },
+  "G": {
+   "item": "mekanismdieselgenerators:generator_winding"
+  },
+  "R": {
+   "tag": "c:dusts/redstone"
+  }
+ },
+ "pattern": [
+  " R ",
+  "GMG",
+  " R "
+ ],
+ "result": {
+  "count": 1,
+  "id": "mekanismdieselgenerators:small_generator_1"
+ }
+}

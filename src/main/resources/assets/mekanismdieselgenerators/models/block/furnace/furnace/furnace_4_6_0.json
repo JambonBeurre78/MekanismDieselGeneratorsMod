@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/furnace/furnace",
+  "particle": "mekanismdieselgenerators:block/furnace/furnace"
+ },
+ "elements": [
+  {
+   "name": "convection",
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.28125,
+      3.21875,
+      11.40625,
+      3.71875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.46875,
+      5.71875,
+      3.59375,
+      6.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

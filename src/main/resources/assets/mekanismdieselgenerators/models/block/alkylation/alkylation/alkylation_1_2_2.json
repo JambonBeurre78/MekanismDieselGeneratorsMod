@@ -1,0 +1,170 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/alkylation/alkylation",
+  "particle": "mekanismdieselgenerators:block/alkylation/alkylation"
+ },
+ "elements": [
+  {
+   "name": "ring",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      13.40625,
+      0.5,
+      13.65625,
+      0.75
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "dib_reboil_a",
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      3.03125,
+      4.5,
+      3.28125,
+      4.75
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "dib_reboil_b",
+   "from": [
+    2,
+    7.98,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.35938,
+      5.04688,
+      3.60938,
+      5.17188
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.32812,
+      3.42188,
+      5.54688,
+      3.67188
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "dib_reboil_c",
+   "from": [
+    13,
+    7,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.46875,
+      4.64062,
+      11.71875,
+      4.78125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0.82812,
+      3.51562,
+      0.875,
+      3.76562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "dib_shell_b",
+   "from": [
+    3,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.96875,
+      2.95312,
+      5.21875,
+      3.17188
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "dib_shell_c",
+   "from": [
+    12,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.98438,
+      2.95312,
+      2.23438,
+      3.17188
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "tower_head_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    7
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.25,
+      13.09375,
+      12.75,
+      13.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.1875,
+      10.8125,
+      4.6875,
+      11.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tower_head_c",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    11
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.65625,
+      14.5,
+      6.09375,
+      14.5625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.75,
+      14.3125,
+      10.09375,
+      14.375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.15625,
+      8.4375,
+      12.59375,
+      8.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tower_cover_c",
+   "from": [
+    6,
+    2,
+    0
+   ],
+   "to": [
+    14,
+    8,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.46875,
+      13.40625,
+      4.71875,
+      13.59375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.28125,
+      13.40625,
+      1.34375,
+      13.59375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1.40625,
+      13.40625,
+      1.46875,
+      13.59375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.3125,
+      10.65625,
+      14.5625,
+      10.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

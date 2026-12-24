@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:platinum_ore",
+    "mekanismdieselgenerators:deepslate_platinum_ore",
+    "mekanismdieselgenerators:block_raw_platinum",
+    "mekanismdieselgenerators:block_platinum"
+  ]
+}

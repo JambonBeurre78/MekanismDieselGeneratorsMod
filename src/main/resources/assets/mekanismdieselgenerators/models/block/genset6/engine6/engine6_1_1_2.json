@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset6/engine6",
+  "particle": "mekanismdieselgenerators:block/genset6/engine6"
+ },
+ "elements": [
+  {
+   "name": "head",
+   "from": [
+    0,
+    15,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      8.75,
+      0.5625,
+      9.75,
+      1.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "turbine",
+   "from": [
+    2,
+    14,
+    2
+   ],
+   "to": [
+    15,
+    16,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.375,
+      10.3125,
+      10.125,
+      10.4375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.25,
+      10.3125,
+      11.0,
+      10.4375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "compressor",
+   "from": [
+    2,
+    13,
+    14
+   ],
+   "to": [
+    15,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.8125,
+      9.375,
+      7.625,
+      9.5625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.75,
+      9.375,
+      7.875,
+      9.5625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.625,
+      9.375,
+      8.75,
+      9.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

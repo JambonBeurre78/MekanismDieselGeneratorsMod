@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/engine",
+  "particle": "mekanismdieselgenerators:block/genset/engine"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      7.46875,
+      0.03125,
+      7.96875,
+      0.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flywheel_housing",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.9375,
+      0.90625,
+      15.4375,
+      1.40625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0.21875,
+      5.46875,
+      0.71875,
+      5.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

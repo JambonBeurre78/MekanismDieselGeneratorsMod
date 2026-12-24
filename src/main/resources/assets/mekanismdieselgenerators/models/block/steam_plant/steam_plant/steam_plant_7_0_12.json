@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_plant/steam_plant",
+  "particle": "mekanismdieselgenerators:block/steam_plant/steam_plant"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.10938,
+      10.98438,
+      4.35938,
+      11.04688
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.29688,
+      10.70312,
+      6.54688,
+      10.76562
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.01562,
+      3.01562,
+      0.26562,
+      3.26562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.04688,
+      0.01562,
+      2.29688,
+      0.26562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "blr1_eco",
+   "from": [
+    12,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    14
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.32812,
+      9.45312,
+      1.39062,
+      9.64062
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.95312,
+      9.45312,
+      3.17188,
+      9.64062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

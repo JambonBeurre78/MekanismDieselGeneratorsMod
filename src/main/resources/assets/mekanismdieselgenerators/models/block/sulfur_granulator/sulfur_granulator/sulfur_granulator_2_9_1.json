@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "tower_shell_a",
+   "from": [
+    8,
+    0,
+    15
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.65625,
+      3.46875,
+      1.90625,
+      3.96875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.28125,
+      3.46875,
+      9.3125,
+      3.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tower_shell_b",
+   "from": [
+    12,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.28125,
+      3.46875,
+      6.40625,
+      3.96875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.40625,
+      3.46875,
+      7.59375,
+      3.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

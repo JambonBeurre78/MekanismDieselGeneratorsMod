@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "mekanismdieselgenerators:block/hv/hv_step_up_large_side",
+  "top": "mekanismdieselgenerators:block/hv/hv_step_up_large_top",
+  "bottom": "mekanismdieselgenerators:block/hv/hv_step_up_large_top"
+ }
+}

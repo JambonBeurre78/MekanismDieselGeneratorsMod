@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser"
+ },
+ "elements": [
+  {
+   "name": "wbox_w_3a",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.51562,
+      7.46875,
+      15.76562,
+      7.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.20312,
+      3.95312,
+      9.45312,
+      4.07812
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ring_w_3a",
+   "from": [
+    0,
+    0,
+    7
+   ],
+   "to": [
+    4,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.48438,
+      7.32812,
+      14.54688,
+      7.39062
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      5.95312,
+      7.32812,
+      6.09375,
+      7.39062
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.90625,
+      7.32812,
+      7.04688,
+      7.39062
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.21875,
+      3.07812,
+      12.28125,
+      3.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

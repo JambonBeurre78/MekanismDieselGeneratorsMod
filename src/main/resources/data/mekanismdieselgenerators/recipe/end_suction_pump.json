@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "P": {
+   "tag": "mekanismdieselgenerators:steel"
+  },
+  "M": {
+   "item": "create:mechanical_pump"
+  },
+  "S": {
+   "item": "create:shaft"
+  }
+ },
+ "pattern": [
+  " P ",
+  "PMP",
+  " S "
+ ],
+ "result": {
+  "count": 1,
+  "id": "mekanismdieselgenerators:end_suction_pump"
+ }
+}

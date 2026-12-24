@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/amine_unit/amine_unit",
+  "particle": "mekanismdieselgenerators:block/amine_unit/amine_unit"
+ },
+ "elements": [
+  {
+   "name": "abs_band0_a",
+   "from": [
+    0,
+    1.96,
+    0
+   ],
+   "to": [
+    16,
+    7.04,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.375,
+      10.60938,
+      0.625,
+      10.85938
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.375,
+      10.60938,
+      1.625,
+      10.85938
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "abs_band0_b",
+   "from": [
+    0,
+    1.98,
+    0
+   ],
+   "to": [
+    16,
+    7.02,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      7.65625,
+      9.0625,
+      7.90625,
+      9.3125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.46875,
+      9.0625,
+      8.71875,
+      9.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "abs_band0_c",
+   "from": [
+    0,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    7,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      12.78125,
+      5.03125,
+      13.03125,
+      5.28125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.21875,
+      5.04688,
+      13.46875,
+      5.29688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

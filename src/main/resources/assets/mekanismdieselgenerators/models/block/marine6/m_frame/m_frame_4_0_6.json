@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_frame",
+  "particle": "mekanismdieselgenerators:block/marine6/m_frame"
+ },
+ "elements": [
+  {
+   "name": "bedplate",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    16.0,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      10.84375,
+      12.59375,
+      11.34375,
+      13.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.46875,
+      3.78125,
+      3.96875,
+      4.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

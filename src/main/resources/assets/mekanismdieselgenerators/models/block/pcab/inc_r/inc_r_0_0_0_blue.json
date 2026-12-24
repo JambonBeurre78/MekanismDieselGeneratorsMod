@@ -1,0 +1,7 @@
+{
+ "parent": "mekanismdieselgenerators:block/pcab/inc_r/inc_r_0_0_0",
+ "textures": {
+  "0": "mekanismdieselgenerators:block/pcab/inc_r_blue",
+  "particle": "mekanismdieselgenerators:block/pcab/inc_r_blue"
+ }
+}

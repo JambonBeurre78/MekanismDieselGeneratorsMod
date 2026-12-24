@@ -1,0 +1,56 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_frame",
+  "particle": "mekanismdieselgenerators:block/marine6/m_frame"
+ },
+ "elements": [
+  {
+   "name": "frame_box",
+   "from": [
+    0,
+    0,
+    12.0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.46875,
+      7.59375,
+      7.96875,
+      8.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "chain_case",
+   "from": [
+    0,
+    0,
+    4.0
+   ],
+   "to": [
+    16,
+    16,
+    12.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.53125,
+      7.53125,
+      15.03125,
+      8.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/column/column",
+  "particle": "mekanismdieselgenerators:block/column/column"
+ },
+ "elements": [
+  {
+   "name": "shell_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.64062,
+      0.64062,
+      5.89062,
+      0.89062
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "shell_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    16,
+    9
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      9.5,
+      0.64062,
+      9.60938,
+      0.89062
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.20312,
+      0.64062,
+      3.34375,
+      0.89062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

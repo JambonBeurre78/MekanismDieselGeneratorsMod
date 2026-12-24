@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": [
+      {
+        "tag": "c:buckets/empty"
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "C": [
+      {
+        "tag": "c:circuits/basic"
+      },
+      {
+        "item": "minecraft:redstone"
+      }
+    ],
+    "F": {
+      "item": "mekanismdieselgenerators:genset_frame"
+    },
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    }
+  },
+  "pattern": [
+    " B ",
+    "CFC",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:port_fluid"
+  }
+}

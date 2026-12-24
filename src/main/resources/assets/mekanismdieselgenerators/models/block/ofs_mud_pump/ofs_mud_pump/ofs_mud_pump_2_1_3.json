@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_mud_pump/ofs_mud_pump",
+  "particle": "mekanismdieselgenerators:block/ofs_mud_pump/ofs_mud_pump"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    8
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6.21875,
+      0.21875,
+      6.53125,
+      0.71875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.53125,
+      0.21875,
+      7.78125,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "guard",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    4,
+    16,
+    15
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.34375,
+      0.15625,
+      11.46875,
+      0.65625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.8125,
+      0.15625,
+      12.03125,
+      0.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

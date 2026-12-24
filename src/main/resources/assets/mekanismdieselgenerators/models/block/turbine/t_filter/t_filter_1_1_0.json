@@ -1,0 +1,56 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/turbine/t_filter",
+  "particle": "mekanismdieselgenerators:block/turbine/t_filter"
+ },
+ "elements": [
+  {
+   "name": "house",
+   "from": [
+    0,
+    0,
+    4.0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.5625,
+      0.8125,
+      13.5625,
+      1.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "grille_n",
+   "from": [
+    0,
+    0,
+    3.0
+   ],
+   "to": [
+    16,
+    16,
+    4.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.5625,
+      6.3125,
+      3.5625,
+      7.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

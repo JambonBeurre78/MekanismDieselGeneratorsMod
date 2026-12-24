@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrotreater/hydrotreater",
+  "particle": "mekanismdieselgenerators:block/hydrotreater/hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "rx_shell_a",
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    10,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      0.15625,
+      0.34375,
+      0.65625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.6875,
+      0.15625,
+      9.71875,
+      0.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_shell_b",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    6,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.78125,
+      0.15625,
+      4.96875,
+      0.65625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.28125,
+      0.15625,
+      8.46875,
+      0.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_shell_c",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    1,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.78125,
+      0.15625,
+      9.8125,
+      0.65625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.40625,
+      0.15625,
+      4.71875,
+      0.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

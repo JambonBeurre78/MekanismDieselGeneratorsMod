@@ -1,0 +1,131 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/storage_tank/storage_tank",
+  "particle": "mekanismdieselgenerators:block/storage_tank/storage_tank"
+ },
+ "elements": [
+  {
+   "name": "shell_a",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    12,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.53125,
+      3.95312,
+      8.78125,
+      4.14062
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "shell_b",
+   "from": [
+    13,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.84375,
+      1.79688,
+      10.09375,
+      1.98438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rim_a",
+   "from": [
+    1,
+    12,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.1875,
+      4.625,
+      11.4375,
+      4.6875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.26562,
+      3.4375,
+      5.5,
+      3.6875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.01562,
+      3.4375,
+      7.25,
+      3.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rim_b",
+   "from": [
+    12,
+    11.98,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.39062,
+      4.25,
+      3.64062,
+      4.3125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0.01562,
+      2.35938,
+      0.07812,
+      2.60938
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/storage_tank/storage_tank",
+  "particle": "mekanismdieselgenerators:block/storage_tank/storage_tank"
+ },
+ "elements": [
+  {
+   "name": "shell_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      5.04688,
+      1.98438,
+      5.29688,
+      2.23438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "band1_b",
+   "from": [
+    0,
+    10,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      12.60938,
+      1.07812,
+      12.85938,
+      1.32812
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      14.01562,
+      0.07812,
+      14.26562,
+      0.32812
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "band1_c",
+   "from": [
+    0,
+    9.98,
+    0
+   ],
+   "to": [
+    15,
+    14.02,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3.75,
+      4.4375,
+      4.0,
+      4.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.125,
+      1.25,
+      5.35938,
+      1.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.875,
+      0.25,
+      6.10938,
+      0.5
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

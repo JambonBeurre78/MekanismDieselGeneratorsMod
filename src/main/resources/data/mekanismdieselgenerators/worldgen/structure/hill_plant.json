@@ -1,0 +1,7 @@
+{
+  "type": "mekanismdieselgenerators:hill_plant",
+  "biomes": "#mekanismdieselgenerators:has_structure/hill_plant",
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

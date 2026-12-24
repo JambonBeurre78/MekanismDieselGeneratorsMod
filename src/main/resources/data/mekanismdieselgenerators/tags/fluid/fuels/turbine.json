@@ -1,0 +1,18 @@
+{
+ "values": [
+  "mekanismdieselgenerators:dry_gas",
+  "mekanismdieselgenerators:compressed_gas",
+  {
+   "id": "#c:natural_gas",
+   "required": false
+  },
+  {
+   "id": "tfmg:naphtha",
+   "required": false
+  },
+  {
+   "id": "createdieselgenerators:ethanol",
+   "required": false
+  }
+ ]
+}

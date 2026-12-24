@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/separator/separator",
+  "particle": "mekanismdieselgenerators:block/separator/separator"
+ },
+ "elements": [
+  {
+   "name": "hood_b",
+   "from": [
+    11,
+    0,
+    11
+   ],
+   "to": [
+    16,
+    7,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.625,
+      3.0625,
+      2.9375,
+      3.5
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      4.8125,
+      3.0625,
+      5.125,
+      3.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.8125,
+      0.0625,
+      13.125,
+      0.375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cover_b",
+   "from": [
+    15,
+    6,
+    15
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.375,
+      8.375,
+      11.4375,
+      8.875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      12.8125,
+      8.375,
+      12.875,
+      8.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.0625,
+      3.0625,
+      0.125,
+      3.125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

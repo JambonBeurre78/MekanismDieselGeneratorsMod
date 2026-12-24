@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": [
+      {
+        "tag": "c:circuits/advanced"
+      },
+      {
+        "item": "minecraft:comparator"
+      }
+    ],
+    "F": {
+      "item": "mekanismdieselgenerators:genset_frame"
+    },
+    "K": {
+      "item": "minecraft:cauldron"
+    },
+    "U": {
+      "item": "mekanismdieselgenerators:water_pump"
+    }
+  },
+  "pattern": [
+    " U ",
+    "CFC",
+    " K "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:port_steam"
+  }
+}

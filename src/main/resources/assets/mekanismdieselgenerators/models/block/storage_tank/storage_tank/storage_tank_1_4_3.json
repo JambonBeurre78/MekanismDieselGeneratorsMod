@@ -1,0 +1,122 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/storage_tank/storage_tank",
+  "particle": "mekanismdieselgenerators:block/storage_tank/storage_tank"
+ },
+ "elements": [
+  {
+   "name": "rim_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      14.67188,
+      0.57812,
+      14.92188,
+      0.82812
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof1_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      9.51562,
+      3.35938,
+      9.76562,
+      3.60938
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof1_b",
+   "from": [
+    6,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    5,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.23438,
+      4.23438,
+      8.48438,
+      4.3125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.01562,
+      2.20312,
+      2.17188,
+      2.45312
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof2_a",
+   "from": [
+    12,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.60938,
+      4.71875,
+      1.85938,
+      4.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.04688,
+      3.26562,
+      11.10938,
+      3.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

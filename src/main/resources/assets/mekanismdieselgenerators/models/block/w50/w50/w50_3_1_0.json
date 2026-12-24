@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "pump_lt",
+   "from": [
+    8,
+    0,
+    6
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.76562,
+      7.98438,
+      0.89062,
+      8.23438
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      5.79688,
+      7.98438,
+      5.95312,
+      8.23438
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.42188,
+      9.20312,
+      8.54688,
+      9.35938
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.70312,
+      9.20312,
+      8.82812,
+      9.35938
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

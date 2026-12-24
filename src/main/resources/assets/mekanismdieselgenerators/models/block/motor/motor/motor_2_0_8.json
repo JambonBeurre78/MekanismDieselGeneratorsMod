@@ -1,0 +1,98 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor/motor",
+  "particle": "mekanismdieselgenerators:block/motor/motor"
+ },
+ "elements": [
+  {
+   "name": "baseplate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.875,
+      6.21875,
+      12.125,
+      6.28125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.5,
+      1.73438,
+      0.75,
+      1.76562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.75,
+      0.01562,
+      2.0,
+      0.04688
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cover_2b",
+   "from": [
+    0,
+    9,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      3.04688,
+      4.76562,
+      3.29688,
+      5.01562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cover_3b",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    9,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      4.09375,
+      4.76562,
+      4.34375,
+      5.01562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

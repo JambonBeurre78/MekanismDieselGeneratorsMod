@@ -1,0 +1,41 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "P": {
+   "tag": "mekanismdieselgenerators:steel"
+  },
+  "S": {
+   "item": "create:shaft"
+  },
+  "B": {
+   "tag": "c:ingots/andesite_alloy"
+  },
+  "F": {
+   "item": "mekanismdieselgenerators:genset_frame"
+  },
+  "C": [
+   {
+    "tag": "c:ingots/copper"
+   },
+   {
+    "tag": "c:ingots/copper"
+   }
+  ]
+ },
+ "pattern": [
+  "PSP",
+  "BFB",
+  "PCP"
+ ],
+ "result": {
+  "count": 1,
+  "id": "mekanismdieselgenerators:shaft_coupling"
+ }
+}

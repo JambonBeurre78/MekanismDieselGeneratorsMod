@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/column/column",
+  "particle": "mekanismdieselgenerators:block/column/column"
+ },
+ "elements": [
+  {
+   "name": "shell_b",
+   "from": [
+    14,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.04688,
+      2.64062,
+      5.07812,
+      2.89062
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      5.95312,
+      2.64062,
+      5.98438,
+      2.89062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

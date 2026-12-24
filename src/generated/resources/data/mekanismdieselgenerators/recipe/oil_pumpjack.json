@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "mekanismdieselgenerators:genset_frame"
+    },
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "U": {
+      "item": "mekanismdieselgenerators:fuel_pump"
+    },
+    "X": {
+      "item": "mekanismdieselgenerators:engine_piston"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "XFX",
+    "PUP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:oil_pumpjack"
+  }
+}

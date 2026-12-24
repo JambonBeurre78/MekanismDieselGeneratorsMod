@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrocracker/hydrocracker",
+  "particle": "mekanismdieselgenerators:block/hydrocracker/hydrocracker"
+ },
+ "elements": [
+  {
+   "name": "rxb_shell_b",
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    11,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.85938,
+      3.76562,
+      13.03125,
+      4.01562
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.28125,
+      3.76562,
+      14.32812,
+      4.01562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rxb_shell_c",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    7,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.35938,
+      3.78125,
+      12.46875,
+      4.03125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.23438,
+      3.78125,
+      11.32812,
+      4.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

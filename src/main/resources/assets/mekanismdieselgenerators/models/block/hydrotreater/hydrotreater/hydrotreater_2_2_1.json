@@ -1,0 +1,122 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrotreater/hydrotreater",
+  "particle": "mekanismdieselgenerators:block/hydrotreater/hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "rx_shell_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      9.1875,
+      4.65625,
+      9.6875,
+      5.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_shell_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.78125,
+      4.65625,
+      8.28125,
+      5.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_shell_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    1,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3.90625,
+      4.65625,
+      4.40625,
+      5.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "sep_shell_a",
+   "from": [
+    14,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.84375,
+      2.03125,
+      11.90625,
+      2.53125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      11.96875,
+      2.03125,
+      12.03125,
+      2.53125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.28125,
+      7.40625,
+      2.71875,
+      7.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

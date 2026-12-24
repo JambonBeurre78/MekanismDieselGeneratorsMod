@@ -1,0 +1,329 @@
+{
+ "parent": "minecraft:block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "housing": "mekanismdieselgenerators:block/lights/housing",
+  "housing_dark": "mekanismdieselgenerators:block/lights/housing_dark",
+  "lamp": "mekanismdieselgenerators:block/lights/tube_on",
+  "particle": "mekanismdieselgenerators:block/lights/housing"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    0,
+    0
+   ],
+   "to": [
+    11,
+    1.5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#housing"
+    },
+    "south": {
+     "texture": "#housing"
+    },
+    "east": {
+     "texture": "#housing"
+    },
+    "west": {
+     "texture": "#housing"
+    },
+    "up": {
+     "texture": "#housing"
+    },
+    "down": {
+     "texture": "#housing"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    1.5,
+    0
+   ],
+   "to": [
+    5.75,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#housing"
+    },
+    "south": {
+     "texture": "#housing"
+    },
+    "east": {
+     "texture": "#housing"
+    },
+    "west": {
+     "texture": "#housing"
+    },
+    "up": {
+     "texture": "#housing"
+    },
+    "down": {
+     "texture": "#housing"
+    }
+   }
+  },
+  {
+   "from": [
+    10.25,
+    1.5,
+    0
+   ],
+   "to": [
+    11,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#housing"
+    },
+    "south": {
+     "texture": "#housing"
+    },
+    "east": {
+     "texture": "#housing"
+    },
+    "west": {
+     "texture": "#housing"
+    },
+    "up": {
+     "texture": "#housing"
+    },
+    "down": {
+     "texture": "#housing"
+    }
+   }
+  },
+  {
+   "from": [
+    5.75,
+    1.5,
+    0
+   ],
+   "to": [
+    10.25,
+    4.5,
+    1.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#housing_dark"
+    },
+    "south": {
+     "texture": "#housing_dark"
+    },
+    "east": {
+     "texture": "#housing_dark"
+    },
+    "west": {
+     "texture": "#housing_dark"
+    },
+    "up": {
+     "texture": "#housing_dark"
+    },
+    "down": {
+     "texture": "#housing_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    5.75,
+    1.5,
+    14.5
+   ],
+   "to": [
+    10.25,
+    4.5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#housing_dark"
+    },
+    "south": {
+     "texture": "#housing_dark"
+    },
+    "east": {
+     "texture": "#housing_dark"
+    },
+    "west": {
+     "texture": "#housing_dark"
+    },
+    "up": {
+     "texture": "#housing_dark"
+    },
+    "down": {
+     "texture": "#housing_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    2,
+    1.5
+   ],
+   "to": [
+    9.5,
+    5,
+    14.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#lamp",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "south": {
+     "texture": "#lamp",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "east": {
+     "texture": "#lamp",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "west": {
+     "texture": "#lamp",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "up": {
+     "texture": "#lamp",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "down": {
+     "texture": "#lamp",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    }
+   },
+   "shade": false
+  },
+  {
+   "from": [
+    6.25,
+    1.5,
+    4.5
+   ],
+   "to": [
+    9.75,
+    5.25,
+    5.25
+   ],
+   "faces": {
+    "north": {
+     "texture": "#housing_dark"
+    },
+    "south": {
+     "texture": "#housing_dark"
+    },
+    "east": {
+     "texture": "#housing_dark"
+    },
+    "west": {
+     "texture": "#housing_dark"
+    },
+    "up": {
+     "texture": "#housing_dark"
+    },
+    "down": {
+     "texture": "#housing_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    6.25,
+    1.5,
+    10.75
+   ],
+   "to": [
+    9.75,
+    5.25,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#housing_dark"
+    },
+    "south": {
+     "texture": "#housing_dark"
+    },
+    "east": {
+     "texture": "#housing_dark"
+    },
+    "west": {
+     "texture": "#housing_dark"
+    },
+    "up": {
+     "texture": "#housing_dark"
+    },
+    "down": {
+     "texture": "#housing_dark"
+    }
+   }
+  }
+ ]
+}

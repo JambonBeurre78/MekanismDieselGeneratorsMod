@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": [
+      {
+        "tag": "c:glass_panes"
+      },
+      {
+        "item": "minecraft:glass_pane"
+      }
+    ],
+    "L": {
+      "item": "minecraft:glowstone"
+    },
+    "S": {
+      "tag": "mekanismdieselgenerators:steel"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "GLG",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:area_lamp"
+  }
+}

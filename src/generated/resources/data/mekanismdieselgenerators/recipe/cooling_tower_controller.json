@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "mekanismdieselgenerators:cooling_tower_casing"
+    },
+    "G": [
+      {
+        "tag": "c:glass_panes"
+      },
+      {
+        "item": "minecraft:glass_pane"
+      }
+    ],
+    "X": [
+      {
+        "tag": "c:circuits/advanced"
+      },
+      {
+        "item": "minecraft:comparator"
+      }
+    ]
+  },
+  "pattern": [
+    "GXG",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:cooling_tower_controller"
+  }
+}

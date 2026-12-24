@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor",
+  "particle": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor"
+ },
+ "elements": [
+  {
+   "name": "skirt",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    8,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.21875,
+      4.84375,
+      11.71875,
+      5.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.53125,
+      2.59375,
+      9.6875,
+      3.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ring",
+   "from": [
+    1,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      8.0,
+      6.125,
+      8.5,
+      6.1875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.28125,
+      1.0,
+      4.75,
+      1.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6.78125,
+      1.0,
+      7.25,
+      1.5
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

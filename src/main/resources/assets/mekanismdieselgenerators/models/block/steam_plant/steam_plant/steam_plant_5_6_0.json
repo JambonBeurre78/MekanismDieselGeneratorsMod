@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_plant/steam_plant",
+  "particle": "mekanismdieselgenerators:block/steam_plant/steam_plant"
+ },
+ "elements": [
+  {
+   "name": "blr0_roof",
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    9,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.20312,
+      10.98438,
+      9.34375,
+      11.04688
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.9375,
+      10.70312,
+      14.95312,
+      10.76562
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.84375,
+      0.01562,
+      8.98438,
+      0.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.15625,
+      2.53125,
+      10.29688,
+      2.54688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

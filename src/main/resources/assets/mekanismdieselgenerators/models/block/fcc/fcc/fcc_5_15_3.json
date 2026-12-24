@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fcc/fcc",
+  "particle": "mekanismdieselgenerators:block/fcc/fcc"
+ },
+ "elements": [
+  {
+   "name": "flue_c",
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    12,
+    16,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.26562,
+      4.29688,
+      11.39062,
+      4.54688
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.4375,
+      4.29688,
+      9.45312,
+      4.54688
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.48438,
+      4.29688,
+      9.5,
+      4.54688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

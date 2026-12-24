@@ -1,0 +1,158 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment",
+  "particle": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment"
+ },
+ "elements": [
+  {
+   "name": "wall_w",
+   "from": [
+    7,
+    0,
+    4
+   ],
+   "to": [
+    8,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.65625,
+      10.625,
+      12.6875,
+      10.875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.03125,
+      10.625,
+      9.40625,
+      10.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.46875,
+      10.1875,
+      3.5,
+      10.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wall_w",
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    7,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.34375,
+      10.625,
+      12.4375,
+      10.875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.90625,
+      10.625,
+      10.28125,
+      10.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.40625,
+      10.1875,
+      1.5,
+      10.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wall_n",
+   "from": [
+    8,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    8,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.78125,
+      10.625,
+      11.03125,
+      10.875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      11.09375,
+      10.625,
+      11.34375,
+      10.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.28125,
+      12.375,
+      10.53125,
+      12.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "water",
+   "from": [
+    8,
+    2,
+    8
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      9.59375,
+      0.03125,
+      9.84375,
+      0.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

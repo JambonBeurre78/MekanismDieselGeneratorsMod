@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/alkylation/alkylation/alkylation_6_3_1"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/alkylation/alkylation/alkylation_6_3_1",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/alkylation/alkylation/alkylation_6_3_1",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/alkylation/alkylation/alkylation_6_3_1",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/alkylation/alkylation/alkylation_6_3_1"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/alkylation/alkylation/alkylation_6_3_1"
+  }
+ }
+}

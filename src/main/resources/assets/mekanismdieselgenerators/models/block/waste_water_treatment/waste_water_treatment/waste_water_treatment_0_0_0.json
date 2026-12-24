@@ -1,0 +1,149 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment",
+  "particle": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.34375,
+      12.375,
+      6.84375,
+      12.5
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.03125,
+      11.4375,
+      0.53125,
+      11.5625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.59375,
+      11.4375,
+      9.09375,
+      11.5625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.15625,
+      0.03125,
+      7.65625,
+      0.53125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.71875,
+      4.03125,
+      8.21875,
+      4.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wall_w",
+   "from": [
+    7,
+    4,
+    4
+   ],
+   "to": [
+    8,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.28125,
+      10.1875,
+      3.3125,
+      10.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wall_w",
+   "from": [
+    4,
+    4,
+    4
+   ],
+   "to": [
+    7,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.71875,
+      10.1875,
+      1.8125,
+      10.5625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      12.8125,
+      9.6875,
+      13.1875,
+      10.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wall_n",
+   "from": [
+    8,
+    4,
+    4
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      10.1875,
+      0.28125,
+      10.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

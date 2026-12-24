@@ -1,0 +1,131 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_mud_system/ofs_mud_system",
+  "particle": "mekanismdieselgenerators:block/ofs_mud_system/ofs_mud_system"
+ },
+ "elements": [
+  {
+   "name": "frame",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.40625,
+      2.71875,
+      10.90625,
+      3.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "deck1",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    14
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10.71875,
+      10.0,
+      11.21875,
+      10.125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.875,
+      2.59375,
+      15.375,
+      3.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "deck2",
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    11,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.90625,
+      11.15625,
+      9.40625,
+      11.25
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "hood",
+   "from": [
+    0,
+    11,
+    0
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.65625,
+      10.0,
+      14.15625,
+      10.125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.0625,
+      2.65625,
+      12.5625,
+      3.15625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.5,
+      2.09375,
+      14.0,
+      2.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_ko_drum/ofs_ko_drum",
+  "particle": "mekanismdieselgenerators:block/ofs_ko_drum/ofs_ko_drum"
+ },
+ "elements": [
+  {
+   "name": "ves_0",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    10,
+    16,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.84375,
+      2.40625,
+      14.15625,
+      2.90625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      14.21875,
+      2.40625,
+      14.53125,
+      2.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.40625,
+      2.40625,
+      10.78125,
+      2.90625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.90625,
+      3.96875,
+      2.21875,
+      4.34375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ves_1a",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    8,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.53125,
+      1.75,
+      7.59375,
+      2.25
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ves_1b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    8,
+    16,
+    2
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.90625,
+      1.75,
+      7.96875,
+      2.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_exh",
+  "particle": "mekanismdieselgenerators:block/marine6/m_exh"
+ },
+ "elements": [
+  {
+   "name": "scav_port_e0",
+   "from": [
+    0.0,
+    10.0,
+    10.0
+   ],
+   "to": [
+    4.0,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.76562,
+      5.04688,
+      1.82812,
+      5.14062
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.17188,
+      4.76562,
+      14.26562,
+      4.85938
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.48438,
+      4.76562,
+      14.57812,
+      4.85938
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.10938,
+      5.01562,
+      13.17188,
+      5.10938
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

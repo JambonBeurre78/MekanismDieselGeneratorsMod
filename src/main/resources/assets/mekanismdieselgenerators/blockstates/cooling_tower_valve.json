@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "output=false": {
+   "model": "mekanismdieselgenerators:block/cooling_tower/valve_input"
+  },
+  "output=true": {
+   "model": "mekanismdieselgenerators:block/cooling_tower/valve_output"
+  }
+ }
+}

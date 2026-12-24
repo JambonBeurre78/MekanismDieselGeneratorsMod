@@ -1,0 +1,7 @@
+{
+ "parent": "mekanismdieselgenerators:block/motor_xl/motor_xl/motor_xl_0_4_2",
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor_xl/motor_xl_orange",
+  "particle": "mekanismdieselgenerators:block/motor_xl/motor_xl_orange"
+ }
+}

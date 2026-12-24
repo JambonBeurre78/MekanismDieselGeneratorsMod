@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/alkylation/alkylation",
+  "particle": "mekanismdieselgenerators:block/alkylation/alkylation"
+ },
+ "elements": [
+  {
+   "name": "settler_2b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.51562,
+      6.5,
+      12.76562,
+      6.54688
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.82812,
+      5.125,
+      7.07812,
+      5.14062
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.26562,
+      4.85938,
+      8.51562,
+      4.875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "settler_0",
+   "from": [
+    0,
+    7,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.85938,
+      5.71875,
+      13.10938,
+      5.85938
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.89062,
+      5.90625,
+      12.14062,
+      6.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "settler_1b",
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    7,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.20312,
+      6.5,
+      5.45312,
+      6.5625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.48438,
+      6.5,
+      5.73438,
+      6.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

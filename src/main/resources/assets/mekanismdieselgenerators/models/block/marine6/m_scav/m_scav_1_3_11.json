@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_scav",
+  "particle": "mekanismdieselgenerators:block/marine6/m_scav"
+ },
+ "elements": [
+  {
+   "name": "blower_motor_1",
+   "from": [
+    4.0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16.0,
+    6.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      14.78125,
+      8.84375,
+      15.15625,
+      9.34375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.90625,
+      9.46875,
+      1.09375,
+      9.96875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.71875,
+      9.78125,
+      4.09375,
+      9.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

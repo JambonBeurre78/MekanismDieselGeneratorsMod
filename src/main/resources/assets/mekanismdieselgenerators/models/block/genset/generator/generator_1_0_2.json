@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/generator",
+  "particle": "mekanismdieselgenerators:block/genset/generator"
+ },
+ "elements": [
+  {
+   "name": "skid",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.53125,
+      1.03125,
+      1.03125,
+      1.53125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.09375,
+      0.53125,
+      3.59375,
+      1.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "feet",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      7.65625,
+      2.90625,
+      8.15625,
+      3.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rib_2",
+   "from": [
+    0,
+    6,
+    6
+   ],
+   "to": [
+    16,
+    16,
+    9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.65625,
+      1.46875,
+      15.15625,
+      1.78125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0.28125,
+      3.53125,
+      0.78125,
+      3.84375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.34375,
+      6.90625,
+      2.84375,
+      7.0
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

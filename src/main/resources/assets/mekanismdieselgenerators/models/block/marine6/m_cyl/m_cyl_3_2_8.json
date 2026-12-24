@@ -1,0 +1,98 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_cyl",
+  "particle": "mekanismdieselgenerators:block/marine6/m_cyl"
+ },
+ "elements": [
+  {
+   "name": "jacket_3_a",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    6.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      9.125,
+      4.39062,
+      9.375,
+      4.64062
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "jacket_3_b",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    16.0,
+    16,
+    12.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.20312,
+      4.79688,
+      4.45312,
+      5.04688
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.89062,
+      4.79688,
+      5.07812,
+      5.04688
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "jacket_3_c",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    10.0,
+    16,
+    15.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.29688,
+      5.17188,
+      5.45312,
+      5.42188
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.95312,
+      4.39062,
+      10.1875,
+      4.64062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

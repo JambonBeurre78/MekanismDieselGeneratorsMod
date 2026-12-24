@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_glycol/ofs_glycol",
+  "particle": "mekanismdieselgenerators:block/ofs_glycol/ofs_glycol"
+ },
+ "elements": [
+  {
+   "name": "reb_0",
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.375,
+      6.96875,
+      10.875,
+      7.46875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      12.5,
+      6.96875,
+      13.0,
+      7.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

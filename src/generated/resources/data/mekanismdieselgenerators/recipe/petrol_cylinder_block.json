@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": [
+      {
+        "tag": "c:dyes/red"
+      },
+      {
+        "item": "minecraft:red_dye"
+      }
+    ],
+    "F": {
+      "item": "mekanismdieselgenerators:genset_frame"
+    },
+    "P": {
+      "tag": "c:ingots/iron"
+    },
+    "R": {
+      "item": "mekanismdieselgenerators:connecting_rod"
+    },
+    "X": {
+      "item": "mekanismdieselgenerators:engine_piston"
+    }
+  },
+  "pattern": [
+    "PXP",
+    "RFR",
+    "PDP"
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismdieselgenerators:petrol_cylinder_block"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "mekanismdieselgenerators:refinery_site",
+  "quarter": 1,
+  "biomes": "#mekanismdieselgenerators:has_structure/refinery_site",
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

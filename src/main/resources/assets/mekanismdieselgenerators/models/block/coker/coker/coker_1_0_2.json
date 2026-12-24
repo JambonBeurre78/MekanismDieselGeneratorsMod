@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/coker/coker",
+  "particle": "mekanismdieselgenerators:block/coker/coker"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      13.51562,
+      0.51562,
+      13.76562,
+      0.76562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      14.29688,
+      0.51562,
+      14.54688,
+      0.76562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

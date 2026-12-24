@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/alkylation/alkylation",
+  "particle": "mekanismdieselgenerators:block/alkylation/alkylation"
+ },
+ "elements": [
+  {
+   "name": "ring",
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.0,
+      6.40625,
+      1.23438,
+      6.4375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.51562,
+      6.40625,
+      2.75,
+      6.4375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.17188,
+      0.01562,
+      13.40625,
+      0.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor_xl/motor_xl",
+  "particle": "mekanismdieselgenerators:block/motor_xl/motor_xl"
+ },
+ "elements": [
+  {
+   "name": "rib_et4",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    3,
+    16,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.78125,
+      10.34375,
+      11.875,
+      10.84375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      11.9375,
+      10.34375,
+      12.03125,
+      10.84375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.09375,
+      10.34375,
+      12.1875,
+      10.84375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.59375,
+      12.6875,
+      3.6875,
+      12.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

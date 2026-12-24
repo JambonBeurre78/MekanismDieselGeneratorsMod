@@ -1,0 +1,93 @@
+{
+ "name": "Petrol V6 Genset",
+ "subtitle": "3.5 L V6 petrol - 45 kW (1.5.0, legacy: build the twin-turbo multiblock)",
+ "behaves_like": "petrol6",
+ "model": "mekanismdieselgenerators:petrol_v6",
+ "size": [
+  3,
+  3,
+  6
+ ],
+ "power_fe": 2304,
+ "efficiency": 0.32,
+ "rated_kw": 45,
+ "rpm": [
+  750,
+  2300,
+  2900,
+  3500
+ ],
+ "rpm_scale": 4500,
+ "sound_pitch": 0.92,
+ "exhaust": [
+  1,
+  2,
+  1
+ ],
+ "ports": [
+  {
+   "kind": "cold",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "hot",
+   "cell": [
+    0,
+    1,
+    0
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "fuel",
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "oil",
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "fe",
+   "cell": [
+    2,
+    0,
+    4
+   ],
+   "face": "east"
+  }
+ ],
+ "fans": [
+  {
+   "pos": [
+    1.5,
+    1.5,
+    0.78125
+   ],
+   "axis": "z",
+   "r": 1.0625,
+   "w": 0.25,
+   "hub": 0.1875,
+   "rgb": [
+    40,
+    42,
+    46
+   ]
+  }
+ ],
+ "legacy": true
+}

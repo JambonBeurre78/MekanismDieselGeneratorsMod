@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/cooltower/cooltower",
+  "particle": "mekanismdieselgenerators:block/cooltower/cooltower"
+ },
+ "elements": [
+  {
+   "name": "lower",
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    2,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.65625,
+      7.03125,
+      14.15625,
+      7.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.28125,
+      4.71875,
+      13.375,
+      5.21875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.4375,
+      4.71875,
+      13.53125,
+      5.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "upper",
+   "from": [
+    6,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.34375,
+      1.40625,
+      11.84375,
+      1.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

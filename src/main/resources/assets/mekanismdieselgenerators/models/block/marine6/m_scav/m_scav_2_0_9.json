@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_scav",
+  "particle": "mekanismdieselgenerators:block/marine6/m_scav"
+ },
+ "elements": [
+  {
+   "name": "blower_stand_1",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    6.0,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.71875,
+      0.78125,
+      8.21875,
+      1.28125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.40625,
+      8.15625,
+      11.59375,
+      8.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

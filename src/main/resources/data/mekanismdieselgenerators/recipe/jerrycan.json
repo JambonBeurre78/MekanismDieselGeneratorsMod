@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": {
+   "tag": "c:ingots/iron"
+  },
+  "S": {
+   "tag": "mekanismdieselgenerators:steel"
+  },
+  "B": {
+   "tag": "c:buckets/empty"
+  }
+ },
+ "pattern": [
+  " I ",
+  "SBS",
+  "SSS"
+ ],
+ "result": {
+  "id": "mekanismdieselgenerators:jerrycan",
+  "count": 1
+ }
+}

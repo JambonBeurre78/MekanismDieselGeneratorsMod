@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment/waste_water_treatment_6_2_6"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment/waste_water_treatment_6_2_6",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment/waste_water_treatment_6_2_6",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment/waste_water_treatment_6_2_6",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment/waste_water_treatment_6_2_6"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment/waste_water_treatment_6_2_6"
+  }
+ }
+}

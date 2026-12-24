@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/furnace/furnace",
+  "particle": "mekanismdieselgenerators:block/furnace/furnace"
+ },
+ "elements": [
+  {
+   "name": "radiant",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.40625,
+      7.71875,
+      3.84375,
+      8.21875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.90625,
+      7.71875,
+      4.34375,
+      8.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "window1",
+   "from": [
+    0,
+    8,
+    1
+   ],
+   "to": [
+    10,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.15625,
+      6.09375,
+      5.46875,
+      6.34375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.9375,
+      6.09375,
+      9.96875,
+      6.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      14.28125,
+      9.9375,
+      14.59375,
+      9.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

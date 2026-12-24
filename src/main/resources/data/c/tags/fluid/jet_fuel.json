@@ -1,0 +1,7 @@
+{
+ "replace": false,
+ "values": [
+  "mekanismdieselgenerators:jet_fuel",
+  "mekanismdieselgenerators:flowing_jet_fuel"
+ ]
+}

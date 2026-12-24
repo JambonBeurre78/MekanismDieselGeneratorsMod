@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      14.64062,
+      7.59375,
+      14.89062,
+      7.65625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.07812,
+      1.26562,
+      5.32812,
+      1.51562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.85938,
+      0.26562,
+      6.10938,
+      0.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

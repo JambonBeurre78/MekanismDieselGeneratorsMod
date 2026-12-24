@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/flare/flare",
+  "particle": "mekanismdieselgenerators:block/flare/flare"
+ },
+ "elements": [
+  {
+   "name": "foot_b",
+   "from": [
+    13,
+    0,
+    13
+   ],
+   "to": [
+    16,
+    5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.46875,
+      4.84375,
+      14.5625,
+      5.0
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.03125,
+      5.34375,
+      0.125,
+      5.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.03125,
+      2.84375,
+      15.125,
+      2.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

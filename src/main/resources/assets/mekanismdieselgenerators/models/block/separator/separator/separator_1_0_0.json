@@ -1,0 +1,102 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/separator/separator",
+  "particle": "mekanismdieselgenerators:block/separator/separator",
+  "c": "mekanismdieselgenerators:block/construction/controller_process_side"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    1,
+    2
+   ],
+   "to": [
+    16,
+    5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      13.375,
+      5.4375,
+      14.375,
+      6.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#c"
+    },
+    "south": {
+     "uv": [
+      4.4375,
+      4.3125,
+      5.4375,
+      5.3125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.375,
+      5.4375,
+      6.4375,
+      6.4375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.5625,
+      5.4375,
+      6.625,
+      6.4375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.5,
+      11.25,
+      3.5,
+      11.3125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.625,
+      11.25,
+      4.625,
+      11.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

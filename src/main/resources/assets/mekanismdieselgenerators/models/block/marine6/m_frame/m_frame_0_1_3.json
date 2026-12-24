@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_frame",
+  "particle": "mekanismdieselgenerators:block/marine6/m_frame"
+ },
+ "elements": [
+  {
+   "name": "fuel_rack",
+   "from": [
+    0.0,
+    0,
+    0.0
+   ],
+   "to": [
+    12.0,
+    14.0,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.09375,
+      10.78125,
+      1.46875,
+      11.21875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.84375,
+      9.09375,
+      11.34375,
+      9.53125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      13.40625,
+      9.09375,
+      13.90625,
+      9.53125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.15625,
+      9.09375,
+      2.53125,
+      9.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

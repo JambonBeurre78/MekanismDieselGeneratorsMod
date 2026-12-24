@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/cooltower/cooltower",
+  "particle": "mekanismdieselgenerators:block/cooltower/cooltower"
+ },
+ "elements": [
+  {
+   "name": "shroud_lip_b",
+   "from": [
+    0,
+    12,
+    14
+   ],
+   "to": [
+    2,
+    14.02,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.15625,
+      6.84375,
+      13.21875,
+      6.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.96875,
+      7.03125,
+      5.03125,
+      7.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.59375,
+      2.46875,
+      1.65625,
+      2.53125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.28125,
+      4.03125,
+      3.34375,
+      4.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "grille",
+   "from": [
+    0,
+    13,
+    13.98
+   ],
+   "to": [
+    2.02,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.03125,
+      7.15625,
+      10.09375,
+      7.1875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1.59375,
+      7.28125,
+      1.65625,
+      7.3125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.96875,
+      2.46875,
+      5.03125,
+      2.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

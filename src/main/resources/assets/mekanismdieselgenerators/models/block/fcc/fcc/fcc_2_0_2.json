@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fcc/fcc",
+  "particle": "mekanismdieselgenerators:block/fcc/fcc"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      14.89062,
+      0.51562,
+      15.14062,
+      0.76562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0.51562,
+      4.79688,
+      0.76562,
+      5.04688
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "skirt",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    14,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      11.78125,
+      7.76562,
+      12.03125,
+      7.95312
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

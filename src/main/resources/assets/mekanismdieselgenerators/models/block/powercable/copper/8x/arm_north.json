@@ -1,0 +1,42 @@
+{
+ "textures": {
+  "ins": "mekanismdieselgenerators:block/powercable/insulation",
+  "h": "mekanismdieselgenerators:block/powercable/copper_h",
+  "v": "mekanismdieselgenerators:block/powercable/copper_v",
+  "end": "mekanismdieselgenerators:block/powercable/copper_end_8x",
+  "lug": "mekanismdieselgenerators:block/powercable/copper_lug",
+  "particle": "mekanismdieselgenerators:block/powercable/insulation"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    3,
+    0
+   ],
+   "to": [
+    13,
+    13,
+    3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#end",
+     "cullface": "north"
+    },
+    "east": {
+     "texture": "#h"
+    },
+    "west": {
+     "texture": "#h"
+    },
+    "up": {
+     "texture": "#v"
+    },
+    "down": {
+     "texture": "#v"
+    }
+   }
+  }
+ ]
+}

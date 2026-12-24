@@ -1,0 +1,102 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_centrifuge/ofs_centrifuge",
+  "particle": "mekanismdieselgenerators:block/ofs_centrifuge/ofs_centrifuge",
+  "c": "mekanismdieselgenerators:block/construction/controller_offshore_side"
+ },
+ "elements": [
+  {
+   "name": "1_plate",
+   "from": [
+    0,
+    1,
+    2
+   ],
+   "to": [
+    16,
+    5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      4.4375,
+      7.625,
+      5.4375,
+      8.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#c"
+    },
+    "south": {
+     "uv": [
+      10.8125,
+      5.375,
+      11.8125,
+      6.375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      12.875,
+      6.5,
+      12.9375,
+      7.5
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      13.0625,
+      6.5,
+      13.125,
+      7.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.0625,
+      13.6875,
+      1.0625,
+      13.75
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.1875,
+      13.6875,
+      2.1875,
+      13.75
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

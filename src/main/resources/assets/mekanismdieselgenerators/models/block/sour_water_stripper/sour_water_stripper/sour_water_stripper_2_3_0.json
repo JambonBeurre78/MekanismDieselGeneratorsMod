@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper",
+  "particle": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper"
+ },
+ "elements": [
+  {
+   "name": "col_shell_a",
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    10,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      5.40625,
+      0.34375,
+      5.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.3125,
+      5.40625,
+      7.34375,
+      5.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_b",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    6,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.40625,
+      5.40625,
+      2.59375,
+      5.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.90625,
+      5.40625,
+      6.09375,
+      5.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_c",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    1,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.625,
+      9.6875,
+      15.65625,
+      10.1875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.53125,
+      9.6875,
+      4.84375,
+      10.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

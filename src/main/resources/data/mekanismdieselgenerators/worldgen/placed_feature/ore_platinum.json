@@ -1,0 +1,31 @@
+{
+  "feature": "mekanismdieselgenerators:ore_platinum",
+  "placement": [
+    {
+      "type": "mekanismdieselgenerators:ore_enabled",
+      "metal": "platinum"
+    },
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": -64
+        },
+        "max_inclusive": {
+          "absolute": -8
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "mekanismdieselgenerators:switchboard_tie"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "mekanismdieselgenerators:switchboard_tie",
+     "properties": {
+      "half": "lower"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "mekanismdieselgenerators:blocks/switchboard_tie"
+}

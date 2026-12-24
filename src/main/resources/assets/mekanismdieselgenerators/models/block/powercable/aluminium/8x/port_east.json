@@ -1,0 +1,71 @@
+{
+ "textures": {
+  "ins": "mekanismdieselgenerators:block/powercable/insulation",
+  "h": "mekanismdieselgenerators:block/powercable/aluminium_h",
+  "v": "mekanismdieselgenerators:block/powercable/aluminium_v",
+  "end": "mekanismdieselgenerators:block/powercable/aluminium_end_8x",
+  "lug": "mekanismdieselgenerators:block/powercable/aluminium_lug",
+  "particle": "mekanismdieselgenerators:block/powercable/insulation"
+ },
+ "elements": [
+  {
+   "from": [
+    13,
+    3,
+    3
+   ],
+   "to": [
+    15,
+    13,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#h"
+    },
+    "south": {
+     "texture": "#h"
+    },
+    "up": {
+     "texture": "#h"
+    },
+    "down": {
+     "texture": "#h"
+    }
+   }
+  },
+  {
+   "from": [
+    15,
+    2,
+    2
+   ],
+   "to": [
+    16,
+    14,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#lug"
+    },
+    "south": {
+     "texture": "#lug"
+    },
+    "east": {
+     "texture": "#lug",
+     "cullface": "east"
+    },
+    "west": {
+     "texture": "#lug"
+    },
+    "up": {
+     "texture": "#lug"
+    },
+    "down": {
+     "texture": "#lug"
+    }
+   }
+  }
+ ]
+}

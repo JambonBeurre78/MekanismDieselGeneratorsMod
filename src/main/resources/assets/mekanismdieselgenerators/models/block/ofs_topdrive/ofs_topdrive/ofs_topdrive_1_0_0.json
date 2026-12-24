@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_topdrive/ofs_topdrive",
+  "particle": "mekanismdieselgenerators:block/ofs_topdrive/ofs_topdrive"
+ },
+ "elements": [
+  {
+   "name": "quill_c",
+   "from": [
+    4,
+    1,
+    14
+   ],
+   "to": [
+    12,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.8125,
+      2.8125,
+      7.3125,
+      3.75
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.8125,
+      2.8125,
+      2.9375,
+      3.75
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.3125,
+      2.8125,
+      5.4375,
+      3.75
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.4375,
+      1.1875,
+      8.9375,
+      1.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

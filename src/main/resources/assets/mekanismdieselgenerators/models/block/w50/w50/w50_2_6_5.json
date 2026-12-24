@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "hot_box_cap",
+   "from": [
+    10,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.53125,
+      11.04688,
+      11.78125,
+      11.07812
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.51562,
+      0.98438,
+      8.60938,
+      1.23438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "mekanismdieselgenerators:hv_pin"
+    },
+    "P": {
+      "item": "minecraft:polished_andesite"
+    },
+    "S": {
+      "tag": "mekanismdieselgenerators:steel"
+    }
+  },
+  "pattern": [
+    "SIS",
+    "SSS",
+    "PSP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:hv_pylon_kit_small"
+  }
+}

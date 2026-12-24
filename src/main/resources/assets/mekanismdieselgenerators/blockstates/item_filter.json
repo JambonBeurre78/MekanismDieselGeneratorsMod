@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=south,invert=false": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter"
+  },
+  "facing=west,invert=false": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter",
+   "y": 90
+  },
+  "facing=north,invert=false": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter",
+   "y": 180
+  },
+  "facing=east,invert=false": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter",
+   "y": 270
+  },
+  "facing=south,invert=true": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter_invert"
+  },
+  "facing=west,invert=true": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter_invert",
+   "y": 90
+  },
+  "facing=north,invert=true": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter_invert",
+   "y": 180
+  },
+  "facing=east,invert=true": {
+   "model": "mekanismdieselgenerators:block/itemtube/filter_invert",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "values": [
+  "mekanismdieselgenerators:genset_frame",
+  "mekanismdieselgenerators:engine_casing",
+  "mekanismdieselgenerators:cylinder_block",
+  "mekanismdieselgenerators:radiator_core",
+  "mekanismdieselgenerators:generator_winding",
+  "mekanismdieselgenerators:turbo_casing",
+  "mekanismdieselgenerators:air_intake",
+  "mekanismdieselgenerators:fuel_tank_block",
+  "mekanismdieselgenerators:control_panel",
+  "mekanismdieselgenerators:controller_power",
+  "mekanismdieselgenerators:controller_process",
+  "mekanismdieselgenerators:controller_storage",
+  "mekanismdieselgenerators:controller_utilities",
+  "mekanismdieselgenerators:controller_offshore",
+  "mekanismdieselgenerators:controller_motor",
+  "mekanismdieselgenerators:petrol_cylinder_block",
+  "#mekanismdieselgenerators:ports"
+ ]
+}

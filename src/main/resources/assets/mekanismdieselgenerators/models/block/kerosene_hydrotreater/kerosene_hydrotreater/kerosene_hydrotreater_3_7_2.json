@@ -1,0 +1,167 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater",
+  "particle": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "rx_shell_a",
+   "from": [
+    10,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.46875,
+      2.0,
+      4.65625,
+      2.5
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.71875,
+      2.0,
+      4.90625,
+      2.5
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.53125,
+      2.0,
+      7.96875,
+      2.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_shell_b",
+   "from": [
+    13,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      11.125,
+      1.96875,
+      11.625,
+      2.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_fl_mid_a",
+   "from": [
+    8,
+    0,
+    0.98
+   ],
+   "to": [
+    16,
+    6,
+    15.02
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.9375,
+      13.59375,
+      10.1875,
+      13.78125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      10.25,
+      13.59375,
+      10.5,
+      13.78125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.53125,
+      13.90625,
+      1.96875,
+      14.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.40625,
+      10.96875,
+      8.65625,
+      11.40625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.46875,
+      10.96875,
+      9.71875,
+      11.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_fl_mid_b",
+   "from": [
+    11,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    7,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.125,
+      13.28125,
+      5.625,
+      13.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.90625,
+      8.4375,
+      11.0625,
+      8.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

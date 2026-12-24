@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/furnace/furnace",
+  "particle": "mekanismdieselgenerators:block/furnace/furnace"
+ },
+ "elements": [
+  {
+   "name": "radiant",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.40625,
+      7.15625,
+      12.90625,
+      7.65625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.40625,
+      7.71875,
+      9.84375,
+      8.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

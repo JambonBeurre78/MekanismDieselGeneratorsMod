@@ -1,0 +1,164 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrotreater/hydrotreater",
+  "particle": "mekanismdieselgenerators:block/hydrotreater/hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "rx_shell_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.53125,
+      1.15625,
+      2.03125,
+      1.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_shell_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.90625,
+      1.15625,
+      6.40625,
+      1.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_shell_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    10
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10.4375,
+      1.15625,
+      10.9375,
+      1.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_band2_b",
+   "from": [
+    0,
+    13.98,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    7
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.0,
+      12.40625,
+      13.5,
+      12.46875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.25,
+      8.15625,
+      9.75,
+      8.375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_band2_c",
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    11
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      13.46875,
+      12.625,
+      13.96875,
+      12.6875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.125,
+      12.40625,
+      2.46875,
+      12.46875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.53125,
+      12.40625,
+      2.875,
+      12.46875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.71875,
+      8.15625,
+      2.21875,
+      8.5
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

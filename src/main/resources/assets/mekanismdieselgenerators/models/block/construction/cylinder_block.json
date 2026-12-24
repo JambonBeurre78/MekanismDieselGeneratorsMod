@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "mekanismdieselgenerators:block/construction/cylinder_block_side",
+  "top": "mekanismdieselgenerators:block/construction/cylinder_block_top",
+  "bottom": "mekanismdieselgenerators:block/construction/cylinder_block_bottom"
+ }
+}

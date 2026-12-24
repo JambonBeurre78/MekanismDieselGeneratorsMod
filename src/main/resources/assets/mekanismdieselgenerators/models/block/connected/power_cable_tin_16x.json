@@ -1,0 +1,134 @@
+{
+ "loader": "mekanismdieselgenerators:connected",
+ "family": "cable",
+ "multipart": [
+  {
+   "when": {
+    "core": "node"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/core_node"
+   }
+  },
+  {
+   "when": {
+    "core": "x"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/core_x"
+   }
+  },
+  {
+   "when": {
+    "core": "y"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/core_y"
+   }
+  },
+  {
+   "when": {
+    "core": "z"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/core_z"
+   }
+  },
+  {
+   "when": {
+    "north": "cable"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/arm_north"
+   }
+  },
+  {
+   "when": {
+    "north": "port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/port_north"
+   }
+  },
+  {
+   "when": {
+    "south": "cable"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/arm_south"
+   }
+  },
+  {
+   "when": {
+    "south": "port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/port_south"
+   }
+  },
+  {
+   "when": {
+    "east": "cable"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/arm_east"
+   }
+  },
+  {
+   "when": {
+    "east": "port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/port_east"
+   }
+  },
+  {
+   "when": {
+    "west": "cable"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/arm_west"
+   }
+  },
+  {
+   "when": {
+    "west": "port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/port_west"
+   }
+  },
+  {
+   "when": {
+    "up": "cable"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/arm_up"
+   }
+  },
+  {
+   "when": {
+    "up": "port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/port_up"
+   }
+  },
+  {
+   "when": {
+    "down": "cable"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/arm_down"
+   }
+  },
+  {
+   "when": {
+    "down": "port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/powercable/tin/16x/port_down"
+   }
+  }
+ ]
+}

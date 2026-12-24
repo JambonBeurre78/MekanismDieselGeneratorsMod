@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_metering/ofs_metering",
+  "particle": "mekanismdieselgenerators:block/ofs_metering/ofs_metering"
+ },
+ "elements": [
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    3
+   ],
+   "to": [
+    12,
+    14,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.15625,
+      0.03125,
+      6.53125,
+      0.46875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.09375,
+      0.03125,
+      8.40625,
+      0.46875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.28125,
+      1.59375,
+      14.65625,
+      1.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller_trim",
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    12,
+    14,
+    14
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      7.28125,
+      0.03125,
+      7.65625,
+      0.46875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.8125,
+      0.03125,
+      8.84375,
+      0.46875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.03125,
+      4.53125,
+      4.40625,
+      4.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper",
+  "particle": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper"
+ },
+ "elements": [
+  {
+   "name": "col_band3_b",
+   "from": [
+    0,
+    12,
+    0
+   ],
+   "to": [
+    7,
+    16,
+    7
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      15.0,
+      11.8125,
+      15.21875,
+      11.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1.03125,
+      12.03125,
+      1.25,
+      12.15625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.6875,
+      6.59375,
+      11.90625,
+      6.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.03125,
+      0.40625,
+      2.34375,
+      0.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.78125,
+      0.40625,
+      6.8125,
+      0.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    16,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.03125,
+      0.40625,
+      4.21875,
+      0.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.21875,
+      0.40625,
+      5.40625,
+      0.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    1,
+    16,
+    10
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1.625,
+      10.25,
+      1.65625,
+      10.75
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.40625,
+      9.6875,
+      12.71875,
+      10.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

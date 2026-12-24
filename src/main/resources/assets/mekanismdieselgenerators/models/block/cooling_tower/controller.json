@@ -1,0 +1,86 @@
+{
+ "_comment": "Layout of Mekanism block/machine (MIT)",
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "mekanismdieselgenerators:block/cooling_tower/casing",
+  "sides": "mekanismdieselgenerators:block/cooling_tower/casing",
+  "front": "mekanismdieselgenerators:block/cooling_tower/controller_front"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#sides",
+     "cullface": "down"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#sides",
+     "cullface": "up",
+     "rotation": 180
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#front",
+     "cullface": "north"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#sides",
+     "cullface": "south"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#sides",
+     "cullface": "west"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#sides",
+     "cullface": "east"
+    }
+   }
+  }
+ ]
+}

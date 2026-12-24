@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_topdrive/ofs_topdrive",
+  "particle": "mekanismdieselgenerators:block/ofs_topdrive/ofs_topdrive"
+ },
+ "elements": [
+  {
+   "name": "gearbox",
+   "from": [
+    0,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.6875,
+      3.875,
+      14.6875,
+      4.625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.8125,
+      3.875,
+      15.8125,
+      4.625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "carriage",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.0625,
+      0.0625,
+      2.0625,
+      0.6875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.1875,
+      0.0625,
+      5.1875,
+      0.6875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.5,
+      5.75,
+      13.5,
+      6.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "adapter",
+   "from": [
+    0,
+    12,
+    14
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.9375,
+      6.625,
+      4.9375,
+      6.8125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.1875,
+      0.0625,
+      8.1875,
+      0.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

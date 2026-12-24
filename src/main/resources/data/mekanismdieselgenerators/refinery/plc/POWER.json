@@ -1,0 +1,789 @@
+{
+ "format": "nx-studio-1",
+ "tags": [
+  {
+   "name": "HMI_Start_Gens",
+   "address": "%M2.0",
+   "comment": "HMI push button: start the generators"
+  },
+  {
+   "name": "HMI_Stop_Gens",
+   "address": "%M2.1",
+   "comment": "HMI push button: stop the generators"
+  },
+  {
+   "name": "Gens_Run",
+   "address": "%M0.0",
+   "comment": "generators started"
+  },
+  {
+   "name": "AL_GenHot",
+   "address": "%M1.0",
+   "comment": "#alarm Generator above 100 C for 10 s"
+  },
+  {
+   "name": "AL_GenBroken",
+   "address": "%M1.1",
+   "comment": "#alarm Generator part broken"
+  },
+  {
+   "name": "AL_LowFuel",
+   "address": "%M1.2",
+   "comment": "#alarm Generator fuel under 5 %"
+  },
+  {
+   "name": "AL_Cooling",
+   "address": "%M1.3",
+   "comment": "#alarm Cooling tower cold basin empty or hot basin full for 20 s"
+  },
+  {
+   "name": "AL_Flare",
+   "address": "%M1.4",
+   "comment": "#alarm Flare overload: gas above 80 % for 20 s"
+  },
+  {
+   "name": "AL_KoDrum",
+   "address": "%M1.5",
+   "comment": "#alarm Knock-out drum gas above 80 %"
+  },
+  {
+   "name": "AL_MotorTrip",
+   "address": "%M1.6",
+   "comment": "#alarm Heavy motor tripped"
+  },
+  {
+   "name": "Gens_Running",
+   "address": "%MW0",
+   "comment": "generators running"
+  },
+  {
+   "name": "Gen_Load_Avg",
+   "address": "%MW1",
+   "comment": "mean generator load, %"
+  },
+  {
+   "name": "Gen_Power_kW",
+   "address": "%MW2",
+   "comment": "electrical power, kW"
+  },
+  {
+   "name": "Gen_Fuel_Min",
+   "address": "%MW3",
+   "comment": "lowest fuel level, %"
+  },
+  {
+   "name": "Gen_Temp_Max",
+   "address": "%MW4",
+   "comment": "hottest generator, C"
+  },
+  {
+   "name": "Cooling_Cold_Min",
+   "address": "%MW5",
+   "comment": "lowest cold basin level of the cooling towers, %"
+  },
+  {
+   "name": "HMI_AlmAck",
+   "address": "%M0.1",
+   "comment": "HMI: acknowledge alarms"
+  },
+  {
+   "name": "Shelved",
+   "address": "%M0.2",
+   "comment": "HMI: shelve product alarms"
+  },
+  {
+   "name": "HMI_AlmReset",
+   "address": "%M0.3",
+   "comment": "HMI: reset first-out"
+  },
+  {
+   "name": "AL_H301_Power_Stop",
+   "address": "%M0.4",
+   "comment": "#alarm Power generation "
+  },
+  {
+   "name": "Pst1",
+   "address": "%Q0.0",
+   "comment": "product 1 stopped"
+  },
+  {
+   "name": "Rc1_0",
+   "address": "%Q0.1",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc1_1",
+   "address": "%Q0.2",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc1_2",
+   "address": "%Q0.3",
+   "comment": "root cause"
+  },
+  {
+   "name": "AL_M302_Engines_Stop",
+   "address": "%M0.5",
+   "comment": "#alarm Heavy engines sto"
+  },
+  {
+   "name": "Pst2",
+   "address": "%Q0.4",
+   "comment": "product 2 stopped"
+  },
+  {
+   "name": "Rc2_0",
+   "address": "%Q0.5",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc2_1",
+   "address": "%Q0.6",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc2_2",
+   "address": "%Q0.7",
+   "comment": "root cause"
+  },
+  {
+   "name": "AL_Any",
+   "address": "%M0.6",
+   "comment": "any alarm active"
+  },
+  {
+   "name": "AL_Unack",
+   "address": "%M0.7",
+   "comment": "alarm not acknowledged"
+  },
+  {
+   "name": "Acked",
+   "address": "%M1.7",
+   "comment": "alarms acknowledged"
+  }
+ ],
+ "networks": [
+  {
+   "n": 1,
+   "title": "Process control (POWER_PLANT_1, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "POWER_PLANT_1"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Process control (POWER_PLANT_2, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "POWER_PLANT_2"
+   }
+  },
+  {
+   "n": 3,
+   "title": "Process control (ALARMS, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "ALARMS"
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "name": "POWER_PLANT_1",
+   "networks": [
+    {
+     "title": "Latch Gens_Run",
+     "lang": "LAD",
+     "a": [
+      "HMI_Start_Gens",
+      "/HMI_Stop_Gens"
+     ],
+     "comment": "POWER_PLANT - generators, steam plant, cooling and flares, PLC POWER (cyan ME network). Generator sets start when Gens_Run is on and they have fuel and are cool; hysteresis on temperature. The radiators follow their hot water level, the cooling towers and the flares are watched, motor trips and hot windings raise alarms.",
+     "b": [
+      "Gens_Run",
+      "/HMI_Stop_Gens"
+     ],
+     "out": {
+      "op": "COIL",
+      "operand": "Gens_Run"
+     },
+     "n": 1
+    },
+    {
+     "title": "SR GENSET6_1.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND GENSET6_1.FUEL_LVL > 3.0 AND GENSET6_1.TEMP < 95.0 AND NOT GENSET6_1.BROKEN, R := NOT \"Gens_Run\" OR GENSET6_1.FUEL_LVL < 1.0 OR GENSET6_1.TEMP > 110.0 OR GENSET6_1.BROKEN);\nGENSET6_1.START := L.Q1;"
+     },
+     "n": 2
+    },
+    {
+     "title": "SR GENSET6_2.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND GENSET6_2.FUEL_LVL > 3.0 AND GENSET6_2.TEMP < 95.0 AND NOT GENSET6_2.BROKEN, R := NOT \"Gens_Run\" OR GENSET6_2.FUEL_LVL < 1.0 OR GENSET6_2.TEMP > 110.0 OR GENSET6_2.BROKEN);\nGENSET6_2.START := L.Q1;"
+     },
+     "n": 3
+    },
+    {
+     "title": "SR GENSET6_3.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND GENSET6_3.FUEL_LVL > 3.0 AND GENSET6_3.TEMP < 95.0 AND NOT GENSET6_3.BROKEN, R := NOT \"Gens_Run\" OR GENSET6_3.FUEL_LVL < 1.0 OR GENSET6_3.TEMP > 110.0 OR GENSET6_3.BROKEN);\nGENSET6_3.START := L.Q1;"
+     },
+     "n": 4
+    },
+    {
+     "title": "SR GENSET6_4.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND GENSET6_4.FUEL_LVL > 3.0 AND GENSET6_4.TEMP < 95.0 AND NOT GENSET6_4.BROKEN, R := NOT \"Gens_Run\" OR GENSET6_4.FUEL_LVL < 1.0 OR GENSET6_4.TEMP > 110.0 OR GENSET6_4.BROKEN);\nGENSET6_4.START := L.Q1;"
+     },
+     "n": 5
+    },
+    {
+     "title": "SR PETROL8.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND PETROL8.FUEL_LVL > 3.0 AND PETROL8.TEMP < 95.0 AND NOT PETROL8.BROKEN, R := NOT \"Gens_Run\" OR PETROL8.FUEL_LVL < 1.0 OR PETROL8.TEMP > 110.0 OR PETROL8.BROKEN);\nPETROL8.START := L.Q1;"
+     },
+     "n": 6
+    },
+    {
+     "title": "SR W50_1.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND W50_1.FUEL_LVL > 3.0 AND W50_1.TEMP < 95.0 AND NOT W50_1.BROKEN, R := NOT \"Gens_Run\" OR W50_1.FUEL_LVL < 1.0 OR W50_1.TEMP > 110.0 OR W50_1.BROKEN);\nW50_1.START := L.Q1;"
+     },
+     "n": 7
+    },
+    {
+     "title": "SR W50_2.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND W50_2.FUEL_LVL > 3.0 AND W50_2.TEMP < 95.0 AND NOT W50_2.BROKEN, R := NOT \"Gens_Run\" OR W50_2.FUEL_LVL < 1.0 OR W50_2.TEMP > 110.0 OR W50_2.BROKEN);\nW50_2.START := L.Q1;"
+     },
+     "n": 8
+    },
+    {
+     "title": "SR HELI_1.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND HELI_1.FUEL_LVL > 3.0 AND HELI_1.TEMP < 95.0 AND NOT HELI_1.BROKEN, R := NOT \"Gens_Run\" OR HELI_1.FUEL_LVL < 1.0 OR HELI_1.TEMP > 110.0 OR HELI_1.BROKEN);\nHELI_1.START := L.Q1;"
+     },
+     "n": 9
+    },
+    {
+     "title": "SR HELI_2.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND HELI_2.FUEL_LVL > 3.0 AND HELI_2.TEMP < 95.0 AND NOT HELI_2.BROKEN, R := NOT \"Gens_Run\" OR HELI_2.FUEL_LVL < 1.0 OR HELI_2.TEMP > 110.0 OR HELI_2.BROKEN);\nHELI_2.START := L.Q1;"
+     },
+     "n": 10
+    },
+    {
+     "title": "SR HELI_3.START",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Gens_Run\" AND HELI_3.FUEL_LVL > 3.0 AND HELI_3.TEMP < 95.0 AND NOT HELI_3.BROKEN, R := NOT \"Gens_Run\" OR HELI_3.FUEL_LVL < 1.0 OR HELI_3.TEMP > 110.0 OR HELI_3.BROKEN);\nHELI_3.START := L.Q1;"
+     },
+     "n": 11
+    },
+    {
+     "title": "Write STEAM_PLANT.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "STEAM_PLANT.RUN := \"Gens_Run\";"
+     },
+     "n": 12
+    },
+    {
+     "title": "SR RADIATOR_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_1.HOT_LVL > 10.0, R := RADIATOR_1.HOT_LVL < 2.0);\nRADIATOR_1.RUN := L.Q1;"
+     },
+     "n": 13
+    },
+    {
+     "title": "SR RADIATOR_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_2.HOT_LVL > 10.0, R := RADIATOR_2.HOT_LVL < 2.0);\nRADIATOR_2.RUN := L.Q1;"
+     },
+     "n": 14
+    },
+    {
+     "title": "SR RADIATOR_3.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_3.HOT_LVL > 10.0, R := RADIATOR_3.HOT_LVL < 2.0);\nRADIATOR_3.RUN := L.Q1;"
+     },
+     "n": 15
+    },
+    {
+     "title": "SR RADIATOR_4.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_4.HOT_LVL > 10.0, R := RADIATOR_4.HOT_LVL < 2.0);\nRADIATOR_4.RUN := L.Q1;"
+     },
+     "n": 16
+    },
+    {
+     "title": "SR RADIATOR_5.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_5.HOT_LVL > 10.0, R := RADIATOR_5.HOT_LVL < 2.0);\nRADIATOR_5.RUN := L.Q1;"
+     },
+     "n": 17
+    },
+    {
+     "title": "SR RADIATOR_6.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_6.HOT_LVL > 10.0, R := RADIATOR_6.HOT_LVL < 2.0);\nRADIATOR_6.RUN := L.Q1;"
+     },
+     "n": 18
+    },
+    {
+     "title": "SR RADIATOR_7.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_7.HOT_LVL > 10.0, R := RADIATOR_7.HOT_LVL < 2.0);\nRADIATOR_7.RUN := L.Q1;"
+     },
+     "n": 19
+    },
+    {
+     "title": "SR RADIATOR_8.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_8.HOT_LVL > 10.0, R := RADIATOR_8.HOT_LVL < 2.0);\nRADIATOR_8.RUN := L.Q1;"
+     },
+     "n": 20
+    },
+    {
+     "title": "SR RADIATOR_9.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_9.HOT_LVL > 10.0, R := RADIATOR_9.HOT_LVL < 2.0);\nRADIATOR_9.RUN := L.Q1;"
+     },
+     "n": 21
+    },
+    {
+     "title": "SR RADIATOR_10.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_10.HOT_LVL > 10.0, R := RADIATOR_10.HOT_LVL < 2.0);\nRADIATOR_10.RUN := L.Q1;"
+     },
+     "n": 22
+    },
+    {
+     "title": "SR RADIATOR_11.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_11.HOT_LVL > 10.0, R := RADIATOR_11.HOT_LVL < 2.0);\nRADIATOR_11.RUN := L.Q1;"
+     },
+     "n": 23
+    },
+    {
+     "title": "SR RADIATOR_12.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := RADIATOR_12.HOT_LVL > 10.0, R := RADIATOR_12.HOT_LVL < 2.0);\nRADIATOR_12.RUN := L.Q1;"
+     },
+     "n": 24
+    },
+    {
+     "title": "Write Gens_Running",
+     "lang": "LAD",
+     "a": [],
+     "comment": "---- figures and alarms ----",
+     "out": {
+      "op": "BOX",
+      "code": "\"Gens_Running\" := (SEL(GENSET6_1.RUNNING, 0.0, 1.0) + SEL(GENSET6_2.RUNNING, 0.0, 1.0) + SEL(GENSET6_3.RUNNING, 0.0, 1.0) + SEL(GENSET6_4.RUNNING, 0.0, 1.0) + SEL(PETROL8.RUNNING, 0.0, 1.0) + SEL(W50_1.RUNNING, 0.0, 1.0) + SEL(W50_2.RUNNING, 0.0, 1.0) + SEL(HELI_1.RUNNING, 0.0, 1.0) + SEL(HELI_2.RUNNING, 0.0, 1.0) + SEL(HELI_3.RUNNING, 0.0, 1.0));"
+     },
+     "n": 25
+    },
+    {
+     "title": "Write Gen_Load_Avg",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Gen_Load_Avg\" := (GENSET6_1.LOAD + GENSET6_2.LOAD + GENSET6_3.LOAD + GENSET6_4.LOAD + PETROL8.LOAD + W50_1.LOAD + W50_2.LOAD + HELI_1.LOAD + HELI_2.LOAD + HELI_3.LOAD) / 10.0;"
+     },
+     "n": 26
+    },
+    {
+     "title": "Write Gen_Power_kW",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Gen_Power_kW\" := GENSET6_1.KW + GENSET6_2.KW + GENSET6_3.KW + GENSET6_4.KW + PETROL8.KW + W50_1.KW + W50_2.KW + HELI_1.KW + HELI_2.KW + HELI_3.KW;"
+     },
+     "n": 27
+    },
+    {
+     "title": "Write Gen_Fuel_Min",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Gen_Fuel_Min\" := MIN(GENSET6_1.FUEL_LVL, GENSET6_2.FUEL_LVL, GENSET6_3.FUEL_LVL, GENSET6_4.FUEL_LVL, PETROL8.FUEL_LVL, W50_1.FUEL_LVL, W50_2.FUEL_LVL, HELI_1.FUEL_LVL, HELI_2.FUEL_LVL, HELI_3.FUEL_LVL);"
+     },
+     "n": 28
+    },
+    {
+     "title": "Write Gen_Temp_Max",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Gen_Temp_Max\" := MAX(GENSET6_1.TEMP, GENSET6_2.TEMP, GENSET6_3.TEMP, GENSET6_4.TEMP, PETROL8.TEMP, W50_1.TEMP, W50_2.TEMP, HELI_1.TEMP, HELI_2.TEMP, HELI_3.TEMP);"
+     },
+     "n": 29
+    },
+    {
+     "title": "Timer AL_GenHot",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Gen_Temp_Max\" > 100.0, PT := T#10s, Q => \"AL_GenHot\")"
+     },
+     "n": 30
+    }
+   ]
+  },
+  {
+   "name": "POWER_PLANT_2",
+   "networks": [
+    {
+     "title": "Alarm / flag AL_GenBroken",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "GENSET6_1.BROKEN OR GENSET6_2.BROKEN OR GENSET6_3.BROKEN OR GENSET6_4.BROKEN OR PETROL8.BROKEN OR W50_1.BROKEN OR W50_2.BROKEN OR HELI_1.BROKEN OR HELI_2.BROKEN OR HELI_3.BROKEN",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_GenBroken"
+     },
+     "n": 1
+    },
+    {
+     "title": "Alarm / flag AL_LowFuel",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "\"Gens_Run\" AND \"Gen_Fuel_Min\" < 5.0",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_LowFuel"
+     },
+     "n": 2
+    },
+    {
+     "title": "Timer AL_Cooling",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := COOLTOWER_1.COLD_LVL < 5.0 OR COOLTOWER_2.COLD_LVL < 5.0 OR COOLTOWER_3.COLD_LVL < 5.0 OR COOLTOWER_4.COLD_LVL < 5.0 OR COOLTOWER_5.COLD_LVL < 5.0 OR COOLTOWER_6.COLD_LVL < 5.0 OR COOLTOWER_7.COLD_LVL < 5.0 OR COOLTOWER_8.COLD_LVL < 5.0 OR COOLTOWER_1.HOT_LVL > 95.0 OR COOLTOWER_2.HOT_LVL > 95.0 OR COOLTOWER_3.HOT_LVL > 95.0 OR COOLTOWER_4.HOT_LVL > 95.0 OR COOLTOWER_5.HOT_LVL > 95.0 OR COOLTOWER_6.HOT_LVL > 95.0 OR COOLTOWER_7.HOT_LVL > 95.0 OR COOLTOWER_8.HOT_LVL > 95.0, PT := T#20s, Q => \"AL_Cooling\")"
+     },
+     "n": 3
+    },
+    {
+     "title": "Timer AL_Flare",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := FLARE_1.GAS_LVL > 80.0 OR FLARE_2.GAS_LVL > 80.0, PT := T#20s, Q => \"AL_Flare\")"
+     },
+     "n": 4
+    },
+    {
+     "title": "Alarm / flag AL_KoDrum",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "OFS_KO_DRUM_1.GAS_LVL > 80.0 OR OFS_KO_DRUM_2.GAS_LVL > 80.0",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_KoDrum"
+     },
+     "n": 5
+    },
+    {
+     "title": "Alarm / flag AL_MotorTrip",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "MOTOR_XL_1.TRIPPED OR MOTOR_XL_2.TRIPPED",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_MotorTrip"
+     },
+     "n": 6
+    },
+    {
+     "title": "Write Cooling_Cold_Min",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Cooling_Cold_Min\" := MIN(COOLTOWER_1.COLD_LVL, COOLTOWER_2.COLD_LVL, COOLTOWER_3.COLD_LVL, COOLTOWER_4.COLD_LVL, COOLTOWER_5.COLD_LVL, COOLTOWER_6.COLD_LVL, COOLTOWER_7.COLD_LVL, COOLTOWER_8.COLD_LVL);"
+     },
+     "n": 7
+    }
+   ]
+  },
+  {
+   "name": "ALARMS",
+   "networks": [
+    {
+     "title": "Product 1 stopped: power",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm H 301: Power generation stopped. Chain walked: GENSET6 <- COOLTOWER.",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Gens_Run\" AND NOT (GENSET6_1.RUNNING OR GENSET6_2.RUNNING OR GENSET6_3.RUNNING OR GENSET6_4.RUNNING), PT := T#10s, Q => \"Pst1\")"
+     },
+     "n": 1
+    },
+    {
+     "title": "Alarm AL_H301_Power_Stop",
+     "lang": "LAD",
+     "a": [
+      "Pst1",
+      "/Shelved"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_H301_Power_Stop"
+     },
+     "n": 2
+    },
+    {
+     "title": "First-out root 1.0",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 0 of AL_H301_Power_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND NOT (GENSET6_1.FUEL_LVL < 5.0 AND GENSET6_2.FUEL_LVL < 5.0 AND GENSET6_3.FUEL_LVL < 5.0 AND GENSET6_4.FUEL_LVL < 5.0) AND NOT (\"Rc1_1\" OR \"Rc1_2\")) OR (\"Rc1_0\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_0"
+     },
+     "n": 3
+    },
+    {
+     "title": "First-out root 1.1",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 1 of AL_H301_Power_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND (GENSET6_1.FUEL_LVL < 5.0 AND GENSET6_2.FUEL_LVL < 5.0 AND GENSET6_3.FUEL_LVL < 5.0 AND GENSET6_4.FUEL_LVL < 5.0) AND NOT (COOLTOWER_1.COLD_LVL < 5.0 AND COOLTOWER_2.COLD_LVL < 5.0 AND COOLTOWER_3.COLD_LVL < 5.0 AND COOLTOWER_4.COLD_LVL < 5.0 AND COOLTOWER_5.COLD_LVL < 5.0 AND COOLTOWER_6.COLD_LVL < 5.0 AND COOLTOWER_7.COLD_LVL < 5.0 AND COOLTOWER_8.COLD_LVL < 5.0) AND NOT (\"Rc1_0\" OR \"Rc1_2\")) OR (\"Rc1_1\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_1"
+     },
+     "n": 4
+    },
+    {
+     "title": "First-out root 1.2",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 2 of AL_H301_Power_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND (GENSET6_1.FUEL_LVL < 5.0 AND GENSET6_2.FUEL_LVL < 5.0 AND GENSET6_3.FUEL_LVL < 5.0 AND GENSET6_4.FUEL_LVL < 5.0) AND (COOLTOWER_1.COLD_LVL < 5.0 AND COOLTOWER_2.COLD_LVL < 5.0 AND COOLTOWER_3.COLD_LVL < 5.0 AND COOLTOWER_4.COLD_LVL < 5.0 AND COOLTOWER_5.COLD_LVL < 5.0 AND COOLTOWER_6.COLD_LVL < 5.0 AND COOLTOWER_7.COLD_LVL < 5.0 AND COOLTOWER_8.COLD_LVL < 5.0) AND NOT (\"Rc1_0\" OR \"Rc1_1\")) OR (\"Rc1_2\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_2"
+     },
+     "n": 5
+    },
+    {
+     "title": "Product 2 stopped: power2",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm M 302: Heavy engines stopped. Chain walked: W50 <- COOLTOWER.",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Gens_Run\" AND NOT (W50_1.RUNNING OR W50_2.RUNNING), PT := T#10s, Q => \"Pst2\")"
+     },
+     "n": 6
+    },
+    {
+     "title": "Alarm AL_M302_Engines_Stop",
+     "lang": "LAD",
+     "a": [
+      "Pst2",
+      "/Shelved"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_M302_Engines_Stop"
+     },
+     "n": 7
+    },
+    {
+     "title": "First-out root 2.0",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 0 of AL_M302_Engines_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND NOT (W50_1.FUEL_LVL < 5.0 AND W50_2.FUEL_LVL < 5.0) AND NOT (\"Rc2_1\" OR \"Rc2_2\")) OR (\"Rc2_0\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_0"
+     },
+     "n": 8
+    },
+    {
+     "title": "First-out root 2.1",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 1 of AL_M302_Engines_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND (W50_1.FUEL_LVL < 5.0 AND W50_2.FUEL_LVL < 5.0) AND NOT (COOLTOWER_1.COLD_LVL < 5.0 AND COOLTOWER_2.COLD_LVL < 5.0 AND COOLTOWER_3.COLD_LVL < 5.0 AND COOLTOWER_4.COLD_LVL < 5.0 AND COOLTOWER_5.COLD_LVL < 5.0 AND COOLTOWER_6.COLD_LVL < 5.0 AND COOLTOWER_7.COLD_LVL < 5.0 AND COOLTOWER_8.COLD_LVL < 5.0) AND NOT (\"Rc2_0\" OR \"Rc2_2\")) OR (\"Rc2_1\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_1"
+     },
+     "n": 9
+    },
+    {
+     "title": "First-out root 2.2",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 2 of AL_M302_Engines_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND (W50_1.FUEL_LVL < 5.0 AND W50_2.FUEL_LVL < 5.0) AND (COOLTOWER_1.COLD_LVL < 5.0 AND COOLTOWER_2.COLD_LVL < 5.0 AND COOLTOWER_3.COLD_LVL < 5.0 AND COOLTOWER_4.COLD_LVL < 5.0 AND COOLTOWER_5.COLD_LVL < 5.0 AND COOLTOWER_6.COLD_LVL < 5.0 AND COOLTOWER_7.COLD_LVL < 5.0 AND COOLTOWER_8.COLD_LVL < 5.0) AND NOT (\"Rc2_0\" OR \"Rc2_1\")) OR (\"Rc2_2\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_2"
+     },
+     "n": 10
+    },
+    {
+     "title": "Any alarm",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm summary for the banner on every HMI screen.",
+     "cond": "\"AL_GenHot\" OR \"AL_GenBroken\" OR \"AL_LowFuel\" OR \"AL_Cooling\" OR \"AL_Flare\" OR \"AL_KoDrum\" OR \"AL_MotorTrip\" OR \"AL_H301_Power_Stop\" OR \"AL_M302_Engines_Stop\"",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_Any"
+     },
+     "n": 11
+    },
+    {
+     "title": "Alarms acknowledged",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Ack latches while an alarm is active; it falls with the last alarm.",
+     "cond": "\"AL_Any\" AND (\"HMI_AlmAck\" OR \"Acked\")",
+     "out": {
+      "op": "COIL",
+      "operand": "Acked"
+     },
+     "n": 12
+    },
+    {
+     "title": "Alarm not acknowledged",
+     "lang": "LAD",
+     "a": [
+      "AL_Any",
+      "/Acked"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_Unack"
+     },
+     "n": 13
+    }
+   ]
+  }
+ ]
+}

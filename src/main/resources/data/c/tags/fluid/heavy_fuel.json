@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:heavy_fuel",
+    "mekanismdieselgenerators:flowing_heavy_fuel",
+    {
+      "id": "gtceu:heavy_fuel",
+      "required": false
+    },
+    {
+      "id": "gtceu:sulfuric_heavy_fuel",
+      "required": false
+    }
+  ]
+}

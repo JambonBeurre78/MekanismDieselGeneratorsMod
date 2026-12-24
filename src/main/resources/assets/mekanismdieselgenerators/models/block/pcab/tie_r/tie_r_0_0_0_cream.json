@@ -1,0 +1,7 @@
+{
+ "parent": "mekanismdieselgenerators:block/pcab/tie_r/tie_r_0_0_0",
+ "textures": {
+  "0": "mekanismdieselgenerators:block/pcab/tie_r_cream",
+  "particle": "mekanismdieselgenerators:block/pcab/tie_r_cream"
+ }
+}

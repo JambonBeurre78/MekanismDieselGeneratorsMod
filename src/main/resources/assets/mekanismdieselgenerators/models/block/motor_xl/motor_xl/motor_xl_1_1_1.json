@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor_xl/motor_xl",
+  "particle": "mekanismdieselgenerators:block/motor_xl/motor_xl"
+ },
+ "elements": [
+  {
+   "name": "frame",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.34375,
+      6.40625,
+      5.84375,
+      6.90625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      11.40625,
+      1.65625,
+      11.59375,
+      2.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "shield_de",
+   "from": [
+    6,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    16,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.625,
+      6.21875,
+      12.9375,
+      6.71875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.1875,
+      6.21875,
+      15.375,
+      6.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

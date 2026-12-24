@@ -1,0 +1,220 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "0": "mekanismdieselgenerators:block/mmm/oil_pumpjack_base",
+  "1": "mekanismdieselgenerators:block/mmm/oil_pumpjack_light_off",
+  "2": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen0",
+  "3": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen1",
+  "4": "mekanismdieselgenerators:block/mmm/oil_pumpjack_screen2",
+  "particle": "mekanismdieselgenerators:block/mmm/oil_pumpjack_base"
+ },
+ "elements": [
+  {
+   "name": "post_0_lo",
+   "from": [
+    8,
+    -9,
+    5
+   ],
+   "to": [
+    12,
+    18,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.75,
+      0.0,
+      14.875,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      14.75,
+      0.0,
+      14.875,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.90625,
+      0.0,
+      15.0,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.90625,
+      0.0,
+      15.0,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.03125,
+      0.0,
+      15.15625,
+      0.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.03125,
+      0.0,
+      15.15625,
+      0.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "post_1_lo",
+   "from": [
+    8,
+    -9,
+    16
+   ],
+   "to": [
+    12,
+    18,
+    19
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.75,
+      0.0,
+      14.875,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      14.75,
+      0.0,
+      14.875,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.90625,
+      0.0,
+      15.0,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.90625,
+      0.0,
+      15.0,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.03125,
+      0.0,
+      15.15625,
+      0.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.03125,
+      0.0,
+      15.15625,
+      0.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "post_brace",
+   "from": [
+    8,
+    16,
+    8
+   ],
+   "to": [
+    12,
+    18,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.4375,
+      0.0,
+      15.5625,
+      0.0625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      15.4375,
+      0.0,
+      15.5625,
+      0.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.59375,
+      0.0,
+      15.84375,
+      0.0625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.59375,
+      0.0,
+      15.84375,
+      0.0625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.875,
+      0.0,
+      16.0,
+      0.25
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.875,
+      0.0,
+      16.0,
+      0.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

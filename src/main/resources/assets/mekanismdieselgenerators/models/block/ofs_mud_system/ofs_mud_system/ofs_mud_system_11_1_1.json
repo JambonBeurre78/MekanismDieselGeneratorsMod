@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_mud_system/ofs_mud_system",
+  "particle": "mekanismdieselgenerators:block/ofs_mud_system/ofs_mud_system"
+ },
+ "elements": [
+  {
+   "name": "tank2",
+   "from": [
+    9,
+    0,
+    0
+   ],
+   "to": [
+    14,
+    14,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3.40625,
+      7.3125,
+      3.90625,
+      7.75
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0.25,
+      6.75,
+      0.40625,
+      7.25
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rib2_2",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    2,
+    14,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.5,
+      5.84375,
+      5.0,
+      6.28125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.0,
+      5.84375,
+      7.5,
+      6.28125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.09375,
+      0.5,
+      15.15625,
+      1.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof2",
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    14,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      4.84375,
+      11.4375,
+      5.34375,
+      11.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.34375,
+      2.53125,
+      5.78125,
+      3.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

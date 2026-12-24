@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "ring_96_0",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.80469,
+      5.04688,
+      13.92188,
+      5.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.5,
+      5.10156,
+      0.61719,
+      5.11719
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.09375,
+      0.00781,
+      13.21094,
+      0.125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

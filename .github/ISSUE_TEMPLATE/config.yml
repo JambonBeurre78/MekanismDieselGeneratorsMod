@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help (Discord)
+    url: https://discord.gg/s3vz8nFWxE
+    about: For questions, setup help and discussion, please use Discord instead of the issue tracker.
+  - name: CurseForge page
+    url: https://www.curseforge.com/minecraft/mc-mods/mekanism-diesel-generator
+    about: Downloads, description and comments.

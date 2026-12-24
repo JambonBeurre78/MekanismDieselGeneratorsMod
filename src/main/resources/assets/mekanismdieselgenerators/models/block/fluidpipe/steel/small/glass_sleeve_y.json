@@ -1,0 +1,78 @@
+{
+ "textures": {
+  "side": "mekanismdieselgenerators:block/fluidpipe/steel_side",
+  "glass": "mekanismdieselgenerators:block/fluidpipe/steel_glass",
+  "particle": "mekanismdieselgenerators:block/fluidpipe/steel_side"
+ },
+ "elements": [
+  {
+   "from": [
+    5.5,
+    1.0,
+    5.25
+   ],
+   "to": [
+    10.5,
+    15.0,
+    5.25
+   ],
+   "faces": {
+    "north": {
+     "texture": "#glass"
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    1.0,
+    10.75
+   ],
+   "to": [
+    10.5,
+    15.0,
+    10.75
+   ],
+   "faces": {
+    "south": {
+     "texture": "#glass"
+    }
+   }
+  },
+  {
+   "from": [
+    10.75,
+    1.0,
+    5.5
+   ],
+   "to": [
+    10.75,
+    15.0,
+    10.5
+   ],
+   "faces": {
+    "east": {
+     "texture": "#glass"
+    }
+   }
+  },
+  {
+   "from": [
+    5.25,
+    1.0,
+    5.5
+   ],
+   "to": [
+    5.25,
+    15.0,
+    10.5
+   ],
+   "faces": {
+    "west": {
+     "texture": "#glass"
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:translucent"
+}

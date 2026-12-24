@@ -1,0 +1,11 @@
+{
+  "values": [
+    "mekanismdieselgenerators:methane",
+    "mekanismdieselgenerators:refinery_gas",
+    {"id": "#c:methane", "required": false},
+    {"id": "#c:natural_gas", "required": false},
+    {"id": "#c:lng", "required": false},
+    {"id": "#c:liquefied_natural_gas", "required": false},
+    {"id": "modern_industrialization:methane", "required": false}
+  ]
+}

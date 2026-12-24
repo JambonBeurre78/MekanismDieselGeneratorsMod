@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser"
+ },
+ "elements": [
+  {
+   "name": "shell_a_0",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    6,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      12.35938,
+      0.26562,
+      12.51562,
+      0.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flange1_0",
+   "from": [
+    10,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.34375,
+      3.95312,
+      0.59375,
+      4.07812
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.28125,
+      3.95312,
+      2.53125,
+      4.07812
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.45312,
+      0.34375,
+      7.54688,
+      0.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flange1_1a",
+   "from": [
+    10,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.25,
+      6.0625,
+      0.5,
+      6.1875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.0,
+      6.0625,
+      2.25,
+      6.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor",
+  "particle": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor"
+ },
+ "elements": [
+  {
+   "name": "band",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    11,
+    2,
+    6
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.15625,
+      2.59375,
+      3.5,
+      2.65625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      5.25,
+      2.59375,
+      5.59375,
+      2.65625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.84375,
+      2.59375,
+      5.96875,
+      2.65625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.625,
+      5.59375,
+      14.96875,
+      5.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

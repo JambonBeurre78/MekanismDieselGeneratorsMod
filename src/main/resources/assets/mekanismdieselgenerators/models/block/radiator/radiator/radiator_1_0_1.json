@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/radiator/radiator",
+  "particle": "mekanismdieselgenerators:block/radiator/radiator"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      10.5625,
+      0.9375,
+      11.5625,
+      1.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.6875,
+      1.0625,
+      12.6875,
+      2.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

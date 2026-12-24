@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/turbine/t_alt",
+  "particle": "mekanismdieselgenerators:block/turbine/t_alt"
+ },
+ "elements": [
+  {
+   "name": "cabinet",
+   "from": [
+    0,
+    0,
+    2.0
+   ],
+   "to": [
+    10.0,
+    16,
+    14.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.03125,
+      0.40625,
+      11.34375,
+      0.90625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      15.03125,
+      0.40625,
+      15.34375,
+      0.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.03125,
+      2.46875,
+      0.40625,
+      2.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "door_2",
+   "from": [
+    0,
+    0,
+    14.0
+   ],
+   "to": [
+    8.0,
+    16,
+    15.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.78125,
+      2.40625,
+      3.03125,
+      2.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.875,
+      2.40625,
+      3.90625,
+      2.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

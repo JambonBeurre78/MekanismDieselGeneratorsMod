@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "P": {
+   "item": "mekanismdieselgenerators:exhaust_pipe"
+  },
+  "S": {
+   "item": "mekanismdieselgenerators:exhaust_stack"
+  },
+  "I": {
+   "tag": "c:ingots/iron"
+  }
+ },
+ "pattern": [
+  "I",
+  "S",
+  "P"
+ ],
+ "result": {
+  "count": 1,
+  "id": "mekanismdieselgenerators:train_exhaust"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator",
+  "particle": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator"
+ },
+ "elements": [
+  {
+   "name": "1_rail_s",
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.28125,
+      10.1875,
+      11.78125,
+      10.28125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      12.59375,
+      10.1875,
+      13.09375,
+      10.28125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.28125,
+      9.625,
+      9.78125,
+      9.75
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.59375,
+      9.625,
+      11.09375,
+      9.75
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

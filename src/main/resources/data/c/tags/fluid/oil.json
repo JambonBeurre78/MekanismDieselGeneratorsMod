@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:crude_oil",
+    "mekanismdieselgenerators:flowing_crude_oil",
+    {
+      "id": "gtceu:oil",
+      "required": false
+    }
+  ]
+}

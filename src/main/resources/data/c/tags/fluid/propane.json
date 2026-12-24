@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:propane",
+    "mekanismdieselgenerators:flowing_propane"
+  ]
+}

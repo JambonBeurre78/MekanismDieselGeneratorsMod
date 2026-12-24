@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/turbo",
+  "particle": "mekanismdieselgenerators:block/genset/turbo"
+ },
+ "elements": [
+  {
+   "name": "aftercooler_R",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    10,
+    16,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.5625,
+      2.1875,
+      7.1875,
+      3.1875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      8.5625,
+      2.1875,
+      9.1875,
+      3.1875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.3125,
+      2.1875,
+      13.1875,
+      3.1875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.9375,
+      4.6875,
+      12.5625,
+      5.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

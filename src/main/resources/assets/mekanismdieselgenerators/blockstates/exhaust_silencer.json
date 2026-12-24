@@ -1,0 +1,15 @@
+{
+ "variants": {
+  "axis=z": {
+   "model": "mekanismdieselgenerators:block/exhaust/silencer"
+  },
+  "axis=x": {
+   "model": "mekanismdieselgenerators:block/exhaust/silencer",
+   "y": 90
+  },
+  "axis=y": {
+   "model": "mekanismdieselgenerators:block/exhaust/silencer",
+   "x": 90
+  }
+ }
+}

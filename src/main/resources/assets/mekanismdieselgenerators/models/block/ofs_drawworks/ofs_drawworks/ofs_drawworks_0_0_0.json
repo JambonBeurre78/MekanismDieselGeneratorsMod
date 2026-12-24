@@ -1,0 +1,68 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_drawworks/ofs_drawworks",
+  "particle": "mekanismdieselgenerators:block/ofs_drawworks/ofs_drawworks"
+ },
+ "elements": [
+  {
+   "name": "rail6",
+   "from": [
+    0,
+    1,
+    5
+   ],
+   "to": [
+    16,
+    5,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.28125,
+      4.75,
+      15.78125,
+      4.875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0.03125,
+      4.96875,
+      0.53125,
+      5.09375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.15625,
+      5.34375,
+      1.46875,
+      5.46875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.34375,
+      3.46875,
+      4.84375,
+      3.78125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.40625,
+      3.46875,
+      8.90625,
+      3.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

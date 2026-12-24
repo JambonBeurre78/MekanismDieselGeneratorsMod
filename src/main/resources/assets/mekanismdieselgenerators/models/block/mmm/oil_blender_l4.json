@@ -1,0 +1,150 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "1": "mekanismdieselgenerators:block/mmm/oil_blender_base",
+  "2": "mekanismdieselgenerators:block/mmm/oil_blender_fan_off",
+  "3": "mekanismdieselgenerators:block/mmm/oil_blender_screen0",
+  "4": "mekanismdieselgenerators:block/mmm/oil_blender_screen1",
+  "particle": "mekanismdieselgenerators:block/mmm/oil_blender_base"
+ },
+ "elements": [
+  {
+   "name": "drive",
+   "from": [
+    5,
+    14,
+    5
+   ],
+   "to": [
+    11,
+    20,
+    11
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.5625,
+      2.625,
+      14.9375,
+      3.0
+     ],
+     "texture": "#1"
+    },
+    "south": {
+     "uv": [
+      14.5625,
+      2.625,
+      14.9375,
+      3.0
+     ],
+     "texture": "#1"
+    },
+    "east": {
+     "uv": [
+      14.5625,
+      2.625,
+      14.9375,
+      3.0
+     ],
+     "texture": "#1"
+    },
+    "west": {
+     "uv": [
+      14.5625,
+      2.625,
+      14.9375,
+      3.0
+     ],
+     "texture": "#1"
+    },
+    "up": {
+     "uv": [
+      15.0,
+      2.625,
+      15.375,
+      3.0
+     ],
+     "texture": "#1"
+    },
+    "down": {
+     "uv": [
+      15.0,
+      2.625,
+      15.375,
+      3.0
+     ],
+     "texture": "#1"
+    }
+   }
+  },
+  {
+   "name": "drive_ring",
+   "from": [
+    4.5,
+    17,
+    4.5
+   ],
+   "to": [
+    11.5,
+    18,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.4375,
+      2.625,
+      15.875,
+      2.6875
+     ],
+     "texture": "#1"
+    },
+    "south": {
+     "uv": [
+      15.4375,
+      2.625,
+      15.875,
+      2.6875
+     ],
+     "texture": "#1"
+    },
+    "east": {
+     "uv": [
+      15.4375,
+      2.625,
+      15.875,
+      2.6875
+     ],
+     "texture": "#1"
+    },
+    "west": {
+     "uv": [
+      15.4375,
+      2.625,
+      15.875,
+      2.6875
+     ],
+     "texture": "#1"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      3.625,
+      8.4375,
+      4.0625
+     ],
+     "texture": "#1"
+    },
+    "down": {
+     "uv": [
+      8.0,
+      3.625,
+      8.4375,
+      4.0625
+     ],
+     "texture": "#1"
+    }
+   }
+  }
+ ]
+}

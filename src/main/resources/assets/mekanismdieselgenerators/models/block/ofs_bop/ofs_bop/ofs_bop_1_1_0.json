@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_bop/ofs_bop",
+  "particle": "mekanismdieselgenerators:block/ofs_bop/ofs_bop"
+ },
+ "elements": [
+  {
+   "name": "spool_b",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.0625,
+      7.0625,
+      6.0625,
+      7.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "spool_c",
+   "from": [
+    3,
+    0,
+    12
+   ],
+   "to": [
+    13,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0625,
+      8.0625,
+      0.6875,
+      8.3125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.6875,
+      7.0625,
+      1.9375,
+      7.3125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      4.5625,
+      7.0625,
+      4.8125,
+      7.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "body0",
+   "from": [
+    0,
+    4,
+    12
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.1875,
+      4.0625,
+      14.1875,
+      4.8125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.1875,
+      3.4375,
+      4.1875,
+      3.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

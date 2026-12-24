@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_alt",
+  "particle": "mekanismdieselgenerators:block/marine6/m_alt"
+ },
+ "elements": [
+  {
+   "name": "terminal_box",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    8.0,
+    14.0,
+    4.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.71875,
+      7.46875,
+      0.96875,
+      7.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.90625,
+      6.28125,
+      13.03125,
+      6.71875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.46875,
+      8.28125,
+      2.71875,
+      8.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

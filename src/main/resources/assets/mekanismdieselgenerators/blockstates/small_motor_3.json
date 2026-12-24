@@ -1,0 +1,119 @@
+{
+ "variants": {
+  "facing=north,skin=0": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_grey"
+  },
+  "facing=north,skin=1": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_blue"
+  },
+  "facing=north,skin=2": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_green"
+  },
+  "facing=north,skin=3": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_orange"
+  },
+  "facing=north,skin=4": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_white"
+  },
+  "facing=east,skin=0": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_grey",
+   "y": 90
+  },
+  "facing=east,skin=1": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_blue",
+   "y": 90
+  },
+  "facing=east,skin=2": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_green",
+   "y": 90
+  },
+  "facing=east,skin=3": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_orange",
+   "y": 90
+  },
+  "facing=east,skin=4": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_white",
+   "y": 90
+  },
+  "facing=south,skin=0": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_grey",
+   "y": 180
+  },
+  "facing=south,skin=1": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_blue",
+   "y": 180
+  },
+  "facing=south,skin=2": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_green",
+   "y": 180
+  },
+  "facing=south,skin=3": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_orange",
+   "y": 180
+  },
+  "facing=south,skin=4": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_white",
+   "y": 180
+  },
+  "facing=west,skin=0": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_grey",
+   "y": 270
+  },
+  "facing=west,skin=1": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_blue",
+   "y": 270
+  },
+  "facing=west,skin=2": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_green",
+   "y": 270
+  },
+  "facing=west,skin=3": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_orange",
+   "y": 270
+  },
+  "facing=west,skin=4": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_white",
+   "y": 270
+  },
+  "facing=up,skin=0": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_grey",
+   "x": 270
+  },
+  "facing=up,skin=1": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_blue",
+   "x": 270
+  },
+  "facing=up,skin=2": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_green",
+   "x": 270
+  },
+  "facing=up,skin=3": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_orange",
+   "x": 270
+  },
+  "facing=up,skin=4": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_white",
+   "x": 270
+  },
+  "facing=down,skin=0": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_grey",
+   "x": 90
+  },
+  "facing=down,skin=1": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_blue",
+   "x": 90
+  },
+  "facing=down,skin=2": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_green",
+   "x": 90
+  },
+  "facing=down,skin=3": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_orange",
+   "x": 90
+  },
+  "facing=down,skin=4": {
+   "model": "mekanismdieselgenerators:block/smotor3/smotor3/smotor3_0_0_0_vertical_white",
+   "x": 90
+  }
+ }
+}

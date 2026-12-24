@@ -1,0 +1,7 @@
+{
+  "item_settings": {
+    "display_name": {"translate": "item.mekanismdieselgenerators.guide"},
+    "tooltip_lines": [{"translate": "item.mekanismdieselgenerators.guide.tooltip", "color": "gray"}]
+  },
+  "default_language": "en_us"
+}

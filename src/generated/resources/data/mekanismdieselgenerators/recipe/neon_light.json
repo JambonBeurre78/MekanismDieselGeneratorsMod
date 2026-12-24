@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": [
+      {
+        "tag": "c:glass_panes"
+      },
+      {
+        "item": "minecraft:glass_pane"
+      }
+    ],
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "L": [
+      {
+        "tag": "c:dusts/glowstone"
+      },
+      {
+        "item": "minecraft:glowstone_dust"
+      }
+    ]
+  },
+  "pattern": [
+    "III",
+    "GLG"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanismdieselgenerators:neon_light"
+  }
+}

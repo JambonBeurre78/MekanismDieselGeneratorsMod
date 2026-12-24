@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "P": {
+   "tag": "mekanismdieselgenerators:steel"
+  },
+  "M": {
+   "item": "mekanismdieselgenerators:small_motor_1"
+  },
+  "G": {
+   "item": "mekanismdieselgenerators:generator_winding"
+  }
+ },
+ "pattern": [
+  "PGP",
+  "MPM",
+  "PPP"
+ ],
+ "result": {
+  "count": 1,
+  "id": "mekanismdieselgenerators:small_motor_2"
+ }
+}

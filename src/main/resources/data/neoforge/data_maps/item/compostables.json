@@ -1,0 +1,10 @@
+{
+ "values": {
+  "mekanismdieselgenerators:press_cake": {
+   "chance": 0.65
+  },
+  "mekanismdieselgenerators:oily_sludge": {
+   "chance": 0.3
+  }
+ }
+}

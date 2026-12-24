@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": [
+      {
+        "item": "minecraft:dried_kelp"
+      },
+      {
+        "item": "minecraft:black_wool"
+      }
+    ],
+    "M": {
+      "tag": "c:ingots/platinum"
+    }
+  },
+  "pattern": [
+    "KMK"
+  ],
+  "result": {
+    "count": 3,
+    "id": "mekanismdieselgenerators:power_cable_platinum_1x"
+  }
+}

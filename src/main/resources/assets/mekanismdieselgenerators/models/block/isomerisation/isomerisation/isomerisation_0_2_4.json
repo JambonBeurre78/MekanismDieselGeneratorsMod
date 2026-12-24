@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/isomerisation/isomerisation",
+  "particle": "mekanismdieselgenerators:block/isomerisation/isomerisation"
+ },
+ "elements": [
+  {
+   "name": "ring_0_0",
+   "from": [
+    1,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    15
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.54688,
+      11.60938,
+      2.78125,
+      11.64062
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      4.78125,
+      11.60938,
+      5.01562,
+      11.64062
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.04688,
+      6.75,
+      9.28125,
+      6.98438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

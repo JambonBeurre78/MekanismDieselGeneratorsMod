@@ -1,0 +1,7 @@
+{
+ "values": [
+  "mekanismdieselgenerators:gas_oil",
+  "mekanismdieselgenerators:flowing_gas_oil",
+  {"id": "#c:kerosene", "required": false}
+ ]
+}

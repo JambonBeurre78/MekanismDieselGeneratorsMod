@@ -1,0 +1,7 @@
+{
+ "parent": "mekanismdieselgenerators:block/smotor2/smotor2/smotor2_0_0_0_vertical",
+ "textures": {
+  "0": "mekanismdieselgenerators:block/smotor2/smotor2_blue",
+  "particle": "mekanismdieselgenerators:block/smotor2/smotor2_blue"
+ }
+}

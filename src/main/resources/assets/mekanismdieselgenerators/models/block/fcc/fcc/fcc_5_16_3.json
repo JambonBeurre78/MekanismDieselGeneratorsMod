@@ -1,0 +1,68 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fcc/fcc",
+  "particle": "mekanismdieselgenerators:block/fcc/fcc"
+ },
+ "elements": [
+  {
+   "name": "flue_lip_c",
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    12,
+    6,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.85938,
+      8.67188,
+      2.98438,
+      8.76562
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      12.67188,
+      8.54688,
+      12.70312,
+      8.64062
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.73438,
+      8.54688,
+      12.76562,
+      8.64062
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.29688,
+      7.35938,
+      5.42188,
+      7.39062
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.45312,
+      7.07812,
+      5.57812,
+      7.10938
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

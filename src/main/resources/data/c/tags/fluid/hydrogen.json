@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:hydrogen",
+    "mekanismdieselgenerators:flowing_hydrogen",
+    {
+      "id": "gtceu:hydrogen",
+      "required": false
+    }
+  ]
+}

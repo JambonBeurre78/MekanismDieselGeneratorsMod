@@ -1,0 +1,104 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/generator",
+  "particle": "mekanismdieselgenerators:block/genset/generator"
+ },
+ "elements": [
+  {
+   "name": "core",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.03125,
+      2.46875,
+      10.53125,
+      2.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rib_0",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.90625,
+      0.46875,
+      6.40625,
+      0.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "endbell_front",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.21875,
+      4.15625,
+      6.71875,
+      4.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "coupling",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.15625,
+      4.03125,
+      13.65625,
+      4.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/reformer/reformer",
+  "particle": "mekanismdieselgenerators:block/reformer/reformer"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.78125,
+      12.9375,
+      7.28125,
+      13.0625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.15625,
+      8.53125,
+      3.65625,
+      9.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.71875,
+      8.53125,
+      5.21875,
+      9.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

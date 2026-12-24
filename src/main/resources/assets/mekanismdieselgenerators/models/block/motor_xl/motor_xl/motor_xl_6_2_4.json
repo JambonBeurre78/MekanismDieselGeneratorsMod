@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor_xl/motor_xl",
+  "particle": "mekanismdieselgenerators:block/motor_xl/motor_xl"
+ },
+ "elements": [
+  {
+   "name": "tbox",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.65625,
+      7.65625,
+      13.15625,
+      8.15625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.03125,
+      7.65625,
+      11.40625,
+      8.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

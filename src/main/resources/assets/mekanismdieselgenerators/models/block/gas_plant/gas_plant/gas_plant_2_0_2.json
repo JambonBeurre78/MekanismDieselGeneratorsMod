@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      13.85156,
+      0.24219,
+      13.97656,
+      0.36719
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.99219,
+      0.25781,
+      14.11719,
+      0.38281
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

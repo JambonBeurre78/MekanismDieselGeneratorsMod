@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "sulphur",
+   "from": [
+    0,
+    0,
+    5
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.96875,
+      15.0,
+      10.46875,
+      15.03125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.5,
+      7.59375,
+      2.0,
+      7.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.5,
+      9.4375,
+      3.0,
+      9.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

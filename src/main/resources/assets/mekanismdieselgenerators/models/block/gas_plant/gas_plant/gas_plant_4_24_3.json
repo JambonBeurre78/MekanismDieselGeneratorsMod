@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "deb_shell_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.13281,
+      0.28906,
+      5.16406,
+      0.41406
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.74219,
+      0.28906,
+      7.78125,
+      0.41406
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "lpg",
+   "from": [
+    2,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.35156,
+      4.78125,
+      6.46094,
+      4.79688
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      11.08594,
+      4.78125,
+      11.11719,
+      4.79688
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.83594,
+      4.78125,
+      6.94531,
+      4.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

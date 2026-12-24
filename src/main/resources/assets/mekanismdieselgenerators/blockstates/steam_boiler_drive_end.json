@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/steam_boiler/steam_boiler/steam_boiler_10_0_5"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/steam_boiler/steam_boiler/steam_boiler_10_0_5",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/steam_boiler/steam_boiler/steam_boiler_10_0_5",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/steam_boiler/steam_boiler/steam_boiler_10_0_5",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/steam_boiler/steam_boiler/steam_boiler_10_0_5"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/steam_boiler/steam_boiler/steam_boiler_10_0_5"
+  }
+ }
+}

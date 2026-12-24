@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_glycol/ofs_glycol",
+  "particle": "mekanismdieselgenerators:block/ofs_glycol/ofs_glycol"
+ },
+ "elements": [
+  {
+   "name": "reb_1a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.4375,
+      10.625,
+      2.9375,
+      10.65625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.125,
+      7.40625,
+      14.625,
+      7.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "reb_2a",
+   "from": [
+    0,
+    1,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.1875,
+      11.375,
+      5.6875,
+      11.46875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.59375,
+      8.375,
+      8.09375,
+      8.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

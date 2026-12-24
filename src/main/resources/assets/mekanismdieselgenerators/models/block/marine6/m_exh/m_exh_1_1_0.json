@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_exh",
+  "particle": "mekanismdieselgenerators:block/marine6/m_exh"
+ },
+ "elements": [
+  {
+   "name": "air_cooler",
+   "from": [
+    0,
+    0.0,
+    4.0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.57812,
+      0.51562,
+      5.82812,
+      0.76562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      14.26562,
+      3.10938,
+      14.51562,
+      3.29688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

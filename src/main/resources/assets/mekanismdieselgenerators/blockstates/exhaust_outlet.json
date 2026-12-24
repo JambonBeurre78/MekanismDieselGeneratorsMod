@@ -1,0 +1,82 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_core",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_down",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_core",
+    "x": 90,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_down",
+    "x": 90,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_core",
+    "x": 90,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_down",
+    "x": 90,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_core",
+    "x": 90,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/exhaust/stack_down",
+    "x": 90,
+    "y": 270
+   }
+  }
+ ]
+}

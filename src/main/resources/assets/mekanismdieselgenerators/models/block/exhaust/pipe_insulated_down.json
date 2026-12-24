@@ -1,0 +1,119 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/exhaust/exhaust_parts",
+  "particle": "mekanismdieselgenerators:block/exhaust/exhaust_parts"
+ },
+ "elements": [
+  {
+   "name": "arm_down",
+   "from": [
+    3,
+    1,
+    3
+   ],
+   "to": [
+    13,
+    3,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.0625,
+      3.5625,
+      13.6875,
+      3.6875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      13.8125,
+      3.5625,
+      14.4375,
+      3.6875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.5625,
+      3.5625,
+      15.1875,
+      3.6875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.3125,
+      3.5625,
+      15.9375,
+      3.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ring_down",
+   "from": [
+    2,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    1,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.4375,
+      4.0625,
+      5.1875,
+      4.125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      5.3125,
+      4.0625,
+      6.0625,
+      4.125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.1875,
+      4.0625,
+      6.9375,
+      4.125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.0625,
+      4.0625,
+      7.8125,
+      4.125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.6875,
+      1.0625,
+      3.4375,
+      1.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

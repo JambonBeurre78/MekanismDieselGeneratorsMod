@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_cyl",
+  "particle": "mekanismdieselgenerators:block/marine6/m_cyl"
+ },
+ "elements": [
+  {
+   "name": "exh_duct_5",
+   "from": [
+    0,
+    6.0,
+    10.0
+   ],
+   "to": [
+    16.0,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.32812,
+      6.04688,
+      0.57812,
+      6.20312
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.26562,
+      6.04688,
+      3.35938,
+      6.20312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.29688,
+      6.10938,
+      1.54688,
+      6.20312
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

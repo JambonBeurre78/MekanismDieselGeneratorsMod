@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment",
+  "particle": "mekanismdieselgenerators:block/waste_water_treatment/waste_water_treatment"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      9.65625,
+      11.625,
+      10.15625,
+      11.75
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.53125,
+      4.03125,
+      2.03125,
+      4.53125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.09375,
+      0.03125,
+      5.59375,
+      0.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tank_c",
+   "from": [
+    15,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.90625,
+      8.6875,
+      0.9375,
+      9.0625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.40625,
+      7.5,
+      6.53125,
+      7.875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

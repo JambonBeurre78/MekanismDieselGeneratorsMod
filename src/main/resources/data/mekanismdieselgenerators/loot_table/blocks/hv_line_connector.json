@@ -1,0 +1,82 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "mekanismdieselgenerators:hv_pin",
+     "conditions": [
+      {
+       "condition": "minecraft:block_state_property",
+       "block": "mekanismdieselgenerators:hv_line_connector",
+       "properties": {
+        "kind": "pin"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "mekanismdieselgenerators:hv_hang",
+     "conditions": [
+      {
+       "condition": "minecraft:block_state_property",
+       "block": "mekanismdieselgenerators:hv_line_connector",
+       "properties": {
+        "kind": "hang_top"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "mekanismdieselgenerators:hv_hang",
+     "conditions": [
+      {
+       "condition": "minecraft:block_state_property",
+       "block": "mekanismdieselgenerators:hv_line_connector",
+       "properties": {
+        "kind": "hang_mid"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "mekanismdieselgenerators:hv_hang",
+     "conditions": [
+      {
+       "condition": "minecraft:block_state_property",
+       "block": "mekanismdieselgenerators:hv_line_connector",
+       "properties": {
+        "kind": "hang_bot"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "mekanismdieselgenerators:hv_earth",
+     "conditions": [
+      {
+       "condition": "minecraft:block_state_property",
+       "block": "mekanismdieselgenerators:hv_line_connector",
+       "properties": {
+        "kind": "earth"
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "mekanismdieselgenerators:blocks/hv_line_connector"
+}

@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "cac_r",
+   "from": [
+    10,
+    2,
+    2
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.26562,
+      6.95312,
+      2.35938,
+      7.17188
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      2.39062,
+      6.95312,
+      2.48438,
+      7.17188
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.35938,
+      6.95312,
+      3.57812,
+      7.17188
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      15.54688,
+      8.26562,
+      15.64062,
+      8.48438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

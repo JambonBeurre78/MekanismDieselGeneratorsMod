@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "gtceu:steam",
+      "required": false
+    },
+    "mekanismdieselgenerators:steam",
+    "mekanismdieselgenerators:flowing_steam",
+    "mekanismdieselgenerators:superheated_steam",
+    "mekanismdieselgenerators:flowing_superheated_steam"
+  ]
+}

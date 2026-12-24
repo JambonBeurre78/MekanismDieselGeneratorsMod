@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/turbine/t_filter",
+  "particle": "mekanismdieselgenerators:block/turbine/t_filter"
+ },
+ "elements": [
+  {
+   "name": "hood",
+   "from": [
+    0,
+    8.0,
+    0
+   ],
+   "to": [
+    16,
+    14.0,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      2.9375,
+      0.9375,
+      3.9375,
+      1.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.8125,
+      0.9375,
+      8.8125,
+      1.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

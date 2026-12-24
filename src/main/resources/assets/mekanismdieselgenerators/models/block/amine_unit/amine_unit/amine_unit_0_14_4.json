@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/amine_unit/amine_unit",
+  "particle": "mekanismdieselgenerators:block/amine_unit/amine_unit"
+ },
+ "elements": [
+  {
+   "name": "abs_band2_b",
+   "from": [
+    15,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    7,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      3.26562,
+      12.15625,
+      3.28125,
+      12.23438
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      4.84375,
+      12.15625,
+      4.85938,
+      12.23438
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.64062,
+      9.5625,
+      10.65625,
+      9.57812
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.45312,
+      8.79688,
+      11.46875,
+      8.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

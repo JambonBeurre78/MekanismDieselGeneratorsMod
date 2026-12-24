@@ -1,0 +1,98 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_boiler/steam_boiler",
+  "particle": "mekanismdieselgenerators:block/steam_boiler/steam_boiler"
+ },
+ "elements": [
+  {
+   "name": "zone",
+   "from": [
+    12,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      10.67188,
+      2.60156,
+      10.79688,
+      2.72656
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wbox_w1",
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    12,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.24219,
+      3.46094,
+      4.36719,
+      3.58594
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "throat_w1",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    10,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.16406,
+      4.02344,
+      4.17969,
+      4.10156
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.46094,
+      4.02344,
+      0.55469,
+      4.10156
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.19531,
+      4.05469,
+      4.21094,
+      4.14844
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

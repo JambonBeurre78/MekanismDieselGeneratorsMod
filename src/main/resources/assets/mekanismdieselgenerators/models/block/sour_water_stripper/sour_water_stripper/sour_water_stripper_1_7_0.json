@@ -1,0 +1,164 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper",
+  "particle": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper"
+ },
+ "elements": [
+  {
+   "name": "col_band1_b",
+   "from": [
+    0,
+    11.98,
+    9
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.5,
+      11.8125,
+      6.0,
+      11.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.1875,
+      7.3125,
+      7.6875,
+      7.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_band1_c",
+   "from": [
+    0,
+    12,
+    5
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.40625,
+      12.03125,
+      9.90625,
+      12.15625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.53125,
+      11.28125,
+      14.875,
+      11.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.90625,
+      11.59375,
+      1.25,
+      11.71875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0.03125,
+      7.46875,
+      0.53125,
+      7.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_a",
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.34375,
+      3.40625,
+      0.84375,
+      3.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_b",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.59375,
+      3.40625,
+      3.09375,
+      3.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "col_shell_c",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.71875,
+      9.125,
+      2.21875,
+      9.625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

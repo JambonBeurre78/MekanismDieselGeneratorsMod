@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_exh",
+  "particle": "mekanismdieselgenerators:block/marine6/m_exh"
+ },
+ "elements": [
+  {
+   "name": "scav_receiver_a",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    6.0,
+    16.0,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      2.07812,
+      4.35938,
+      2.32812,
+      4.60938
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.48438,
+      0.45312,
+      0.57812,
+      0.70312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.07812,
+      2.07812,
+      1.17188,
+      2.32812
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "scav_receiver_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    2.0,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      13.92188,
+      3.48438,
+      14.17188,
+      3.73438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

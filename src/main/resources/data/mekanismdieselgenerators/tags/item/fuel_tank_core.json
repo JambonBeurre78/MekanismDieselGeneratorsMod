@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "#c:storage_blocks/steel",
+   "required": false
+  },
+  {
+   "id": "create:fluid_tank",
+   "required": false
+  }
+ ]
+}

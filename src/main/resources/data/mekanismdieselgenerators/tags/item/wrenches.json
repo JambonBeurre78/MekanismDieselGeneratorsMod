@@ -1,0 +1,14 @@
+{
+ "replace": false,
+ "values": [
+  "mekanismdieselgenerators:genset_wrench",
+  {
+   "id": "create:wrench",
+   "required": false
+  },
+  {
+   "id": "#c:tools/wrench",
+   "required": false
+  }
+ ]
+}

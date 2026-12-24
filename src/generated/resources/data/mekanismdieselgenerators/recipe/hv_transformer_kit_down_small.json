@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": {
+      "item": "mekanismdieselgenerators:hv_pin"
+    },
+    "P": {
+      "item": "minecraft:smooth_stone"
+    },
+    "S": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "T": {
+      "item": "mekanismdieselgenerators:hv_step_down_small"
+    }
+  },
+  "pattern": [
+    "HHH",
+    "STS",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:hv_transformer_kit_down_small"
+  }
+}

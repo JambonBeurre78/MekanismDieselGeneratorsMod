@@ -1,0 +1,32 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "S": {
+   "tag": "mekanismdieselgenerators:steel"
+  },
+  "G": {
+   "tag": "c:glass_blocks"
+  },
+  "C": [
+   {
+    "tag": "c:circuits/basic"
+   },
+   {
+    "item": "minecraft:redstone"
+   }
+  ],
+  "U": {
+   "item": "mekanismdieselgenerators:fuel_pump"
+  }
+ },
+ "pattern": [
+  "SGS",
+  "SCS",
+  "SUS"
+ ],
+ "result": {
+  "id": "mekanismdieselgenerators:fuel_dispenser",
+  "count": 1
+ }
+}

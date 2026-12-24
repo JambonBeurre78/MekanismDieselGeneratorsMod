@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset6/engine6",
+  "particle": "mekanismdieselgenerators:block/genset6/engine6"
+ },
+ "elements": [
+  {
+   "name": "head",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    4,
+    5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0625,
+      13.0625,
+      0.3125,
+      13.375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.5625,
+      12.5625,
+      3.1875,
+      12.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.125,
+      0.0625,
+      8.375,
+      0.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "vcover_0",
+   "from": [
+    0,
+    5,
+    9
+   ],
+   "to": [
+    2,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.75,
+      13.0625,
+      11.875,
+      13.375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.625,
+      13.5625,
+      6.0625,
+      13.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.625,
+      7.25,
+      15.75,
+      7.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

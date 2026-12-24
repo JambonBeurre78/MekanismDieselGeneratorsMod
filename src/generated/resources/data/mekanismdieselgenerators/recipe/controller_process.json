@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": [
+      {
+        "tag": "c:dyes/blue"
+      },
+      {
+        "item": "minecraft:blue_dye"
+      }
+    ],
+    "P": {
+      "item": "mekanismdieselgenerators:control_panel"
+    }
+  },
+  "pattern": [
+    "PD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:controller_process"
+  }
+}

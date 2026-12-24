@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "flywheel_housing",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.64062,
+      5.79688,
+      0.89062,
+      6.04688
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      1.79688,
+      5.79688,
+      2.04688,
+      6.04688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

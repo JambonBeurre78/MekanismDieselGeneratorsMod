@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:tin_ore",
+    "mekanismdieselgenerators:deepslate_tin_ore",
+    "mekanismdieselgenerators:block_raw_tin",
+    "mekanismdieselgenerators:block_tin",
+    "mekanismdieselgenerators:aluminum_ore",
+    "mekanismdieselgenerators:deepslate_aluminum_ore",
+    "mekanismdieselgenerators:block_raw_aluminum",
+    "mekanismdieselgenerators:block_aluminum"
+  ]
+}

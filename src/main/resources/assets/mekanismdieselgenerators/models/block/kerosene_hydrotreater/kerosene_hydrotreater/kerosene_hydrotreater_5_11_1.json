@@ -1,0 +1,158 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater",
+  "particle": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "rx_shell_b",
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    3,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.53125,
+      0.03125,
+      9.625,
+      0.46875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.375,
+      0.03125,
+      12.46875,
+      0.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_head_b",
+   "from": [
+    0,
+    14,
+    12
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.53125,
+      14.25,
+      9.65625,
+      14.3125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.59375,
+      14.25,
+      12.71875,
+      14.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx_fl_hi_b",
+   "from": [
+    0,
+    2,
+    11
+   ],
+   "to": [
+    5,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      12.03125,
+      0.1875,
+      12.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.3125,
+      12.03125,
+      3.46875,
+      12.40625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.8125,
+      8.28125,
+      9.96875,
+      8.4375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.6875,
+      8.9375,
+      10.84375,
+      9.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "str_shell_b",
+   "from": [
+    10,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.71875,
+      0.5,
+      0.90625,
+      1.0
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.90625,
+      0.5,
+      2.09375,
+      1.0
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

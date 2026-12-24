@@ -1,0 +1,7 @@
+{
+  "type": "mekanismdieselgenerators:hv_line",
+  "biomes": "#minecraft:is_overworld",
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

@@ -1,0 +1,23 @@
+{
+  "structures": [
+    {
+      "structure": "mekanismdieselgenerators:refinery_site_2",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "mekanismdieselgenerators:quarter_spread",
+    "spacing": 64,
+    "separation": 24,
+    "salt": 1771203911,
+    "chunk_offset": [
+      -5,
+      0,
+      5
+    ],
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 12
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "values": [
+  "mekanismdieselgenerators:engine_piston",
+  "mekanismdieselgenerators:connecting_rod",
+  "mekanismdieselgenerators:fuel_pump",
+  "mekanismdieselgenerators:water_pump",
+  "mekanismdieselgenerators:engine_oil"
+ ]
+}

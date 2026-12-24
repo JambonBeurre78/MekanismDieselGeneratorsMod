@@ -1,0 +1,65 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_turbine/steam_turbine",
+  "particle": "mekanismdieselgenerators:block/steam_turbine/steam_turbine"
+ },
+ "elements": [
+  {
+   "name": "hp_0",
+   "from": [
+    0,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    11,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.89062,
+      6.42188,
+      11.14062,
+      6.59375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.03125,
+      3.54688,
+      7.28125,
+      3.73438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "hp_1a",
+   "from": [
+    0,
+    11,
+    7
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.17188,
+      8.0625,
+      14.42188,
+      8.14062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

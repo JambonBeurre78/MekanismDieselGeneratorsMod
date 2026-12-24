@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_alt",
+  "particle": "mekanismdieselgenerators:block/marine6/m_alt"
+ },
+ "elements": [
+  {
+   "name": "terminal_box",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    8.0,
+    16,
+    4.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.71875,
+      7.90625,
+      0.96875,
+      8.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.90625,
+      6.71875,
+      13.03125,
+      7.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cabinet",
+   "from": [
+    10.0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    14.0,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13.78125,
+      4.65625,
+      14.28125,
+      5.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cab_roof",
+   "from": [
+    9.0,
+    14.0,
+    0
+   ],
+   "to": [
+    16,
+    16.0,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.375,
+      10.03125,
+      1.875,
+      10.09375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.40625,
+      1.375,
+      5.625,
+      1.875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6.15625,
+      0.53125,
+      6.375,
+      1.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

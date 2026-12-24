@@ -1,0 +1,140 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant",
+  "particle": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant"
+ },
+ "elements": [
+  {
+   "name": "radiant",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      11.54688,
+      4.75,
+      11.79688,
+      5.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "convection",
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      7.95312,
+      2.79688,
+      8.14062,
+      2.92188
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "conv_roof",
+   "from": [
+    3,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    12,
+    13
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.07812,
+      6.45312,
+      8.28125,
+      6.51562
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.98438,
+      3.5,
+      10.1875,
+      3.70312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.67188,
+      2.79688,
+      10.875,
+      3.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "saddles",
+   "from": [
+    10,
+    12,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10.39062,
+      6.45312,
+      10.48438,
+      6.51562
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.92188,
+      6.54688,
+      4.04688,
+      6.60938
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.85938,
+      5.625,
+      12.95312,
+      5.75
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

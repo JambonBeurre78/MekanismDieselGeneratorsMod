@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant",
+  "particle": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant"
+ },
+ "elements": [
+  {
+   "name": "burner3_2",
+   "from": [
+    8,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.35938,
+      6.125,
+      7.48438,
+      6.21875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.57812,
+      6.125,
+      10.64062,
+      6.21875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.73438,
+      6.125,
+      10.79688,
+      6.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.67188,
+      6.125,
+      7.79688,
+      6.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

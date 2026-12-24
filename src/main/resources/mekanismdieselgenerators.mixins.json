@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.jambonbeurre78.mdg.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LocateBudgetMixin",
+    "StateHolderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

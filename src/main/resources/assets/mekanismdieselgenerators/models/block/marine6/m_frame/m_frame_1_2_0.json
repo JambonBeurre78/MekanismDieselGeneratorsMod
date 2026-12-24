@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_frame",
+  "particle": "mekanismdieselgenerators:block/marine6/m_frame"
+ },
+ "elements": [
+  {
+   "name": "frame_box",
+   "from": [
+    8.0,
+    0,
+    12.0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.96875,
+      8.09375,
+      8.21875,
+      8.59375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.71875,
+      1.03125,
+      6.84375,
+      1.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pilaster_w0",
+   "from": [
+    5.0,
+    0,
+    14.0
+   ],
+   "to": [
+    8.0,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.40625,
+      8.09375,
+      11.5,
+      8.59375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.09375,
+      8.09375,
+      10.15625,
+      8.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "chain_case",
+   "from": [
+    10.0,
+    0,
+    4.0
+   ],
+   "to": [
+    16,
+    16,
+    12.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.03125,
+      8.03125,
+      15.21875,
+      8.53125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      15.28125,
+      8.03125,
+      15.53125,
+      8.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

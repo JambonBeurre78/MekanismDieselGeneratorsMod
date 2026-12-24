@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_scav",
+  "particle": "mekanismdieselgenerators:block/marine6/m_scav"
+ },
+ "elements": [
+  {
+   "name": "bedplate_e",
+   "from": [
+    0.0,
+    0,
+    0
+   ],
+   "to": [
+    10.0,
+    2.0,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.28125,
+      8.84375,
+      6.78125,
+      8.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.34375,
+      8.84375,
+      7.84375,
+      8.90625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.03125,
+      6.28125,
+      0.34375,
+      6.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pilaster_e6",
+   "from": [
+    0.0,
+    2.0,
+    0
+   ],
+   "to": [
+    3.0,
+    16,
+    2.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.4375,
+      1.53125,
+      5.53125,
+      1.96875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.09375,
+      1.53125,
+      3.15625,
+      1.96875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.21875,
+      1.53125,
+      3.28125,
+      1.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

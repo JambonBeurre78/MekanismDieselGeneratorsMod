@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator",
+  "particle": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator"
+ },
+ "elements": [
+  {
+   "name": "0_plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      12.15625,
+      0.53125,
+      12.65625,
+      1.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.71875,
+      0.53125,
+      14.21875,
+      1.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "0_skirt_a",
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.875,
+      8.34375,
+      10.375,
+      8.71875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      11.1875,
+      8.34375,
+      11.6875,
+      8.71875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.40625,
+      6.21875,
+      9.90625,
+      6.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "0_skirt_b",
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.53125,
+      5.40625,
+      2.03125,
+      5.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier",
+  "particle": "mekanismdieselgenerators:block/fuel_purifier/fuel_purifier"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.0625,
+      13.125,
+      4.0625,
+      13.375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      8.3125,
+      13.125,
+      9.3125,
+      13.375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.0625,
+      0.0625,
+      1.0625,
+      1.0625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.1875,
+      2.0625,
+      5.1875,
+      3.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "skirt",
+   "from": [
+    0,
+    4,
+    2
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.5625,
+      9.0,
+      12.5625,
+      9.625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ring",
+   "from": [
+    0,
+    14,
+    1
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.5,
+      14.375,
+      12.5,
+      14.4375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.4375,
+      4.75,
+      11.4375,
+      5.6875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.5625,
+      4.75,
+      12.5625,
+      5.6875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

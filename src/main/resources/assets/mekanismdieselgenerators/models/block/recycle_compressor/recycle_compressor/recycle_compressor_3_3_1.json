@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor",
+  "particle": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor"
+ },
+ "elements": [
+  {
+   "name": "barrel_0",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    4,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3.0625,
+      4.34375,
+      3.5625,
+      4.46875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.21875,
+      0.21875,
+      11.53125,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_1a",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    8,
+    10,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3.21875,
+      5.28125,
+      3.71875,
+      5.46875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.53125,
+      0.21875,
+      13.78125,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_2a",
+   "from": [
+    0,
+    10,
+    0
+   ],
+   "to": [
+    4,
+    13,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      12.84375,
+      5.78125,
+      13.34375,
+      5.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.53125,
+      0.21875,
+      15.65625,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

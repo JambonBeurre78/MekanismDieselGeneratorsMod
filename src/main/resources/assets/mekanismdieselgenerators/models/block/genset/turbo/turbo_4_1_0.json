@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/turbo",
+  "particle": "mekanismdieselgenerators:block/genset/turbo"
+ },
+ "elements": [
+  {
+   "name": "aftercooler_R",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    10,
+    6,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.5625,
+      1.8125,
+      7.1875,
+      2.1875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      8.5625,
+      1.8125,
+      9.1875,
+      2.1875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.3125,
+      1.8125,
+      13.1875,
+      2.1875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ac_top_R",
+   "from": [
+    0,
+    6,
+    1
+   ],
+   "to": [
+    10,
+    8,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.8125,
+      7.8125,
+      3.4375,
+      7.9375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.8125,
+      7.8125,
+      5.4375,
+      7.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.5625,
+      7.8125,
+      9.4375,
+      7.9375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.3125,
+      4.6875,
+      13.9375,
+      5.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

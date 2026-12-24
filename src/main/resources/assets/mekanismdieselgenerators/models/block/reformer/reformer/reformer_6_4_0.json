@@ -1,0 +1,74 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/reformer/reformer",
+  "particle": "mekanismdieselgenerators:block/reformer/reformer"
+ },
+ "elements": [
+  {
+   "name": "r2shell_b",
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    13,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.28125,
+      2.90625,
+      3.6875,
+      3.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.125,
+      2.90625,
+      6.21875,
+      3.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "r2shell_c",
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    8,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.15625,
+      2.90625,
+      7.40625,
+      3.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.09375,
+      2.90625,
+      3.21875,
+      3.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

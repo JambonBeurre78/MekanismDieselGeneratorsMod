@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/generator",
+  "particle": "mekanismdieselgenerators:block/genset/generator"
+ },
+ "elements": [
+  {
+   "name": "core",
+   "from": [
+    12,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.03125,
+      2.46875,
+      11.15625,
+      2.96875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      13.03125,
+      2.46875,
+      13.28125,
+      2.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "side_L",
+   "from": [
+    6,
+    0,
+    8
+   ],
+   "to": [
+    12,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.03125,
+      4.03125,
+      14.21875,
+      4.53125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.71875,
+      4.03125,
+      9.96875,
+      4.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rib_0",
+   "from": [
+    8,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.90625,
+      0.46875,
+      7.15625,
+      0.96875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.21875,
+      2.53125,
+      6.28125,
+      3.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

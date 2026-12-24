@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.23438,
+      6.92188,
+      0.48438,
+      7.17188
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.76562,
+      0.01562,
+      4.01562,
+      0.26562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

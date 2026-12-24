@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "mekanismdieselgenerators:block/load_bank_side",
+  "top": "mekanismdieselgenerators:block/load_bank_top",
+  "bottom": "mekanismdieselgenerators:block/load_bank_top"
+ }
+}

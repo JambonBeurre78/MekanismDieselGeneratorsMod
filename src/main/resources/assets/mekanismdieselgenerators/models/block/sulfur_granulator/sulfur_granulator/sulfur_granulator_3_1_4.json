@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "gear_guard",
+   "from": [
+    8,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.40625,
+      11.09375,
+      2.65625,
+      11.28125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1.53125,
+      11.09375,
+      1.59375,
+      11.28125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1.65625,
+      11.09375,
+      1.71875,
+      11.28125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.1875,
+      12.59375,
+      9.4375,
+      12.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

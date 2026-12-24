@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=north,part=main": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_0"
+  },
+  "facing=east,part=main": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_0",
+   "y": 90
+  },
+  "facing=south,part=main": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_0",
+   "y": 180
+  },
+  "facing=west,part=main": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_0",
+   "y": 270
+  },
+  "facing=north,part=aux": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_1"
+  },
+  "facing=east,part=aux": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_1",
+   "y": 90
+  },
+  "facing=south,part=aux": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_1",
+   "y": 180
+  },
+  "facing=west,part=aux": {
+   "model": "mekanismdieselgenerators:block/portable/portable/portable_0_0_1",
+   "y": 270
+  }
+ }
+}

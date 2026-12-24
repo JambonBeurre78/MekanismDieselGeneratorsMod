@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/motor_xl/motor_xl",
+  "particle": "mekanismdieselgenerators:block/motor_xl/motor_xl"
+ },
+ "elements": [
+  {
+   "name": "housing",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    12,
+    8,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3.78125,
+      7.28125,
+      4.28125,
+      7.53125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.59375,
+      2.09375,
+      10.96875,
+      2.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

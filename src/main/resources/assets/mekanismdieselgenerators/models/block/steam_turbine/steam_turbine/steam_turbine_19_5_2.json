@@ -1,0 +1,89 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_turbine/steam_turbine",
+  "particle": "mekanismdieselgenerators:block/steam_turbine/steam_turbine"
+ },
+ "elements": [
+  {
+   "name": "stator_3a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      8.01562,
+      5.0,
+      8.26562,
+      5.25
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cooler",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      12.42188,
+      4.45312,
+      12.67188,
+      4.70312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.07812,
+      4.45312,
+      13.32812,
+      4.70312
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "cooler_cap",
+   "from": [
+    0,
+    12,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      4.0,
+      5.01562,
+      4.25,
+      5.26562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

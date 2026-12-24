@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": [
+      {
+        "tag": "c:circuits/advanced"
+      },
+      {
+        "item": "minecraft:comparator"
+      }
+    ],
+    "F": {
+      "item": "create:propeller"
+    },
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "T": {
+      "item": "mekanismdieselgenerators:item_tube"
+    }
+  },
+  "pattern": [
+    " F ",
+    "TCT",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:item_blower"
+  }
+}

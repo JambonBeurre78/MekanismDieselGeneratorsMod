@@ -1,0 +1,125 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "deck",
+   "from": [
+    6,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.21875,
+      14.3125,
+      7.53125,
+      14.4375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.15625,
+      14.3125,
+      3.65625,
+      14.4375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.15625,
+      7.59375,
+      3.46875,
+      8.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.46875,
+      8.59375,
+      4.78125,
+      9.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tower_shell_a",
+   "from": [
+    8,
+    4,
+    15
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.65625,
+      6.46875,
+      1.90625,
+      6.84375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.28125,
+      6.46875,
+      9.3125,
+      6.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "tower_shell_b",
+   "from": [
+    12,
+    4,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.28125,
+      6.46875,
+      6.40625,
+      6.84375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.40625,
+      6.46875,
+      7.59375,
+      6.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/generator",
+  "particle": "mekanismdieselgenerators:block/genset/generator"
+ },
+ "elements": [
+  {
+   "name": "rib_2",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    16,
+    16,
+    9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.65625,
+      0.96875,
+      14.15625,
+      1.46875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      1.28125,
+      3.03125,
+      1.78125,
+      3.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

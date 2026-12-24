@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset12/engine12",
+  "particle": "mekanismdieselgenerators:block/genset12/engine12"
+ },
+ "elements": [
+  {
+   "name": "shield_R",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    1,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.09375,
+      5.40625,
+      6.59375,
+      5.4375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.53125,
+      5.40625,
+      8.03125,
+      5.4375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.0,
+      0.78125,
+      9.21875,
+      1.28125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.28125,
+      0.46875,
+      9.5,
+      0.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

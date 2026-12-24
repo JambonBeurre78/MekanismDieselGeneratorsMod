@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit",
+  "particle": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit"
+ },
+ "elements": [
+  {
+   "name": "reg_shell_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.89062,
+      1.09375,
+      12.14062,
+      1.34375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.26562,
+      1.09375,
+      11.28125,
+      1.34375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

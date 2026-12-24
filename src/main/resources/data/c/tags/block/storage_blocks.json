@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#c:storage_blocks/tin",
+    "#c:storage_blocks/raw_tin",
+    "#c:storage_blocks/aluminum",
+    "#c:storage_blocks/raw_aluminum",
+    "#c:storage_blocks/platinum",
+    "#c:storage_blocks/raw_platinum"
+  ]
+}

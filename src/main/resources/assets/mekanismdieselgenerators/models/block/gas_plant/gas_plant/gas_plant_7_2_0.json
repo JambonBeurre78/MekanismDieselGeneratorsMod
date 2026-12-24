@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "ring_96_0",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.17188,
+      5.04688,
+      14.29688,
+      5.0625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.71875,
+      0.00781,
+      12.84375,
+      0.125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "spl_shell_c",
+   "from": [
+    11,
+    2,
+    12
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.85938,
+      3.47656,
+      3.89844,
+      3.58594
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.91406,
+      3.47656,
+      0.94531,
+      3.58594
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "spl_reboil_c",
+   "from": [
+    12,
+    7,
+    11
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.22656,
+      4.54688,
+      8.25781,
+      4.61719
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.71094,
+      4.54688,
+      6.75,
+      4.61719
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.67969,
+      4.02344,
+      4.71094,
+      4.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

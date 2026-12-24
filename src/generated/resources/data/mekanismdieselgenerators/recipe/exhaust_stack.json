@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "X": {
+      "item": "mekanismdieselgenerators:exhaust_pipe"
+    }
+  },
+  "pattern": [
+    "P P",
+    "P P",
+    "PXP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:exhaust_stack"
+  }
+}

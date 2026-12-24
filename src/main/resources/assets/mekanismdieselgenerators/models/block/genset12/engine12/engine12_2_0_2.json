@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset12/engine12",
+  "particle": "mekanismdieselgenerators:block/genset12/engine12"
+ },
+ "elements": [
+  {
+   "name": "base_tank",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.6875,
+      1.0,
+      2.1875,
+      1.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.5,
+      1.0,
+      4.0,
+      1.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "oil_pan",
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    9,
+    15,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0.46875,
+      4.125,
+      0.96875,
+      4.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.09375,
+      0.46875,
+      8.375,
+      0.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    11,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      11.0625,
+      2.9375,
+      11.5625,
+      3.0
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.53125,
+      0.46875,
+      5.875,
+      0.96875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

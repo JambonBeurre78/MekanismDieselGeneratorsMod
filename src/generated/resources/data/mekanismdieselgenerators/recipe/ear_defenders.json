@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "Y": [
+      {
+        "tag": "c:dyes/yellow"
+      },
+      {
+        "item": "minecraft:yellow_dye"
+      }
+    ]
+  },
+  "pattern": [
+    "III",
+    "W W",
+    "Y Y"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:ear_defenders"
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fcc/fcc",
+  "particle": "mekanismdieselgenerators:block/fcc/fcc"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      4.79688,
+      4.76562,
+      5.04688,
+      5.01562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.07812,
+      4.79688,
+      5.32812,
+      5.04688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

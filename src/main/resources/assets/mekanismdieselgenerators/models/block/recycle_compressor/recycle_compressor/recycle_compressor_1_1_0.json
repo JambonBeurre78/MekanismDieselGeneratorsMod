@@ -1,0 +1,158 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor",
+  "particle": "mekanismdieselgenerators:block/recycle_compressor/recycle_compressor"
+ },
+ "elements": [
+  {
+   "name": "skirt",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.59375,
+      4.84375,
+      6.09375,
+      5.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ring",
+   "from": [
+    0,
+    8,
+    1
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.5,
+      6.125,
+      4.0,
+      6.1875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.75,
+      0.03125,
+      5.25,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.25,
+      2.0,
+      7.75,
+      2.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pedestal",
+   "from": [
+    4,
+    10,
+    12
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.03125,
+      5.59375,
+      12.40625,
+      5.71875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.71875,
+      5.59375,
+      7.84375,
+      5.71875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.84375,
+      2.59375,
+      2.21875,
+      2.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_2b",
+   "from": [
+    12,
+    15,
+    10
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.03125,
+      6.03125,
+      11.15625,
+      6.0625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      13.59375,
+      5.84375,
+      13.78125,
+      5.875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0.03125,
+      4.09375,
+      0.15625,
+      4.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

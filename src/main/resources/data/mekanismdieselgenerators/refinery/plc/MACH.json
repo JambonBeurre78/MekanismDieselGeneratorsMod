@@ -1,0 +1,1342 @@
+{
+ "format": "nx-studio-1",
+ "tags": [
+  {
+   "name": "HMI_Start_Crude",
+   "address": "%M2.0",
+   "comment": "HMI push button: start the crude line (momentary)"
+  },
+  {
+   "name": "HMI_Stop_Crude",
+   "address": "%M2.1",
+   "comment": "HMI push button: stop the crude line"
+  },
+  {
+   "name": "HMI_Start_Conv",
+   "address": "%M2.2",
+   "comment": "HMI push button: start the conversion line"
+  },
+  {
+   "name": "HMI_Stop_Conv",
+   "address": "%M2.3",
+   "comment": "HMI push button: stop the conversion line"
+  },
+  {
+   "name": "HMI_ESD",
+   "address": "%M2.4",
+   "comment": "HMI emergency shutdown (hold)"
+  },
+  {
+   "name": "Crude_Run",
+   "address": "%M0.0",
+   "comment": "crude line started"
+  },
+  {
+   "name": "Conv_Run",
+   "address": "%M0.1",
+   "comment": "conversion line started"
+  },
+  {
+   "name": "Crude_Running",
+   "address": "%M0.2",
+   "comment": "at least one crude train running"
+  },
+  {
+   "name": "Conv_Running",
+   "address": "%M0.3",
+   "comment": "at least one conversion unit running"
+  },
+  {
+   "name": "AL_ESD",
+   "address": "%M1.0",
+   "comment": "#alarm Emergency shutdown"
+  },
+  {
+   "name": "AL_ColumnFull",
+   "address": "%M1.1",
+   "comment": "#alarm Column draw-off buffer full (tanks on STOR full?)"
+  },
+  {
+   "name": "AL_NoFuelGas",
+   "address": "%M1.2",
+   "comment": "#alarm Furnace fuel gas low for 10 s"
+  },
+  {
+   "name": "AL_NoHydrogen",
+   "address": "%M1.3",
+   "comment": "#alarm Hydrogen users without hydrogen for 60 s"
+  },
+  {
+   "name": "AL_Coke",
+   "address": "%M1.4",
+   "comment": "#alarm Coke drum full: take the coke out"
+  },
+  {
+   "name": "AL_OutFull",
+   "address": "%M1.5",
+   "comment": "#alarm A conversion unit output is full (drain it)"
+  },
+  {
+   "name": "AL_NoPower_Crude",
+   "address": "%M1.6",
+   "comment": "#alarm Crude line unit commanded but without power"
+  },
+  {
+   "name": "AL_NoPower_Conv",
+   "address": "%M1.7",
+   "comment": "#alarm Conversion unit commanded but without power"
+  },
+  {
+   "name": "AL_OutFullA",
+   "address": "%M3.0",
+   "comment": "output full, hydro units"
+  },
+  {
+   "name": "AL_OutFullB",
+   "address": "%M3.1",
+   "comment": "output full, other conversion units"
+  },
+  {
+   "name": "AL_NoPower_ConvA",
+   "address": "%M3.2",
+   "comment": "no power, hydro units"
+  },
+  {
+   "name": "AL_NoPower_ConvB",
+   "address": "%M3.3",
+   "comment": "no power, other conversion units"
+  },
+  {
+   "name": "Conv_RunningA",
+   "address": "%M3.4",
+   "comment": "a hydro unit runs"
+  },
+  {
+   "name": "Conv_RunningB",
+   "address": "%M3.5",
+   "comment": "another conversion unit runs"
+  },
+  {
+   "name": "Conv_UnitsA",
+   "address": "%MW6",
+   "comment": "hydro units running"
+  },
+  {
+   "name": "Conv_UnitsB",
+   "address": "%MW7",
+   "comment": "other conversion units running"
+  },
+  {
+   "name": "Crude_Rate",
+   "address": "%MW0",
+   "comment": "desalter throughput, mB/t"
+  },
+  {
+   "name": "Column_Rate",
+   "address": "%MW1",
+   "comment": "column throughput, mB/t"
+  },
+  {
+   "name": "Crude_Total",
+   "address": "%MW2",
+   "comment": "crude desalted since start, mB"
+  },
+  {
+   "name": "Conv_Units_On",
+   "address": "%MW3",
+   "comment": "conversion units running"
+  },
+  {
+   "name": "Diesel_Made",
+   "address": "%MW4",
+   "comment": "diesel from the hydrotreaters, mB"
+  },
+  {
+   "name": "Gas_Plant_Rate",
+   "address": "%MW5",
+   "comment": "gas plant throughput, mB/t"
+  },
+  {
+   "name": "HMI_AlmAck",
+   "address": "%M0.4",
+   "comment": "HMI: acknowledge alarms"
+  },
+  {
+   "name": "Shelved",
+   "address": "%M0.5",
+   "comment": "HMI: shelve product alarms"
+  },
+  {
+   "name": "HMI_AlmReset",
+   "address": "%M0.6",
+   "comment": "HMI: reset first-out"
+  },
+  {
+   "name": "AL_H101_Diesel_Stop",
+   "address": "%M0.7",
+   "comment": "#alarm Diesel off"
+  },
+  {
+   "name": "Pst1",
+   "address": "%Q0.0",
+   "comment": "product 1 stopped"
+  },
+  {
+   "name": "Rc1_0",
+   "address": "%Q0.1",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc1_1",
+   "address": "%Q0.2",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc1_2",
+   "address": "%Q0.3",
+   "comment": "root cause"
+  },
+  {
+   "name": "AL_M102_Jet_Stop",
+   "address": "%M2.5",
+   "comment": "#alarm Jet fuel off"
+  },
+  {
+   "name": "Pst2",
+   "address": "%Q0.4",
+   "comment": "product 2 stopped"
+  },
+  {
+   "name": "Rc2_0",
+   "address": "%Q0.5",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc2_1",
+   "address": "%Q0.6",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc2_2",
+   "address": "%Q0.7",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc2_3",
+   "address": "%Q1.0",
+   "comment": "root cause"
+  },
+  {
+   "name": "AL_M103_Gasoline_Stop",
+   "address": "%M2.6",
+   "comment": "#alarm Gasoline off"
+  },
+  {
+   "name": "Pst3",
+   "address": "%Q1.1",
+   "comment": "product 3 stopped"
+  },
+  {
+   "name": "Rc3_0",
+   "address": "%Q1.2",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc3_1",
+   "address": "%Q1.3",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc3_2",
+   "address": "%Q1.4",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc3_3",
+   "address": "%Q1.5",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc3_4",
+   "address": "%Q1.6",
+   "comment": "root cause"
+  },
+  {
+   "name": "AL_Any",
+   "address": "%M2.7",
+   "comment": "any alarm active"
+  },
+  {
+   "name": "AL_Unack",
+   "address": "%M3.6",
+   "comment": "alarm not acknowledged"
+  },
+  {
+   "name": "Acked",
+   "address": "%M3.7",
+   "comment": "alarms acknowledged"
+  }
+ ],
+ "networks": [
+  {
+   "n": 1,
+   "title": "Process control (CRUDE_UNIT, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "CRUDE_UNIT"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Process control (CONVERSION_A, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "CONVERSION_A"
+   }
+  },
+  {
+   "n": 3,
+   "title": "Process control (CONVERSION_B, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "CONVERSION_B"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Process control (ALARMS, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "ALARMS"
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "name": "CRUDE_UNIT",
+   "networks": [
+    {
+     "title": "Latch Crude_Run",
+     "lang": "LAD",
+     "a": [
+      "HMI_Start_Crude",
+      "/HMI_Stop_Crude",
+      "/HMI_ESD"
+     ],
+     "comment": "CRUDE_UNIT - crude / distillation line, PLC MACH (green ME network). 2 trains: separator (desalter) -> furnace -> atmospheric column -> vacuum column + vacuum pump. Machines are read and driven by name, NAME.SIGNAL, through network couplers. Train n = SEPARATOR_n, FURNACE_n, COLUMN_n... Level cascade: each unit feeds the next at the rate that holds its feed level (PID); the column slows when a draw-off buffer is full (the product tanks are on the STOR network).",
+     "b": [
+      "Crude_Run",
+      "/HMI_Stop_Crude",
+      "/HMI_ESD"
+     ],
+     "out": {
+      "op": "COIL",
+      "operand": "Crude_Run"
+     },
+     "n": 1
+    },
+    {
+     "title": "Alarm / flag AL_ESD",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "\"HMI_ESD\"",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_ESD"
+     },
+     "n": 2
+    },
+    {
+     "title": "SR SEPARATOR_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "---- train 1 ----",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND SEPARATOR_1.CRUDE_LVL > 5.0, R := NOT \"Crude_Run\" OR SEPARATOR_1.CRUDE_LVL < 1.0 OR SEPARATOR_1.DESALTED_LVL > 95.0);\nSEPARATOR_1.RUN := L.Q1;"
+     },
+     "n": 3
+    },
+    {
+     "title": "PID SEPARATOR_1.RATE_SP",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : PID; END_VAR\nL(PV := FURNACE_1.FEED_LVL, SP := 60.0, KP := 3.0, TI := 20.0, MIN := 10.0, MAX := 100.0, MAN := NOT SEPARATOR_1.RUN, MAN_OUT := 50.0);\nSEPARATOR_1.RATE_SP := L.OUT;"
+     },
+     "n": 4
+    },
+    {
+     "title": "SR FURNACE_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND FURNACE_1.FEED_LVL > 10.0 AND FURNACE_1.FUEL_GAS_LVL > 1.0, R := NOT \"Crude_Run\" OR FURNACE_1.FEED_LVL < 2.0 OR FURNACE_1.HOT_CRUDE_LVL > 95.0);\nFURNACE_1.RUN := L.Q1;"
+     },
+     "n": 5
+    },
+    {
+     "title": "PID FURNACE_1.RATE_SP",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : PID; END_VAR\nL(PV := COLUMN_1.FEED_LVL, SP := 50.0, KP := 3.0, TI := 20.0, MIN := 10.0, MAX := 100.0, MAN := NOT FURNACE_1.RUN, MAN_OUT := 50.0);\nFURNACE_1.RATE_SP := L.OUT;"
+     },
+     "n": 6
+    },
+    {
+     "title": "SR COLUMN_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND COLUMN_1.FEED_LVL > 10.0 AND (MAX(COLUMN_1.NAPHTHA_LVL, COLUMN_1.KEROSENE_LVL, COLUMN_1.DIESEL_LVL, COLUMN_1.GAS_OIL_LVL, COLUMN_1.HEAVY_FUEL_LVL)) < 90.0, R := NOT \"Crude_Run\" OR COLUMN_1.FEED_LVL < 2.0 OR (MAX(COLUMN_1.NAPHTHA_LVL, COLUMN_1.KEROSENE_LVL, COLUMN_1.DIESEL_LVL, COLUMN_1.GAS_OIL_LVL, COLUMN_1.HEAVY_FUEL_LVL)) > 97.0);\nCOLUMN_1.RUN := L.Q1;"
+     },
+     "n": 7
+    },
+    {
+     "title": "Write COLUMN_1.RATE_SP",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "COLUMN_1.RATE_SP := LIMIT(20.0, (100.0 - (MAX(COLUMN_1.NAPHTHA_LVL, COLUMN_1.KEROSENE_LVL, COLUMN_1.DIESEL_LVL, COLUMN_1.GAS_OIL_LVL, COLUMN_1.HEAVY_FUEL_LVL))) * 5.0, 100.0);"
+     },
+     "n": 8
+    },
+    {
+     "title": "SR VACUUM_COLUMN_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND VACUUM_COLUMN_1.FEED_LVL > 30.0, R := NOT \"Crude_Run\" OR VACUUM_COLUMN_1.FEED_LVL < 5.0 OR VACUUM_COLUMN_1.VACUUM_RESIDUE_LVL > 95.0);\nVACUUM_COLUMN_1.RUN := L.Q1;"
+     },
+     "n": 9
+    },
+    {
+     "title": "Write VACUUM_PUMP_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VACUUM_PUMP_1.RUN := VACUUM_COLUMN_1.RUN OR VACUUM_COLUMN_1.GAS_LVL > 50.0;"
+     },
+     "n": 10
+    },
+    {
+     "title": "SR SEPARATOR_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "---- train 2 ----",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND SEPARATOR_2.CRUDE_LVL > 5.0, R := NOT \"Crude_Run\" OR SEPARATOR_2.CRUDE_LVL < 1.0 OR SEPARATOR_2.DESALTED_LVL > 95.0);\nSEPARATOR_2.RUN := L.Q1;"
+     },
+     "n": 11
+    },
+    {
+     "title": "PID SEPARATOR_2.RATE_SP",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : PID; END_VAR\nL(PV := FURNACE_2.FEED_LVL, SP := 60.0, KP := 3.0, TI := 20.0, MIN := 10.0, MAX := 100.0, MAN := NOT SEPARATOR_2.RUN, MAN_OUT := 50.0);\nSEPARATOR_2.RATE_SP := L.OUT;"
+     },
+     "n": 12
+    },
+    {
+     "title": "SR FURNACE_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND FURNACE_2.FEED_LVL > 10.0 AND FURNACE_2.FUEL_GAS_LVL > 1.0, R := NOT \"Crude_Run\" OR FURNACE_2.FEED_LVL < 2.0 OR FURNACE_2.HOT_CRUDE_LVL > 95.0);\nFURNACE_2.RUN := L.Q1;"
+     },
+     "n": 13
+    },
+    {
+     "title": "PID FURNACE_2.RATE_SP",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : PID; END_VAR\nL(PV := COLUMN_2.FEED_LVL, SP := 50.0, KP := 3.0, TI := 20.0, MIN := 10.0, MAX := 100.0, MAN := NOT FURNACE_2.RUN, MAN_OUT := 50.0);\nFURNACE_2.RATE_SP := L.OUT;"
+     },
+     "n": 14
+    },
+    {
+     "title": "SR COLUMN_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND COLUMN_2.FEED_LVL > 10.0 AND (MAX(COLUMN_2.NAPHTHA_LVL, COLUMN_2.KEROSENE_LVL, COLUMN_2.DIESEL_LVL, COLUMN_2.GAS_OIL_LVL, COLUMN_2.HEAVY_FUEL_LVL)) < 90.0, R := NOT \"Crude_Run\" OR COLUMN_2.FEED_LVL < 2.0 OR (MAX(COLUMN_2.NAPHTHA_LVL, COLUMN_2.KEROSENE_LVL, COLUMN_2.DIESEL_LVL, COLUMN_2.GAS_OIL_LVL, COLUMN_2.HEAVY_FUEL_LVL)) > 97.0);\nCOLUMN_2.RUN := L.Q1;"
+     },
+     "n": 15
+    },
+    {
+     "title": "Write COLUMN_2.RATE_SP",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "COLUMN_2.RATE_SP := LIMIT(20.0, (100.0 - (MAX(COLUMN_2.NAPHTHA_LVL, COLUMN_2.KEROSENE_LVL, COLUMN_2.DIESEL_LVL, COLUMN_2.GAS_OIL_LVL, COLUMN_2.HEAVY_FUEL_LVL))) * 5.0, 100.0);"
+     },
+     "n": 16
+    },
+    {
+     "title": "SR VACUUM_COLUMN_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Crude_Run\" AND VACUUM_COLUMN_2.FEED_LVL > 30.0, R := NOT \"Crude_Run\" OR VACUUM_COLUMN_2.FEED_LVL < 5.0 OR VACUUM_COLUMN_2.VACUUM_RESIDUE_LVL > 95.0);\nVACUUM_COLUMN_2.RUN := L.Q1;"
+     },
+     "n": 17
+    },
+    {
+     "title": "Write VACUUM_PUMP_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VACUUM_PUMP_2.RUN := VACUUM_COLUMN_2.RUN OR VACUUM_COLUMN_2.GAS_LVL > 50.0;"
+     },
+     "n": 18
+    },
+    {
+     "title": "Timer AL_ColumnFull",
+     "lang": "LAD",
+     "a": [],
+     "comment": "---- alarms and figures ----",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := (MAX(COLUMN_1.NAPHTHA_LVL, COLUMN_1.KEROSENE_LVL, COLUMN_1.DIESEL_LVL, COLUMN_1.GAS_OIL_LVL, COLUMN_1.HEAVY_FUEL_LVL)) > 95.0 OR (MAX(COLUMN_2.NAPHTHA_LVL, COLUMN_2.KEROSENE_LVL, COLUMN_2.DIESEL_LVL, COLUMN_2.GAS_OIL_LVL, COLUMN_2.HEAVY_FUEL_LVL)) > 95.0, PT := T#10s, Q => \"AL_ColumnFull\")"
+     },
+     "n": 19
+    },
+    {
+     "title": "Timer AL_NoFuelGas",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Crude_Run\" AND (FURNACE_1.FUEL_GAS_LVL < 1.0 OR FURNACE_2.FUEL_GAS_LVL < 1.0), PT := T#10s, Q => \"AL_NoFuelGas\")"
+     },
+     "n": 20
+    },
+    {
+     "title": "Alarm / flag AL_NoPower_Crude",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "(SEPARATOR_1.RUN_CMD AND NOT SEPARATOR_1.POWERED) OR (FURNACE_1.RUN_CMD AND NOT FURNACE_1.POWERED) OR (COLUMN_1.RUN_CMD AND NOT COLUMN_1.POWERED) OR (VACUUM_COLUMN_1.RUN_CMD AND NOT VACUUM_COLUMN_1.POWERED) OR (VACUUM_PUMP_1.RUN_CMD AND NOT VACUUM_PUMP_1.POWERED) OR (SEPARATOR_2.RUN_CMD AND NOT SEPARATOR_2.POWERED) OR (FURNACE_2.RUN_CMD AND NOT FURNACE_2.POWERED) OR (COLUMN_2.RUN_CMD AND NOT COLUMN_2.POWERED) OR (VACUUM_COLUMN_2.RUN_CMD AND NOT VACUUM_COLUMN_2.POWERED) OR (VACUUM_PUMP_2.RUN_CMD AND NOT VACUUM_PUMP_2.POWERED)",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_NoPower_Crude"
+     },
+     "n": 21
+    },
+    {
+     "title": "Alarm / flag Crude_Running",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "SEPARATOR_1.RUN OR SEPARATOR_2.RUN",
+     "out": {
+      "op": "COIL",
+      "operand": "Crude_Running"
+     },
+     "n": 22
+    },
+    {
+     "title": "Write Crude_Rate",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Crude_Rate\" := SEPARATOR_1.RATE + SEPARATOR_2.RATE;"
+     },
+     "n": 23
+    },
+    {
+     "title": "Write Column_Rate",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Column_Rate\" := COLUMN_1.RATE + COLUMN_2.RATE;"
+     },
+     "n": 24
+    },
+    {
+     "title": "Write Crude_Total",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Crude_Total\" := \"Crude_Total\" + \"Crude_Rate\";"
+     },
+     "n": 25
+    }
+   ]
+  },
+  {
+   "name": "CONVERSION_A",
+   "networks": [
+    {
+     "title": "Latch Conv_Run",
+     "lang": "LAD",
+     "a": [
+      "HMI_Start_Conv",
+      "/HMI_Stop_Conv",
+      "/HMI_ESD"
+     ],
+     "comment": "CONVERSION_A - hydrotreating, cracking, reforming, hydrogen, PLC MACH (green ME network). Every unit starts above a feed level and stops under a low level (SR latch = hysteresis), and stops when an output is full. Hydrogen users also need hydrogen. Runs when the conversion line is started on the HMI (Conv_Run).",
+     "b": [
+      "Conv_Run",
+      "/HMI_Stop_Conv",
+      "/HMI_ESD"
+     ],
+     "out": {
+      "op": "COIL",
+      "operand": "Conv_Run"
+     },
+     "n": 1
+    },
+    {
+     "title": "SR HYDROTREATER_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND HYDROTREATER_1.FEED_LVL > 20.0 AND HYDROTREATER_1.HYDROGEN_LVL > 5.0 AND NOT (HYDROTREATER_1.DIESEL_LVL > 95.0), R := NOT \"Conv_Run\" OR HYDROTREATER_1.FEED_LVL < 3.0 OR HYDROTREATER_1.HYDROGEN_LVL < 1.0 OR HYDROTREATER_1.DIESEL_LVL > 95.0);\nHYDROTREATER_1.RUN := L.Q1;"
+     },
+     "n": 2
+    },
+    {
+     "title": "SR HYDROTREATER_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND HYDROTREATER_2.FEED_LVL > 20.0 AND HYDROTREATER_2.HYDROGEN_LVL > 5.0 AND NOT (HYDROTREATER_2.DIESEL_LVL > 95.0), R := NOT \"Conv_Run\" OR HYDROTREATER_2.FEED_LVL < 3.0 OR HYDROTREATER_2.HYDROGEN_LVL < 1.0 OR HYDROTREATER_2.DIESEL_LVL > 95.0);\nHYDROTREATER_2.RUN := L.Q1;"
+     },
+     "n": 3
+    },
+    {
+     "title": "SR KEROSENE_HYDROTREATER.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND KEROSENE_HYDROTREATER.FEED_LVL > 20.0 AND KEROSENE_HYDROTREATER.HYDROGEN_LVL > 5.0 AND NOT (KEROSENE_HYDROTREATER.JET_FUEL_LVL > 95.0), R := NOT \"Conv_Run\" OR KEROSENE_HYDROTREATER.FEED_LVL < 3.0 OR KEROSENE_HYDROTREATER.HYDROGEN_LVL < 1.0 OR KEROSENE_HYDROTREATER.JET_FUEL_LVL > 95.0);\nKEROSENE_HYDROTREATER.RUN := L.Q1;"
+     },
+     "n": 4
+    },
+    {
+     "title": "SR HYDROCRACKER.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND HYDROCRACKER.FEED_LVL > 20.0 AND HYDROCRACKER.HYDROGEN_LVL > 5.0 AND NOT (HYDROCRACKER.NAPHTHA_LVL > 95.0 OR HYDROCRACKER.KEROSENE_LVL > 95.0 OR HYDROCRACKER.DIESEL_LVL > 95.0), R := NOT \"Conv_Run\" OR HYDROCRACKER.FEED_LVL < 3.0 OR HYDROCRACKER.HYDROGEN_LVL < 1.0 OR HYDROCRACKER.NAPHTHA_LVL > 95.0 OR HYDROCRACKER.KEROSENE_LVL > 95.0 OR HYDROCRACKER.DIESEL_LVL > 95.0);\nHYDROCRACKER.RUN := L.Q1;"
+     },
+     "n": 5
+    },
+    {
+     "title": "SR ISOMERISATION.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND ISOMERISATION.FEED_LVL > 20.0 AND ISOMERISATION.HYDROGEN_LVL > 5.0 AND NOT (ISOMERISATION.ISOMERATE_LVL > 95.0), R := NOT \"Conv_Run\" OR ISOMERISATION.FEED_LVL < 3.0 OR ISOMERISATION.HYDROGEN_LVL < 1.0 OR ISOMERISATION.ISOMERATE_LVL > 95.0);\nISOMERISATION.RUN := L.Q1;"
+     },
+     "n": 6
+    },
+    {
+     "title": "SR REFORMER_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND REFORMER_1.FEED_LVL > 20.0 AND NOT (REFORMER_1.REFORMATE_LVL > 95.0), R := NOT \"Conv_Run\" OR REFORMER_1.FEED_LVL < 3.0 OR REFORMER_1.REFORMATE_LVL > 95.0);\nREFORMER_1.RUN := L.Q1;"
+     },
+     "n": 7
+    },
+    {
+     "title": "SR REFORMER_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND REFORMER_2.FEED_LVL > 20.0 AND NOT (REFORMER_2.REFORMATE_LVL > 95.0), R := NOT \"Conv_Run\" OR REFORMER_2.FEED_LVL < 3.0 OR REFORMER_2.REFORMATE_LVL > 95.0);\nREFORMER_2.RUN := L.Q1;"
+     },
+     "n": 8
+    },
+    {
+     "title": "SR HYDROGEN_PLANT.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND HYDROGEN_PLANT.FEED_LVL > 20.0 AND HYDROGEN_PLANT.WATER_LVL > 20.0 AND NOT (HYDROGEN_PLANT.HYDROGEN_LVL > 95.0), R := NOT \"Conv_Run\" OR HYDROGEN_PLANT.FEED_LVL < 3.0 OR HYDROGEN_PLANT.WATER_LVL < 3.0 OR HYDROGEN_PLANT.HYDROGEN_LVL > 95.0);\nHYDROGEN_PLANT.RUN := L.Q1;"
+     },
+     "n": 9
+    },
+    {
+     "title": "SR RECYCLE_COMPRESSOR_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND RECYCLE_COMPRESSOR_1.HYDROGEN_LVL > 20.0 AND NOT (RECYCLE_COMPRESSOR_1.COMPRESSED_LVL > 95.0), R := NOT \"Conv_Run\" OR RECYCLE_COMPRESSOR_1.HYDROGEN_LVL < 3.0 OR RECYCLE_COMPRESSOR_1.COMPRESSED_LVL > 95.0);\nRECYCLE_COMPRESSOR_1.RUN := L.Q1;"
+     },
+     "n": 10
+    },
+    {
+     "title": "SR RECYCLE_COMPRESSOR_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND RECYCLE_COMPRESSOR_2.HYDROGEN_LVL > 20.0 AND NOT (RECYCLE_COMPRESSOR_2.COMPRESSED_LVL > 95.0), R := NOT \"Conv_Run\" OR RECYCLE_COMPRESSOR_2.HYDROGEN_LVL < 3.0 OR RECYCLE_COMPRESSOR_2.COMPRESSED_LVL > 95.0);\nRECYCLE_COMPRESSOR_2.RUN := L.Q1;"
+     },
+     "n": 11
+    },
+    {
+     "title": "Timer AL_NoHydrogen",
+     "lang": "LAD",
+     "a": [],
+     "comment": "---- alarms and figures ----",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := (HYDROTREATER_1.FEED_LVL > 30.0 AND HYDROTREATER_1.HYDROGEN_LVL < 1.0) OR (HYDROTREATER_2.FEED_LVL > 30.0 AND HYDROTREATER_2.HYDROGEN_LVL < 1.0) OR (KEROSENE_HYDROTREATER.FEED_LVL > 30.0 AND KEROSENE_HYDROTREATER.HYDROGEN_LVL < 1.0) OR (HYDROCRACKER.FEED_LVL > 30.0 AND HYDROCRACKER.HYDROGEN_LVL < 1.0) OR (ISOMERISATION.FEED_LVL > 30.0 AND ISOMERISATION.HYDROGEN_LVL < 1.0), PT := T#60s, Q => \"AL_NoHydrogen\")"
+     },
+     "n": 12
+    },
+    {
+     "title": "Write Diesel_Made",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Diesel_Made\" := \"Diesel_Made\" + HYDROTREATER_1.RATE + HYDROTREATER_2.RATE;"
+     },
+     "n": 13
+    },
+    {
+     "title": "Alarm / flag AL_OutFullA",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "(HYDROTREATER_1.DIESEL_LVL > 95.0) OR (HYDROTREATER_2.DIESEL_LVL > 95.0) OR (KEROSENE_HYDROTREATER.JET_FUEL_LVL > 95.0) OR (HYDROCRACKER.NAPHTHA_LVL > 95.0 OR HYDROCRACKER.KEROSENE_LVL > 95.0 OR HYDROCRACKER.DIESEL_LVL > 95.0) OR (ISOMERISATION.ISOMERATE_LVL > 95.0) OR (REFORMER_1.REFORMATE_LVL > 95.0) OR (REFORMER_2.REFORMATE_LVL > 95.0) OR (HYDROGEN_PLANT.HYDROGEN_LVL > 95.0) OR (RECYCLE_COMPRESSOR_1.COMPRESSED_LVL > 95.0) OR (RECYCLE_COMPRESSOR_2.COMPRESSED_LVL > 95.0)",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_OutFullA"
+     },
+     "n": 14
+    },
+    {
+     "title": "Alarm / flag AL_NoPower_ConvA",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "(HYDROTREATER_1.RUN_CMD AND NOT HYDROTREATER_1.POWERED) OR (HYDROTREATER_2.RUN_CMD AND NOT HYDROTREATER_2.POWERED) OR (KEROSENE_HYDROTREATER.RUN_CMD AND NOT KEROSENE_HYDROTREATER.POWERED) OR (HYDROCRACKER.RUN_CMD AND NOT HYDROCRACKER.POWERED) OR (ISOMERISATION.RUN_CMD AND NOT ISOMERISATION.POWERED) OR (REFORMER_1.RUN_CMD AND NOT REFORMER_1.POWERED) OR (REFORMER_2.RUN_CMD AND NOT REFORMER_2.POWERED) OR (HYDROGEN_PLANT.RUN_CMD AND NOT HYDROGEN_PLANT.POWERED) OR (RECYCLE_COMPRESSOR_1.RUN_CMD AND NOT RECYCLE_COMPRESSOR_1.POWERED) OR (RECYCLE_COMPRESSOR_2.RUN_CMD AND NOT RECYCLE_COMPRESSOR_2.POWERED)",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_NoPower_ConvA"
+     },
+     "n": 15
+    },
+    {
+     "title": "Alarm / flag Conv_RunningA",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "HYDROTREATER_1.RUN OR HYDROTREATER_2.RUN OR KEROSENE_HYDROTREATER.RUN OR HYDROCRACKER.RUN OR ISOMERISATION.RUN OR REFORMER_1.RUN OR REFORMER_2.RUN OR HYDROGEN_PLANT.RUN OR RECYCLE_COMPRESSOR_1.RUN OR RECYCLE_COMPRESSOR_2.RUN",
+     "out": {
+      "op": "COIL",
+      "operand": "Conv_RunningA"
+     },
+     "n": 16
+    },
+    {
+     "title": "Write Conv_UnitsA",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Conv_UnitsA\" := SEL(HYDROTREATER_1.RUN, 0.0, 1.0) + SEL(HYDROTREATER_2.RUN, 0.0, 1.0) + SEL(KEROSENE_HYDROTREATER.RUN, 0.0, 1.0) + SEL(HYDROCRACKER.RUN, 0.0, 1.0) + SEL(ISOMERISATION.RUN, 0.0, 1.0) + SEL(REFORMER_1.RUN, 0.0, 1.0) + SEL(REFORMER_2.RUN, 0.0, 1.0) + SEL(HYDROGEN_PLANT.RUN, 0.0, 1.0) + SEL(RECYCLE_COMPRESSOR_1.RUN, 0.0, 1.0) + SEL(RECYCLE_COMPRESSOR_2.RUN, 0.0, 1.0);"
+     },
+     "n": 17
+    }
+   ]
+  },
+  {
+   "name": "CONVERSION_B",
+   "networks": [
+    {
+     "title": "SR COKER_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "CONVERSION_B - coker, FCC, gas plant, sulfur and water treatment, PLC MACH (green ME network). Every unit starts above a feed level and stops under a low level (SR latch = hysteresis), and stops when an output is full. Hydrogen users also need hydrogen. Runs when the conversion line is started on the HMI (Conv_Run).",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND COKER_1.FEED_LVL > 20.0 AND NOT (COKER_1.GAS_OIL_LVL > 95.0), R := NOT \"Conv_Run\" OR COKER_1.FEED_LVL < 3.0 OR COKER_1.GAS_OIL_LVL > 95.0);\nCOKER_1.RUN := L.Q1;"
+     },
+     "n": 1
+    },
+    {
+     "title": "SR COKER_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND COKER_2.FEED_LVL > 20.0 AND NOT (COKER_2.GAS_OIL_LVL > 95.0), R := NOT \"Conv_Run\" OR COKER_2.FEED_LVL < 3.0 OR COKER_2.GAS_OIL_LVL > 95.0);\nCOKER_2.RUN := L.Q1;"
+     },
+     "n": 2
+    },
+    {
+     "title": "SR FCC.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND FCC.FEED_LVL > 20.0 AND NOT (FCC.GASOLINE_LVL > 95.0), R := NOT \"Conv_Run\" OR FCC.FEED_LVL < 3.0 OR FCC.GASOLINE_LVL > 95.0);\nFCC.RUN := L.Q1;"
+     },
+     "n": 3
+    },
+    {
+     "title": "SR ALKYLATION.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND ALKYLATION.OLEFINS_LVL > 20.0 AND ALKYLATION.ISOBUTANE_LVL > 20.0 AND NOT (ALKYLATION.ALKYLATE_LVL > 95.0 OR ALKYLATION.LPG_LVL > 95.0), R := NOT \"Conv_Run\" OR ALKYLATION.OLEFINS_LVL < 3.0 OR ALKYLATION.ISOBUTANE_LVL < 3.0 OR ALKYLATION.ALKYLATE_LVL > 95.0 OR ALKYLATION.LPG_LVL > 95.0);\nALKYLATION.RUN := L.Q1;"
+     },
+     "n": 4
+    },
+    {
+     "title": "SR GAS_PLANT.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND GAS_PLANT.NAPHTHA_LVL > 20.0 AND NOT (GAS_PLANT.PROPANE_LVL > 95.0 OR GAS_PLANT.BUTANE_LVL > 95.0), R := NOT \"Conv_Run\" OR GAS_PLANT.NAPHTHA_LVL < 3.0 OR GAS_PLANT.PROPANE_LVL > 95.0 OR GAS_PLANT.BUTANE_LVL > 95.0);\nGAS_PLANT.RUN := L.Q1;"
+     },
+     "n": 5
+    },
+    {
+     "title": "SR AMINE_UNIT.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND AMINE_UNIT.SOUR_GAS_LVL > 20.0 AND NOT (AMINE_UNIT.FUEL_GAS_LVL > 95.0), R := NOT \"Conv_Run\" OR AMINE_UNIT.SOUR_GAS_LVL < 3.0 OR AMINE_UNIT.FUEL_GAS_LVL > 95.0);\nAMINE_UNIT.RUN := L.Q1;"
+     },
+     "n": 6
+    },
+    {
+     "title": "SR SOUR_WATER_STRIPPER.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND SOUR_WATER_STRIPPER.SOUR_WATER_LVL > 20.0 AND NOT (SOUR_WATER_STRIPPER.WASTE_WATER_LVL > 95.0), R := NOT \"Conv_Run\" OR SOUR_WATER_STRIPPER.SOUR_WATER_LVL < 3.0 OR SOUR_WATER_STRIPPER.WASTE_WATER_LVL > 95.0);\nSOUR_WATER_STRIPPER.RUN := L.Q1;"
+     },
+     "n": 7
+    },
+    {
+     "title": "SR CLAUS_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND CLAUS_1.FEED_LVL > 20.0 AND NOT (CLAUS_1.SULFUR_LVL > 95.0), R := NOT \"Conv_Run\" OR CLAUS_1.FEED_LVL < 3.0 OR CLAUS_1.SULFUR_LVL > 95.0);\nCLAUS_1.RUN := L.Q1;"
+     },
+     "n": 8
+    },
+    {
+     "title": "SR CLAUS_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND CLAUS_2.FEED_LVL > 20.0 AND NOT (CLAUS_2.SULFUR_LVL > 95.0), R := NOT \"Conv_Run\" OR CLAUS_2.FEED_LVL < 3.0 OR CLAUS_2.SULFUR_LVL > 95.0);\nCLAUS_2.RUN := L.Q1;"
+     },
+     "n": 9
+    },
+    {
+     "title": "SR TAIL_GAS_UNIT.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND TAIL_GAS_UNIT.TAIL_GAS_LVL > 20.0 AND NOT (TAIL_GAS_UNIT.TREATED_GAS_LVL > 95.0), R := NOT \"Conv_Run\" OR TAIL_GAS_UNIT.TAIL_GAS_LVL < 3.0 OR TAIL_GAS_UNIT.TREATED_GAS_LVL > 95.0);\nTAIL_GAS_UNIT.RUN := L.Q1;"
+     },
+     "n": 10
+    },
+    {
+     "title": "SR LUBE_SEPARATOR_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND LUBE_SEPARATOR_1.DIRTY_OIL_LVL > 20.0 AND NOT (LUBE_SEPARATOR_1.CLEAN_OIL_LVL > 95.0), R := NOT \"Conv_Run\" OR LUBE_SEPARATOR_1.DIRTY_OIL_LVL < 3.0 OR LUBE_SEPARATOR_1.CLEAN_OIL_LVL > 95.0);\nLUBE_SEPARATOR_1.RUN := L.Q1;"
+     },
+     "n": 11
+    },
+    {
+     "title": "SR LUBE_SEPARATOR_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND LUBE_SEPARATOR_2.DIRTY_OIL_LVL > 20.0 AND NOT (LUBE_SEPARATOR_2.CLEAN_OIL_LVL > 95.0), R := NOT \"Conv_Run\" OR LUBE_SEPARATOR_2.DIRTY_OIL_LVL < 3.0 OR LUBE_SEPARATOR_2.CLEAN_OIL_LVL > 95.0);\nLUBE_SEPARATOR_2.RUN := L.Q1;"
+     },
+     "n": 12
+    },
+    {
+     "title": "SR WASTE_WATER_TREATMENT.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Conv_Run\" AND WASTE_WATER_TREATMENT.WASTE_WATER_LVL > 20.0 AND NOT (WASTE_WATER_TREATMENT.WATER_LVL > 95.0), R := NOT \"Conv_Run\" OR WASTE_WATER_TREATMENT.WASTE_WATER_LVL < 3.0 OR WASTE_WATER_TREATMENT.WATER_LVL > 95.0);\nWASTE_WATER_TREATMENT.RUN := L.Q1;"
+     },
+     "n": 13
+    },
+    {
+     "title": "Timer AL_Coke",
+     "lang": "LAD",
+     "a": [],
+     "comment": "---- alarms and figures ----",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := COKER_1.ITEMS >= 64.0 OR COKER_2.ITEMS >= 64.0, PT := T#5s, Q => \"AL_Coke\")"
+     },
+     "n": 14
+    },
+    {
+     "title": "Write Gas_Plant_Rate",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Gas_Plant_Rate\" := GAS_PLANT.RATE;"
+     },
+     "n": 15
+    },
+    {
+     "title": "Alarm / flag AL_OutFullB",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "(COKER_1.GAS_OIL_LVL > 95.0) OR (COKER_2.GAS_OIL_LVL > 95.0) OR (FCC.GASOLINE_LVL > 95.0) OR (ALKYLATION.ALKYLATE_LVL > 95.0 OR ALKYLATION.LPG_LVL > 95.0) OR (GAS_PLANT.PROPANE_LVL > 95.0 OR GAS_PLANT.BUTANE_LVL > 95.0) OR (AMINE_UNIT.FUEL_GAS_LVL > 95.0) OR (SOUR_WATER_STRIPPER.WASTE_WATER_LVL > 95.0) OR (CLAUS_1.SULFUR_LVL > 95.0) OR (CLAUS_2.SULFUR_LVL > 95.0) OR (TAIL_GAS_UNIT.TREATED_GAS_LVL > 95.0) OR (LUBE_SEPARATOR_1.CLEAN_OIL_LVL > 95.0) OR (LUBE_SEPARATOR_2.CLEAN_OIL_LVL > 95.0) OR (WASTE_WATER_TREATMENT.WATER_LVL > 95.0)",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_OutFullB"
+     },
+     "n": 16
+    },
+    {
+     "title": "Alarm / flag AL_NoPower_ConvB",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "(COKER_1.RUN_CMD AND NOT COKER_1.POWERED) OR (COKER_2.RUN_CMD AND NOT COKER_2.POWERED) OR (FCC.RUN_CMD AND NOT FCC.POWERED) OR (ALKYLATION.RUN_CMD AND NOT ALKYLATION.POWERED) OR (GAS_PLANT.RUN_CMD AND NOT GAS_PLANT.POWERED) OR (AMINE_UNIT.RUN_CMD AND NOT AMINE_UNIT.POWERED) OR (SOUR_WATER_STRIPPER.RUN_CMD AND NOT SOUR_WATER_STRIPPER.POWERED) OR (CLAUS_1.RUN_CMD AND NOT CLAUS_1.POWERED) OR (CLAUS_2.RUN_CMD AND NOT CLAUS_2.POWERED) OR (TAIL_GAS_UNIT.RUN_CMD AND NOT TAIL_GAS_UNIT.POWERED) OR (LUBE_SEPARATOR_1.RUN_CMD AND NOT LUBE_SEPARATOR_1.POWERED) OR (LUBE_SEPARATOR_2.RUN_CMD AND NOT LUBE_SEPARATOR_2.POWERED) OR (WASTE_WATER_TREATMENT.RUN_CMD AND NOT WASTE_WATER_TREATMENT.POWERED)",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_NoPower_ConvB"
+     },
+     "n": 17
+    },
+    {
+     "title": "Alarm / flag Conv_RunningB",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "COKER_1.RUN OR COKER_2.RUN OR FCC.RUN OR ALKYLATION.RUN OR GAS_PLANT.RUN OR AMINE_UNIT.RUN OR SOUR_WATER_STRIPPER.RUN OR CLAUS_1.RUN OR CLAUS_2.RUN OR TAIL_GAS_UNIT.RUN OR LUBE_SEPARATOR_1.RUN OR LUBE_SEPARATOR_2.RUN OR WASTE_WATER_TREATMENT.RUN",
+     "out": {
+      "op": "COIL",
+      "operand": "Conv_RunningB"
+     },
+     "n": 18
+    },
+    {
+     "title": "Write Conv_UnitsB",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Conv_UnitsB\" := SEL(COKER_1.RUN, 0.0, 1.0) + SEL(COKER_2.RUN, 0.0, 1.0) + SEL(FCC.RUN, 0.0, 1.0) + SEL(ALKYLATION.RUN, 0.0, 1.0) + SEL(GAS_PLANT.RUN, 0.0, 1.0) + SEL(AMINE_UNIT.RUN, 0.0, 1.0) + SEL(SOUR_WATER_STRIPPER.RUN, 0.0, 1.0) + SEL(CLAUS_1.RUN, 0.0, 1.0) + SEL(CLAUS_2.RUN, 0.0, 1.0) + SEL(TAIL_GAS_UNIT.RUN, 0.0, 1.0) + SEL(LUBE_SEPARATOR_1.RUN, 0.0, 1.0) + SEL(LUBE_SEPARATOR_2.RUN, 0.0, 1.0) + SEL(WASTE_WATER_TREATMENT.RUN, 0.0, 1.0);"
+     },
+     "n": 19
+    },
+    {
+     "title": "Alarm / flag AL_OutFull",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "\"AL_OutFullA\" OR \"AL_OutFullB\"",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_OutFull"
+     },
+     "n": 20
+    },
+    {
+     "title": "Alarm / flag AL_NoPower_Conv",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "\"AL_NoPower_ConvA\" OR \"AL_NoPower_ConvB\"",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_NoPower_Conv"
+     },
+     "n": 21
+    },
+    {
+     "title": "Alarm / flag Conv_Running",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "\"Conv_RunningA\" OR \"Conv_RunningB\"",
+     "out": {
+      "op": "COIL",
+      "operand": "Conv_Running"
+     },
+     "n": 22
+    },
+    {
+     "title": "Write Conv_Units_On",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Conv_Units_On\" := \"Conv_UnitsA\" + \"Conv_UnitsB\";"
+     },
+     "n": 23
+    }
+   ]
+  },
+  {
+   "name": "ALARMS",
+   "networks": [
+    {
+     "title": "Product 1 stopped: diesel",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm H 101: Diesel production stopped. Chain walked: HYDROTREATER <- COKER.",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Crude_Run\" AND NOT (HYDROTREATER_1.RUNNING OR HYDROTREATER_2.RUNNING), PT := T#10s, Q => \"Pst1\")"
+     },
+     "n": 1
+    },
+    {
+     "title": "Alarm AL_H101_Diesel_Stop",
+     "lang": "LAD",
+     "a": [
+      "Pst1",
+      "/Shelved"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_H101_Diesel_Stop"
+     },
+     "n": 2
+    },
+    {
+     "title": "First-out root 1.0",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 0 of AL_H101_Diesel_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND NOT (HYDROTREATER_1.FEED_LVL < 5.0 AND HYDROTREATER_2.FEED_LVL < 5.0) AND NOT (\"Rc1_1\" OR \"Rc1_2\")) OR (\"Rc1_0\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_0"
+     },
+     "n": 3
+    },
+    {
+     "title": "First-out root 1.1",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 1 of AL_H101_Diesel_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND (HYDROTREATER_1.FEED_LVL < 5.0 AND HYDROTREATER_2.FEED_LVL < 5.0) AND NOT (COKER_1.FEED_LVL < 5.0 AND COKER_2.FEED_LVL < 5.0) AND NOT (\"Rc1_0\" OR \"Rc1_2\")) OR (\"Rc1_1\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_1"
+     },
+     "n": 4
+    },
+    {
+     "title": "First-out root 1.2",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 2 of AL_H101_Diesel_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND (HYDROTREATER_1.FEED_LVL < 5.0 AND HYDROTREATER_2.FEED_LVL < 5.0) AND (COKER_1.FEED_LVL < 5.0 AND COKER_2.FEED_LVL < 5.0) AND NOT (\"Rc1_0\" OR \"Rc1_1\")) OR (\"Rc1_2\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_2"
+     },
+     "n": 5
+    },
+    {
+     "title": "Product 2 stopped: jet_fuel",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm M 102: Jet fuel production stopped. Chain walked: KEROSENE_HYDROTREATER <- HYDROCRACKER <- COKER.",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Crude_Run\" AND NOT (KEROSENE_HYDROTREATER.RUNNING), PT := T#10s, Q => \"Pst2\")"
+     },
+     "n": 6
+    },
+    {
+     "title": "Alarm AL_M102_Jet_Stop",
+     "lang": "LAD",
+     "a": [
+      "Pst2",
+      "/Shelved"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_M102_Jet_Stop"
+     },
+     "n": 7
+    },
+    {
+     "title": "First-out root 2.0",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 0 of AL_M102_Jet_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND NOT (KEROSENE_HYDROTREATER.FEED_LVL < 5.0) AND NOT (\"Rc2_1\" OR \"Rc2_2\" OR \"Rc2_3\")) OR (\"Rc2_0\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_0"
+     },
+     "n": 8
+    },
+    {
+     "title": "First-out root 2.1",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 1 of AL_M102_Jet_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND (KEROSENE_HYDROTREATER.FEED_LVL < 5.0) AND NOT (HYDROCRACKER.FEED_LVL < 5.0) AND NOT (\"Rc2_0\" OR \"Rc2_2\" OR \"Rc2_3\")) OR (\"Rc2_1\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_1"
+     },
+     "n": 9
+    },
+    {
+     "title": "First-out root 2.2",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 2 of AL_M102_Jet_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND (KEROSENE_HYDROTREATER.FEED_LVL < 5.0) AND (HYDROCRACKER.FEED_LVL < 5.0) AND NOT (COKER_1.FEED_LVL < 5.0 AND COKER_2.FEED_LVL < 5.0) AND NOT (\"Rc2_0\" OR \"Rc2_1\" OR \"Rc2_3\")) OR (\"Rc2_2\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_2"
+     },
+     "n": 10
+    },
+    {
+     "title": "First-out root 2.3",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 3 of AL_M102_Jet_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND (KEROSENE_HYDROTREATER.FEED_LVL < 5.0) AND (HYDROCRACKER.FEED_LVL < 5.0) AND (COKER_1.FEED_LVL < 5.0 AND COKER_2.FEED_LVL < 5.0) AND NOT (\"Rc2_0\" OR \"Rc2_1\" OR \"Rc2_2\")) OR (\"Rc2_3\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_3"
+     },
+     "n": 11
+    },
+    {
+     "title": "Product 3 stopped: gasoline",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm M 103: Gasoline production stopped. Chain walked: BLENDING <- REFORMER <- HYDROCRACKER <- COKER.",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Crude_Run\" AND NOT (BLENDING_1.RUNNING OR BLENDING_2.RUNNING), PT := T#10s, Q => \"Pst3\")"
+     },
+     "n": 12
+    },
+    {
+     "title": "Alarm AL_M103_Gasoline_Stop",
+     "lang": "LAD",
+     "a": [
+      "Pst3",
+      "/Shelved"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_M103_Gasoline_Stop"
+     },
+     "n": 13
+    },
+    {
+     "title": "First-out root 3.0",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 0 of AL_M103_Gasoline_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst3\" AND NOT (BLENDING_1.REFORMATE_LVL < 5.0 AND BLENDING_2.REFORMATE_LVL < 5.0) AND NOT (\"Rc3_1\" OR \"Rc3_2\" OR \"Rc3_3\" OR \"Rc3_4\")) OR (\"Rc3_0\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst3\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc3_0"
+     },
+     "n": 14
+    },
+    {
+     "title": "First-out root 3.1",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 1 of AL_M103_Gasoline_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst3\" AND (BLENDING_1.REFORMATE_LVL < 5.0 AND BLENDING_2.REFORMATE_LVL < 5.0) AND NOT (REFORMER_1.FEED_LVL < 5.0 AND REFORMER_2.FEED_LVL < 5.0) AND NOT (\"Rc3_0\" OR \"Rc3_2\" OR \"Rc3_3\" OR \"Rc3_4\")) OR (\"Rc3_1\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst3\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc3_1"
+     },
+     "n": 15
+    },
+    {
+     "title": "First-out root 3.2",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 2 of AL_M103_Gasoline_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst3\" AND (BLENDING_1.REFORMATE_LVL < 5.0 AND BLENDING_2.REFORMATE_LVL < 5.0) AND (REFORMER_1.FEED_LVL < 5.0 AND REFORMER_2.FEED_LVL < 5.0) AND NOT (HYDROCRACKER.FEED_LVL < 5.0) AND NOT (\"Rc3_0\" OR \"Rc3_1\" OR \"Rc3_3\" OR \"Rc3_4\")) OR (\"Rc3_2\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst3\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc3_2"
+     },
+     "n": 16
+    },
+    {
+     "title": "First-out root 3.3",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 3 of AL_M103_Gasoline_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst3\" AND (BLENDING_1.REFORMATE_LVL < 5.0 AND BLENDING_2.REFORMATE_LVL < 5.0) AND (REFORMER_1.FEED_LVL < 5.0 AND REFORMER_2.FEED_LVL < 5.0) AND (HYDROCRACKER.FEED_LVL < 5.0) AND NOT (COKER_1.FEED_LVL < 5.0 AND COKER_2.FEED_LVL < 5.0) AND NOT (\"Rc3_0\" OR \"Rc3_1\" OR \"Rc3_2\" OR \"Rc3_4\")) OR (\"Rc3_3\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst3\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc3_3"
+     },
+     "n": 17
+    },
+    {
+     "title": "First-out root 3.4",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 4 of AL_M103_Gasoline_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst3\" AND (BLENDING_1.REFORMATE_LVL < 5.0 AND BLENDING_2.REFORMATE_LVL < 5.0) AND (REFORMER_1.FEED_LVL < 5.0 AND REFORMER_2.FEED_LVL < 5.0) AND (HYDROCRACKER.FEED_LVL < 5.0) AND (COKER_1.FEED_LVL < 5.0 AND COKER_2.FEED_LVL < 5.0) AND NOT (\"Rc3_0\" OR \"Rc3_1\" OR \"Rc3_2\" OR \"Rc3_3\")) OR (\"Rc3_4\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst3\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc3_4"
+     },
+     "n": 18
+    },
+    {
+     "title": "Any alarm",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm summary for the banner on every HMI screen.",
+     "cond": "\"AL_ESD\" OR \"AL_ColumnFull\" OR \"AL_NoFuelGas\" OR \"AL_NoHydrogen\" OR \"AL_Coke\" OR \"AL_OutFull\" OR \"AL_NoPower_Crude\" OR \"AL_NoPower_Conv\" OR \"AL_H101_Diesel_Stop\" OR \"AL_M102_Jet_Stop\" OR \"AL_M103_Gasoline_Stop\"",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_Any"
+     },
+     "n": 19
+    },
+    {
+     "title": "Alarms acknowledged",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Ack latches while an alarm is active; it falls with the last alarm.",
+     "cond": "\"AL_Any\" AND (\"HMI_AlmAck\" OR \"Acked\")",
+     "out": {
+      "op": "COIL",
+      "operand": "Acked"
+     },
+     "n": 20
+    },
+    {
+     "title": "Alarm not acknowledged",
+     "lang": "LAD",
+     "a": [
+      "AL_Any",
+      "/Acked"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_Unack"
+     },
+     "n": 21
+    }
+   ]
+  }
+ ]
+}

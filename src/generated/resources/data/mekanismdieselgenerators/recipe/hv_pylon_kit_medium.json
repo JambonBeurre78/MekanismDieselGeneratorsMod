@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "H": {
+      "item": "mekanismdieselgenerators:hv_hang"
+    },
+    "I": {
+      "item": "mekanismdieselgenerators:hv_pin"
+    },
+    "S": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "X": {
+      "tag": "c:storage_blocks/iron"
+    }
+  },
+  "pattern": [
+    "HIH",
+    "SBS",
+    "SXS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:hv_pylon_kit_medium"
+  }
+}

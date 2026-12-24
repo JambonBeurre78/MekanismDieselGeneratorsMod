@@ -1,0 +1,59 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/coker/coker",
+  "particle": "mekanismdieselgenerators:block/coker/coker"
+ },
+ "elements": [
+  {
+   "name": "d1brace_w",
+   "from": [
+    12,
+    10,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      10.26562,
+      5.32812,
+      10.51562,
+      5.39062
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.54688,
+      5.32812,
+      10.79688,
+      5.39062
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      4.35938,
+      8.0625,
+      4.60938
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.09375,
+      4.35938,
+      8.15625,
+      4.60938
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

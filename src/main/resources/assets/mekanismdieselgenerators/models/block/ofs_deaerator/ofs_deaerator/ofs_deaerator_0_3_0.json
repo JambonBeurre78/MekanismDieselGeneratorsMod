@@ -1,0 +1,125 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator",
+  "particle": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator"
+ },
+ "elements": [
+  {
+   "name": "0_tower_1b",
+   "from": [
+    8,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.84375,
+      1.9375,
+      6.09375,
+      2.4375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.15625,
+      1.9375,
+      7.28125,
+      2.4375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "0_tower_2b",
+   "from": [
+    12,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.28125,
+      1.96875,
+      2.40625,
+      2.46875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      2.46875,
+      1.96875,
+      2.59375,
+      2.46875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.65625,
+      1.96875,
+      3.78125,
+      2.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "0_pack_b",
+   "from": [
+    9,
+    0,
+    9
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.1875,
+      5.65625,
+      5.40625,
+      6.15625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.34375,
+      5.65625,
+      2.5625,
+      6.15625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7.46875,
+      5.9375,
+      7.6875,
+      6.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

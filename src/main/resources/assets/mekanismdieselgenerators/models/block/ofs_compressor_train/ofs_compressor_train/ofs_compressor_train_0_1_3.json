@@ -1,0 +1,98 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "walls",
+   "from": [
+    7,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      7.5,
+      8.90625,
+      7.78125,
+      9.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "walls",
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    16,
+    12
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.40625,
+      8.90625,
+      12.5,
+      9.40625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3.84375,
+      8.90625,
+      4.21875,
+      9.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "door1",
+   "from": [
+    10,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    16,
+    13
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.78125,
+      4.34375,
+      8.96875,
+      4.84375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.28125,
+      4.34375,
+      10.3125,
+      4.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

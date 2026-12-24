@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_exh",
+  "particle": "mekanismdieselgenerators:block/marine6/m_exh"
+ },
+ "elements": [
+  {
+   "name": "exh_receiver_b",
+   "from": [
+    10.0,
+    14.0,
+    8.0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.39062,
+      4.29688,
+      6.48438,
+      4.32812
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.01562,
+      4.29688,
+      0.14062,
+      4.32812
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.79688,
+      2.64062,
+      3.89062,
+      2.76562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "air_cooler",
+   "from": [
+    6.0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16.0,
+    4.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6.01562,
+      0.01562,
+      6.17188,
+      0.26562
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.07812,
+      0.01562,
+      7.14062,
+      0.26562
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      13.48438,
+      3.23438,
+      13.64062,
+      3.29688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

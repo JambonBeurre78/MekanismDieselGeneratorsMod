@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater",
+  "particle": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "str_shell_b",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    6,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.03125,
+      0.03125,
+      0.21875,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.53125,
+      0.03125,
+      3.71875,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      5.21875,
+      8.28125,
+      5.40625,
+      8.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "str_head_b",
+   "from": [
+    0,
+    14,
+    14
+   ],
+   "to": [
+    2,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.78125,
+      14.25,
+      12.84375,
+      14.3125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.40625,
+      14.25,
+      15.46875,
+      14.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

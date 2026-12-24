@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "mekanismdieselgenerators:block/operator/control_desk_side",
+  "top": "mekanismdieselgenerators:block/operator/control_desk_top",
+  "bottom": "mekanismdieselgenerators:block/operator/control_desk_bottom"
+ }
+}

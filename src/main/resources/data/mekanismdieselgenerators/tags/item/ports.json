@@ -1,0 +1,14 @@
+{
+ "values": [
+  "mekanismdieselgenerators:port_fuel",
+  "mekanismdieselgenerators:port_fe",
+  "mekanismdieselgenerators:port_cold",
+  "mekanismdieselgenerators:port_hot",
+  "mekanismdieselgenerators:port_steam",
+  "mekanismdieselgenerators:port_item",
+  "mekanismdieselgenerators:port_gasout",
+  "mekanismdieselgenerators:port_fluid",
+  "mekanismdieselgenerators:port_fein",
+  "mekanismdieselgenerators:port_oil"
+ ]
+}

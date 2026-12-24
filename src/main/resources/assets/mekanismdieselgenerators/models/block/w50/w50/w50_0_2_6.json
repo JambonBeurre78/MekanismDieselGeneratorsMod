@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "air_rail",
+   "from": [
+    15,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      1.23438,
+      10.84375,
+      1.48438,
+      10.875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.98438,
+      1.98438,
+      10.0,
+      2.23438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

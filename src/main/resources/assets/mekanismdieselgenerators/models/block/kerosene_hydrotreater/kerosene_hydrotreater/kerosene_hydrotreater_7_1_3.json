@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater",
+  "particle": "mekanismdieselgenerators:block/kerosene_hydrotreater/kerosene_hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "skr1_104_40",
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    1,
+    16,
+    1
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.5625,
+      15.03125,
+      2.59375,
+      15.09375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.28125,
+      15.03125,
+      3.3125,
+      15.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.375,
+      10.21875,
+      2.40625,
+      10.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

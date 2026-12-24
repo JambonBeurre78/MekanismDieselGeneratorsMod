@@ -1,0 +1,131 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser"
+ },
+ "elements": [
+  {
+   "name": "shell_a_0",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      11.64062,
+      0.51562,
+      11.85938,
+      0.76562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flange0_0",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    8,
+    8,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.98438,
+      3.07812,
+      13.23438,
+      3.20312
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.42188,
+      3.07812,
+      14.67188,
+      3.20312
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.20312,
+      0.59375,
+      7.29688,
+      0.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flange0_1a",
+   "from": [
+    2,
+    8,
+    0
+   ],
+   "to": [
+    8,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.89062,
+      5.8125,
+      13.14062,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.14062,
+      5.8125,
+      14.39062,
+      5.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "wbox_w_0",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    2,
+    7,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      9.95312,
+      0.54688,
+      9.98438,
+      0.79688
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

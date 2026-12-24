@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "S": {
+      "tag": "mekanismdieselgenerators:steel"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "S S",
+    " I "
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismdieselgenerators:engine_piston"
+  }
+}

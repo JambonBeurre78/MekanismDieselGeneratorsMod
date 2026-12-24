@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/petrol8/engine88",
+  "particle": "mekanismdieselgenerators:block/petrol8/engine88"
+ },
+ "elements": [
+  {
+   "name": "flywheel_housing",
+   "from": [
+    8,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.3125,
+      0.21875,
+      11.5625,
+      0.71875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      12.5,
+      0.21875,
+      13.0,
+      0.71875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

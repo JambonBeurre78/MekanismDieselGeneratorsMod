@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/isomerisation/isomerisation",
+  "particle": "mekanismdieselgenerators:block/isomerisation/isomerisation"
+ },
+ "elements": [
+  {
+   "name": "rx1_band0_a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1.04,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.1875,
+      11.28125,
+      8.4375,
+      11.29688
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      8.8125,
+      11.28125,
+      9.0625,
+      11.29688
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.75,
+      10.125,
+      10.0,
+      10.375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx1_band0_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1.02,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      7.09375,
+      9.20312,
+      7.34375,
+      9.45312
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "rx1_band0_c",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9.4375,
+      11.28125,
+      9.6875,
+      11.29688
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.0625,
+      11.28125,
+      10.3125,
+      11.29688
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.42188,
+      9.26562,
+      1.67188,
+      9.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

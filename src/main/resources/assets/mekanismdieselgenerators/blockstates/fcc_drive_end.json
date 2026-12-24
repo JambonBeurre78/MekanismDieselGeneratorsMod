@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/fcc/fcc/fcc_7_0_2"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/fcc/fcc/fcc_7_0_2",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/fcc/fcc/fcc_7_0_2",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/fcc/fcc/fcc_7_0_2",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/fcc/fcc/fcc_7_0_2"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/fcc/fcc/fcc_7_0_2"
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrocracker/hydrocracker",
+  "particle": "mekanismdieselgenerators:block/hydrocracker/hydrocracker"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      5.82812,
+      6.89062,
+      6.07812,
+      7.14062
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6.60938,
+      6.39062,
+      6.85938,
+      6.64062
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "sk1_16_40",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    2
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.01562,
+      12.54688,
+      5.17188,
+      12.73438
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.60938,
+      12.54688,
+      5.64062,
+      12.73438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "sk2_16_40",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    5,
+    16,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11.15625,
+      10.14062,
+      11.23438,
+      10.32812
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.48438,
+      10.14062,
+      3.54688,
+      10.32812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

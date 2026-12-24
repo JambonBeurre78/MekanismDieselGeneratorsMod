@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrocracker/hydrocracker",
+  "particle": "mekanismdieselgenerators:block/hydrocracker/hydrocracker"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      2.76562,
+      6.39062,
+      3.01562,
+      6.64062
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.04688,
+      6.89062,
+      5.29688,
+      7.14062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

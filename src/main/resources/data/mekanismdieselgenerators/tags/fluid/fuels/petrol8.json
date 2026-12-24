@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "createdieselgenerators:ethanol",
+   "required": false
+  },
+  {
+   "id": "tfmg:naphtha",
+   "required": false
+  }
+ ]
+}

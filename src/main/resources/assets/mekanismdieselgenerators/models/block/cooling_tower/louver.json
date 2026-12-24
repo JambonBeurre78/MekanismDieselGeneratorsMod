@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "mekanismdieselgenerators:block/cooling_tower/louver",
+  "end": "mekanismdieselgenerators:block/cooling_tower/casing"
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "F": {
+      "item": "mekanismdieselgenerators:genset_frame"
+    },
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "W": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "RFR",
+    "PWP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:load_bank"
+  }
+}

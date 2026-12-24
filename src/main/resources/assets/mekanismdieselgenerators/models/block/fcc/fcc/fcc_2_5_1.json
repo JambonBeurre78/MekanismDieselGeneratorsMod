@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/fcc/fcc",
+  "particle": "mekanismdieselgenerators:block/fcc/fcc"
+ },
+ "elements": [
+  {
+   "name": "rshell_b",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    8,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.32812,
+      3.20312,
+      1.45312,
+      3.45312
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.29688,
+      3.20312,
+      3.42188,
+      3.45312
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

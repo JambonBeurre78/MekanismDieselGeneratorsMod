@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_turbine/steam_turbine",
+  "particle": "mekanismdieselgenerators:block/steam_turbine/steam_turbine"
+ },
+ "elements": [
+  {
+   "name": "stator_0",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    1,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.14062,
+      5.76562,
+      3.15625,
+      5.98438
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.14062,
+      5.76562,
+      9.23438,
+      5.98438
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.65625,
+      2.57812,
+      2.67188,
+      2.67188
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "stator_1a",
+   "from": [
+    0,
+    14,
+    14
+   ],
+   "to": [
+    1,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.6875,
+      7.29688,
+      3.70312,
+      7.32812
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.35938,
+      7.48438,
+      11.39062,
+      7.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

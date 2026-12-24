@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/flare/flare",
+  "particle": "mekanismdieselgenerators:block/flare/flare"
+ },
+ "elements": [
+  {
+   "name": "tip_b",
+   "from": [
+    15,
+    3,
+    15
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.9375,
+      4.21875,
+      3.96875,
+      4.625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      4.65625,
+      4.21875,
+      4.6875,
+      4.625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.46875,
+      4.625,
+      2.5,
+      4.65625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

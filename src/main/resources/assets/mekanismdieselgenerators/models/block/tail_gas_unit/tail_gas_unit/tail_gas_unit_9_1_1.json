@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit",
+  "particle": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit"
+ },
+ "elements": [
+  {
+   "name": "sk1_136_40",
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    3,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.54688,
+      5.26562,
+      15.59375,
+      5.48438
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1.0625,
+      5.76562,
+      1.10938,
+      5.98438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "skr1_136_40",
+   "from": [
+    0,
+    14,
+    12
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.32812,
+      7.5625,
+      13.39062,
+      7.59375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.85938,
+      7.5625,
+      14.92188,
+      7.59375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9.14062,
+      6.07812,
+      9.20312,
+      6.14062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

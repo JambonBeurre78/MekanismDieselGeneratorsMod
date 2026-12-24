@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "A": {
+   "item": "mekanismdieselgenerators:air_intake"
+  },
+  "C": {
+   "item": "mekanismdieselgenerators:cylinder_block"
+  },
+  "F": {
+   "item": "mekanismdieselgenerators:genset_frame"
+  },
+  "S": {
+   "item": "create:shaft"
+  },
+  "P": {
+   "item": "mekanismdieselgenerators:control_panel"
+  }
+ },
+ "pattern": [
+  " A ",
+  "CFC",
+  "PS "
+ ],
+ "result": {
+  "count": 1,
+  "id": "mekanismdieselgenerators:train_engine"
+ }
+}

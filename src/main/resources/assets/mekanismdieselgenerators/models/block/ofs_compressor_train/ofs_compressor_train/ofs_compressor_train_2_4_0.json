@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "house",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.59375,
+      6.84375,
+      1.09375,
+      7.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "louvre0",
+   "from": [
+    0,
+    0,
+    7
+   ],
+   "to": [
+    16,
+    4,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.90625,
+      7.65625,
+      1.40625,
+      7.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.28125,
+      14.1875,
+      10.78125,
+      14.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "hood",
+   "from": [
+    0,
+    6,
+    6
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.65625,
+      12.6875,
+      13.15625,
+      12.8125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.84375,
+      4.15625,
+      1.34375,
+      4.46875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.65625,
+      5.46875,
+      3.15625,
+      5.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+run/
+build/
+.gradle/
+dist/
+*.log
+__pycache__/
+*.pyc
+.idea/
+*.iml
+out/
+*.ipr
+*.iws
+.vscode/
+pack/src/ref/

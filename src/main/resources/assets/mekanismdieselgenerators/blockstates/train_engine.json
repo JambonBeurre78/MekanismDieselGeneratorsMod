@@ -1,0 +1,79 @@
+{
+ "variants": {
+  "engine=v16,facing=north": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0"
+  },
+  "engine=v12,facing=north": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0"
+  },
+  "engine=v8,facing=north": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0"
+  },
+  "engine=i6,facing=north": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0"
+  },
+  "engine=tdi,facing=north": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0"
+  },
+  "engine=v16,facing=east": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 90
+  },
+  "engine=v12,facing=east": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 90
+  },
+  "engine=v8,facing=east": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 90
+  },
+  "engine=i6,facing=east": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 90
+  },
+  "engine=tdi,facing=east": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 90
+  },
+  "engine=v16,facing=south": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 180
+  },
+  "engine=v12,facing=south": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 180
+  },
+  "engine=v8,facing=south": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 180
+  },
+  "engine=i6,facing=south": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 180
+  },
+  "engine=tdi,facing=south": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 180
+  },
+  "engine=v16,facing=west": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 270
+  },
+  "engine=v12,facing=west": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 270
+  },
+  "engine=v8,facing=west": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 270
+  },
+  "engine=i6,facing=west": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 270
+  },
+  "engine=tdi,facing=west": {
+   "model": "mekanismdieselgenerators:block/traineng/traineng/traineng_0_0_0",
+   "y": 270
+  }
+ }
+}

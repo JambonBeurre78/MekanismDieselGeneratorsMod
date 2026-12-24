@@ -1,0 +1,228 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump",
+  "particle": "mekanismdieselgenerators:block/ofs_injection_pump/ofs_injection_pump",
+  "c": "mekanismdieselgenerators:block/construction/controller_offshore_side"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.53125,
+      3.6875,
+      13.03125,
+      3.78125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.90625,
+      3.6875,
+      8.40625,
+      3.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.03125,
+      1.53125,
+      1.53125,
+      2.03125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.59375,
+      0.03125,
+      3.09375,
+      0.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_2b",
+   "from": [
+    0,
+    15,
+    0
+   ],
+   "to": [
+    1,
+    16,
+    4
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.5625,
+      4.09375,
+      0.59375,
+      4.125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.40625,
+      3.75,
+      14.53125,
+      3.78125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      8.0,
+      0.03125,
+      8.03125,
+      0.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller_screen",
+   "from": [
+    14,
+    3,
+    0
+   ],
+   "to": [
+    15,
+    13,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.59375,
+      2.59375,
+      8.625,
+      2.90625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      8.6875,
+      2.59375,
+      8.71875,
+      2.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.0,
+      3.0,
+      13.0,
+      13.0
+     ],
+     "texture": "#c"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    6,
+    3,
+    0
+   ],
+   "to": [
+    14,
+    16,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.96875,
+      0.21875,
+      10.21875,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      10.28125,
+      0.21875,
+      10.53125,
+      0.625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      9.59375,
+      0.21875,
+      9.90625,
+      0.625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller_trim",
+   "from": [
+    14,
+    13,
+    0
+   ],
+   "to": [
+    15,
+    16,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.9375,
+      2.78125,
+      9.96875,
+      2.875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      10.03125,
+      2.78125,
+      10.0625,
+      2.875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.25,
+      2.78125,
+      9.5625,
+      2.875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

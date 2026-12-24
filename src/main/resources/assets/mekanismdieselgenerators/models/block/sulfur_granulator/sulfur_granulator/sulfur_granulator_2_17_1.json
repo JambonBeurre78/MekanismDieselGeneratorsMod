@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator",
+  "particle": "mekanismdieselgenerators:block/sulfur_granulator/sulfur_granulator"
+ },
+ "elements": [
+  {
+   "name": "tower_head_b",
+   "from": [
+    11,
+    0,
+    9
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.875,
+      13.09375,
+      12.03125,
+      13.21875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      13.09375,
+      13.09375,
+      13.3125,
+      13.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.03125,
+      10.09375,
+      4.1875,
+      10.3125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

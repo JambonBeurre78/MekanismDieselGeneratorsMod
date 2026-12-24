@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:naphtha",
+    "mekanismdieselgenerators:flowing_naphtha",
+    {
+      "id": "gtceu:naphtha",
+      "required": false
+    },
+    "mekanismdieselgenerators:light_naphtha",
+    "mekanismdieselgenerators:flowing_light_naphtha"
+  ]
+}

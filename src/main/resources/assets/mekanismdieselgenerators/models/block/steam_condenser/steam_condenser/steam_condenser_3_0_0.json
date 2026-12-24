@@ -1,0 +1,126 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "particle": "mekanismdieselgenerators:block/steam_condenser/steam_condenser",
+  "c": "mekanismdieselgenerators:block/construction/controller_utilities_classic_side"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      6.64062,
+      0.01562,
+      6.89062,
+      0.04688
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6.92188,
+      1.51562,
+      7.17188,
+      1.54688
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "saddle0",
+   "from": [
+    0,
+    4,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.57812,
+      5.04688,
+      9.82812,
+      5.23438
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    16,
+    16,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#c"
+    },
+    "west": {
+     "uv": [
+      15.8125,
+      4.98438,
+      15.82812,
+      5.23438
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      15.85938,
+      4.98438,
+      15.875,
+      5.23438
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      4.73438,
+      7.8125,
+      4.98438,
+      7.82812
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.01562,
+      7.8125,
+      5.26562,
+      7.82812
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_frame",
+  "particle": "mekanismdieselgenerators:block/marine6/m_frame"
+ },
+ "elements": [
+  {
+   "name": "bedplate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16.0,
+    2.0,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.34375,
+      12.53125,
+      7.84375,
+      12.59375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.46875,
+      6.28125,
+      1.96875,
+      6.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "frame_box",
+   "from": [
+    0,
+    2.0,
+    0
+   ],
+   "to": [
+    16.0,
+    16,
+    8.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      9.53125,
+      8.59375,
+      10.03125,
+      9.03125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.03125,
+      8.59375,
+      0.28125,
+      9.03125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "thrust_bearing",
+   "from": [
+    0,
+    2.0,
+    8.0
+   ],
+   "to": [
+    10.0,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      7.65625,
+      9.96875,
+      7.90625,
+      10.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/lube_separator/lube_separator",
+  "particle": "mekanismdieselgenerators:block/lube_separator/lube_separator"
+ },
+ "elements": [
+  {
+   "name": "head_a",
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    3,
+    2,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.1875,
+      9.625,
+      1.375,
+      9.75
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      2.375,
+      9.625,
+      2.5625,
+      9.75
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.5625,
+      9.625,
+      5.8125,
+      9.75
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.125,
+      9.625,
+      3.3125,
+      9.875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "head_b",
+   "from": [
+    0,
+    0,
+    6
+   ],
+   "to": [
+    2,
+    3,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.6875,
+      8.75,
+      8.8125,
+      8.9375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      9.6875,
+      8.75,
+      9.8125,
+      8.9375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      10.5625,
+      8.75,
+      11.0625,
+      8.9375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      7.1875,
+      8.0,
+      7.3125,
+      8.5
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

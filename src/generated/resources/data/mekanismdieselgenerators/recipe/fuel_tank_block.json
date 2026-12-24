@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": [
+      {
+        "tag": "c:glass_blocks"
+      },
+      {
+        "item": "minecraft:glass"
+      }
+    ],
+    "K": {
+      "tag": "mekanismdieselgenerators:fuel_tank_core"
+    },
+    "P": {
+      "tag": "mekanismdieselgenerators:steel"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "GKG",
+    "PGP"
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismdieselgenerators:fuel_tank_block"
+  }
+}

@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_frame",
+  "particle": "mekanismdieselgenerators:block/marine6/m_frame"
+ },
+ "elements": [
+  {
+   "name": "bedplate",
+   "from": [
+    2.0,
+    0.0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.78125,
+      12.59375,
+      5.28125,
+      13.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.03125,
+      1.78125,
+      2.46875,
+      2.28125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "chock_6",
+   "from": [
+    0,
+    0.0,
+    0
+   ],
+   "to": [
+    2.0,
+    4.0,
+    2.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      14.78125,
+      14.15625,
+      14.84375,
+      14.28125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.6875,
+      14.28125,
+      3.75,
+      14.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.84375,
+      14.15625,
+      3.90625,
+      14.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

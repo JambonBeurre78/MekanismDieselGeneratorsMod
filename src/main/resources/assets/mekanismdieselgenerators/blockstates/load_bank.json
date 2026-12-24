@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "step=0": {
+   "model": "mekanismdieselgenerators:block/load_bank"
+  },
+  "step=1": {
+   "model": "mekanismdieselgenerators:block/load_bank"
+  },
+  "step=2": {
+   "model": "mekanismdieselgenerators:block/load_bank"
+  },
+  "step=3": {
+   "model": "mekanismdieselgenerators:block/load_bank"
+  },
+  "step=4": {
+   "model": "mekanismdieselgenerators:block/load_bank"
+  }
+ }
+}

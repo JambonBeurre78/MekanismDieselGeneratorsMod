@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:vegetable_oil",
+    "mekanismdieselgenerators:flowing_vegetable_oil",
+    {
+      "id": "gtceu:seed_oil",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "louvre0",
+   "from": [
+    0,
+    0,
+    3
+   ],
+   "to": [
+    16,
+    16,
+    4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.09375,
+      4.40625,
+      14.59375,
+      4.90625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.125,
+      6.09375,
+      2.15625,
+      6.59375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

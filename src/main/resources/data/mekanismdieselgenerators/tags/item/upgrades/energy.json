@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "mekanism:upgrade_energy",
+      "required": false
+    }
+  ]
+}

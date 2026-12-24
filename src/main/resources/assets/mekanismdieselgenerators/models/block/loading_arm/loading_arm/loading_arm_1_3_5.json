@@ -1,0 +1,134 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/loading_arm/loading_arm",
+  "particle": "mekanismdieselgenerators:block/loading_arm/loading_arm"
+ },
+ "elements": [
+  {
+   "name": "riser_a",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    14,
+    16,
+    3
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.9375,
+      2.0625,
+      1.6875,
+      3.0625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.75,
+      2.0625,
+      6.9375,
+      3.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.0625,
+      2.0625,
+      7.25,
+      3.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "riser_b",
+   "from": [
+    3,
+    0,
+    0
+   ],
+   "to": [
+    13,
+    16,
+    5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      4.3125,
+      2.0625,
+      4.9375,
+      3.0625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      5.375,
+      2.0625,
+      5.6875,
+      3.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.8125,
+      2.0625,
+      6.125,
+      3.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "riser_c",
+   "from": [
+    5,
+    0,
+    0
+   ],
+   "to": [
+    11,
+    16,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8.0625,
+      2.0625,
+      8.4375,
+      3.0625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.1875,
+      2.0625,
+      2.5625,
+      3.0625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      2.6875,
+      2.0625,
+      3.0625,
+      3.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

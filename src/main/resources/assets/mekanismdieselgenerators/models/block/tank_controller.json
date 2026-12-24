@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "mekanismdieselgenerators:block/tank_controller_side",
+  "top": "mekanismdieselgenerators:block/tank_controller_top",
+  "bottom": "mekanismdieselgenerators:block/tank_controller_top"
+ }
+}

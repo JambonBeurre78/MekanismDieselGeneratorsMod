@@ -1,0 +1,83 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/vacuum_column/vacuum_column",
+  "particle": "mekanismdieselgenerators:block/vacuum_column/vacuum_column"
+ },
+ "elements": [
+  {
+   "name": "skirt",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.85938,
+      5.25,
+      8.07812,
+      5.46875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.10938,
+      5.25,
+      8.32812,
+      5.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "ring",
+   "from": [
+    0,
+    14,
+    1
+   ],
+   "to": [
+    15,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.01562,
+      6.375,
+      8.25,
+      6.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      12.75,
+      6.375,
+      12.98438,
+      6.40625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      12.0,
+      1.0,
+      12.23438,
+      1.23438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

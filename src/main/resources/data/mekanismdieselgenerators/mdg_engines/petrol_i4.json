@@ -1,0 +1,93 @@
+{
+ "name": "Petrol I4 Genset",
+ "subtitle": "1.6 L inline-4 petrol - 30 kW (1.5.0, legacy: build the twin-turbo multiblock)",
+ "behaves_like": "petrol4",
+ "model": "mekanismdieselgenerators:petrol_i4",
+ "size": [
+  2,
+  2,
+  5
+ ],
+ "power_fe": 1536,
+ "efficiency": 0.3,
+ "rated_kw": 30,
+ "rpm": [
+  900,
+  2500,
+  3200,
+  3700
+ ],
+ "rpm_scale": 4500,
+ "sound_pitch": 0.9,
+ "exhaust": [
+  1,
+  1,
+  1
+ ],
+ "ports": [
+  {
+   "kind": "cold",
+   "cell": [
+    0,
+    0,
+    0
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "hot",
+   "cell": [
+    0,
+    1,
+    0
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "fuel",
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "oil",
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "fe",
+   "cell": [
+    1,
+    0,
+    4
+   ],
+   "face": "east"
+  }
+ ],
+ "fans": [
+  {
+   "pos": [
+    1.0,
+    1.0,
+    0.78125
+   ],
+   "axis": "z",
+   "r": 0.5625,
+   "w": 0.25,
+   "hub": 0.1875,
+   "rgb": [
+    40,
+    42,
+    46
+   ]
+  }
+ ],
+ "legacy": true
+}

@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/coker/coker",
+  "particle": "mekanismdieselgenerators:block/coker/coker"
+ },
+ "elements": [
+  {
+   "name": "d1crown",
+   "from": [
+    0,
+    6,
+    12
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.14062,
+      4.64062,
+      13.39062,
+      4.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.51562,
+      3.76562,
+      2.76562,
+      3.82812
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.92188,
+      4.07812,
+      3.17188,
+      4.14062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

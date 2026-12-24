@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "S": [
+      {
+        "tag": "c:fuels/bio"
+      },
+      {
+        "item": "minecraft:wheat_seeds"
+      }
+    ]
+  },
+  "pattern": [
+    " I ",
+    "ISI",
+    " I "
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismdieselgenerators:engine_oil"
+  }
+}

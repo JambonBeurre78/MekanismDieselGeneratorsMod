@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_mud_pump/ofs_mud_pump",
+  "particle": "mekanismdieselgenerators:block/ofs_mud_pump/ofs_mud_pump"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    6,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.03125,
+      0.03125,
+      5.34375,
+      0.21875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      6.59375,
+      0.03125,
+      6.71875,
+      0.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      8.46875,
+      0.03125,
+      8.78125,
+      0.15625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "crown",
+   "from": [
+    8,
+    6,
+    14
+   ],
+   "to": [
+    16,
+    9,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.46875,
+      5.0625,
+      7.71875,
+      5.15625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      8.84375,
+      5.0625,
+      8.90625,
+      5.15625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.65625,
+      0.03125,
+      9.90625,
+      0.09375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

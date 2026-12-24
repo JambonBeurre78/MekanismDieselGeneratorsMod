@@ -1,0 +1,77 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/gas_plant/gas_plant",
+  "particle": "mekanismdieselgenerators:block/gas_plant/gas_plant"
+ },
+ "elements": [
+  {
+   "name": "propane_neck",
+   "from": [
+    1,
+    0,
+    0
+   ],
+   "to": [
+    15,
+    4,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.24219,
+      5.10156,
+      7.35156,
+      5.13281
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      7.36719,
+      5.10156,
+      7.47656,
+      5.13281
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.49219,
+      5.10156,
+      7.58594,
+      5.13281
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.60156,
+      5.10156,
+      7.69531,
+      5.13281
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.11719,
+      4.65625,
+      14.22656,
+      4.75
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      14.24219,
+      4.65625,
+      14.35156,
+      4.75
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

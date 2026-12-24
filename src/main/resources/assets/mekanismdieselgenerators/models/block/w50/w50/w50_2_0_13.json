@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/w50/w50",
+  "particle": "mekanismdieselgenerators:block/w50/w50"
+ },
+ "elements": [
+  {
+   "name": "frame",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0.39062,
+      3.20312,
+      0.64062,
+      3.45312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.67188,
+      1.95312,
+      1.92188,
+      2.20312
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

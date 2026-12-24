@@ -1,0 +1,125 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train",
+  "particle": "mekanismdieselgenerators:block/ofs_compressor_train/ofs_compressor_train"
+ },
+ "elements": [
+  {
+   "name": "walls",
+   "from": [
+    0,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5.65625,
+      10.40625,
+      6.15625,
+      10.78125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "roof",
+   "from": [
+    0,
+    12,
+    3
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.71875,
+      13.25,
+      1.21875,
+      13.34375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.5,
+      2.09375,
+      11.0,
+      2.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.625,
+      3.5,
+      14.125,
+      3.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "stripe",
+   "from": [
+    0,
+    8,
+    2
+   ],
+   "to": [
+    16,
+    11,
+    3
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.9375,
+      13.25,
+      7.4375,
+      13.34375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      12.25,
+      13.25,
+      12.75,
+      13.34375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      15.15625,
+      14.0625,
+      15.65625,
+      14.09375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.40625,
+      14.1875,
+      2.90625,
+      14.21875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

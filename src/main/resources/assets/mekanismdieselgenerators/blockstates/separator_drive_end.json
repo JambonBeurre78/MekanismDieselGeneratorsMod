@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/separator/separator/separator_1_0_1"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/separator/separator/separator_1_0_1",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/separator/separator/separator_1_0_1",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/separator/separator/separator_1_0_1",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/separator/separator/separator_1_0_1"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/separator/separator/separator_1_0_1"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "mekanismdieselgenerators:large_steel_fluid_pipe"
+    }
+  },
+  "pattern": [
+    "TT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:huge_steel_fluid_pipe"
+  }
+}

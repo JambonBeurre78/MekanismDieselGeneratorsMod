@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/vacuum_pump/vacuum_pump",
+  "particle": "mekanismdieselgenerators:block/vacuum_pump/vacuum_pump"
+ },
+ "elements": [
+  {
+   "name": "volute_b",
+   "from": [
+    10,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.0625,
+      5.8125,
+      12.4375,
+      5.875
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      14.1875,
+      5.8125,
+      14.5625,
+      5.875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.0625,
+      3.0625,
+      0.4375,
+      3.4375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

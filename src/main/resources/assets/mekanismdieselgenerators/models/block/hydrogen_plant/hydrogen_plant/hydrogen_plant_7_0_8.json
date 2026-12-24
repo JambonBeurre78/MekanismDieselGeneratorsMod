@@ -1,0 +1,140 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant",
+  "particle": "mekanismdieselgenerators:block/hydrogen_plant/hydrogen_plant"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      2.82812,
+      2.01562,
+      3.07812,
+      2.26562
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.60938,
+      0.51562,
+      3.85938,
+      0.76562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "valve_skid",
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      5.64062,
+      5.59375,
+      5.89062,
+      5.78125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.92188,
+      5.3125,
+      2.98438,
+      5.5625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "pedestal",
+   "from": [
+    8,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      3.14062,
+      5.8125,
+      3.39062,
+      5.9375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.35938,
+      3.04688,
+      11.48438,
+      3.29688
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "barrel_2b",
+   "from": [
+    13,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.92188,
+      6.64062,
+      1.17188,
+      6.67188
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.14062,
+      2.98438,
+      13.1875,
+      3.23438
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

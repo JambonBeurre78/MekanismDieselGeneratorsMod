@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismdieselgenerators:diesel",
+    "mekanismdieselgenerators:flowing_diesel",
+    {
+      "id": "gtceu:diesel",
+      "required": false
+    },
+    {
+      "id": "gtceu:cetane_boosted_diesel",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:ingots/aluminum"
+    },
+    "K": [
+      {
+        "item": "minecraft:dried_kelp"
+      },
+      {
+        "item": "minecraft:black_wool"
+      }
+    ],
+    "S": {
+      "tag": "mekanismdieselgenerators:steel"
+    }
+  },
+  "pattern": [
+    " K ",
+    "ASA",
+    " K "
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanismdieselgenerators:hv_wire"
+  }
+}

@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_lift_pump/ofs_lift_pump",
+  "particle": "mekanismdieselgenerators:block/ofs_lift_pump/ofs_lift_pump"
+ },
+ "elements": [
+  {
+   "name": "tube_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    16,
+    6
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6.15625,
+      7.03125,
+      6.34375,
+      7.53125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.34375,
+      7.03125,
+      7.53125,
+      7.53125
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "guide0_b",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    4,
+    7
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6.75,
+      15.09375,
+      6.96875,
+      15.21875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.03125,
+      15.09375,
+      8.25,
+      15.21875
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.25,
+      11.9375,
+      10.46875,
+      12.15625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.25,
+      11.21875,
+      11.46875,
+      11.4375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/marine6/m_alt",
+  "particle": "mekanismdieselgenerators:block/marine6/m_alt"
+ },
+ "elements": [
+  {
+   "name": "plinth",
+   "from": [
+    10.0,
+    0.0,
+    0
+   ],
+   "to": [
+    16,
+    10.0,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.34375,
+      9.21875,
+      4.84375,
+      9.53125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.90625,
+      0.90625,
+      7.09375,
+      1.40625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      10.34375,
+      0.96875,
+      10.53125,
+      1.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

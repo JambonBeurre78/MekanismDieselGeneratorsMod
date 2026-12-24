@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/genset/engine",
+  "particle": "mekanismdieselgenerators:block/genset/engine"
+ },
+ "elements": [
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      6.65625,
+      0.40625,
+      7.15625,
+      0.90625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "bank_R",
+   "from": [
+    -6,
+    4,
+    0
+   ],
+   "to": [
+    20,
+    18,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4.46875,
+      7.59375,
+      4.96875,
+      8.03125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      11.53125,
+      7.59375,
+      12.03125,
+      8.03125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      10.90625,
+      0.34375,
+      11.71875,
+      0.84375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.78125,
+      3.28125,
+      12.59375,
+      3.78125
+     ],
+     "texture": "#0"
+    }
+   },
+   "rotation": {
+    "angle": -22.5,
+    "axis": "z",
+    "origin": [
+     6,
+     6,
+     56
+    ]
+   }
+  }
+ ]
+}

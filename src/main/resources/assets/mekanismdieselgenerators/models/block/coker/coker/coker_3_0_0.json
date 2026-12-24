@@ -1,0 +1,102 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/coker/coker",
+  "particle": "mekanismdieselgenerators:block/coker/coker",
+  "c": "mekanismdieselgenerators:block/construction/controller_process_side"
+ },
+ "elements": [
+  {
+   "name": "plate",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      4.29688,
+      2.48438,
+      4.54688,
+      2.70312
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      4.57812,
+      3.48438,
+      4.82812,
+      3.70312
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "controller",
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      16.0
+     ],
+     "texture": "#c"
+    },
+    "west": {
+     "uv": [
+      8.375,
+      4.35938,
+      8.39062,
+      4.60938
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8.42188,
+      4.35938,
+      8.4375,
+      4.60938
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      12.85938,
+      5.32812,
+      13.10938,
+      5.34375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      13.14062,
+      5.32812,
+      13.39062,
+      5.34375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

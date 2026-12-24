@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/hydrotreater/hydrotreater",
+  "particle": "mekanismdieselgenerators:block/hydrotreater/hydrotreater"
+ },
+ "elements": [
+  {
+   "name": "rx_cover_b",
+   "from": [
+    14,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15.21875,
+      11.28125,
+      15.28125,
+      11.3125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.03125,
+      11.71875,
+      0.09375,
+      11.75
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.03125,
+      9.40625,
+      2.09375,
+      9.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

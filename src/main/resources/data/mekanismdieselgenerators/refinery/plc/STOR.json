@@ -1,0 +1,628 @@
+{
+ "format": "nx-studio-1",
+ "tags": [
+  {
+   "name": "HMI_Start_Load",
+   "address": "%M2.0",
+   "comment": "HMI push button: start loading"
+  },
+  {
+   "name": "HMI_Stop_Load",
+   "address": "%M2.1",
+   "comment": "HMI push button: stop loading"
+  },
+  {
+   "name": "HMI_Start_Blend",
+   "address": "%M2.2",
+   "comment": "HMI push button: start blending"
+  },
+  {
+   "name": "HMI_Stop_Blend",
+   "address": "%M2.3",
+   "comment": "HMI push button: stop blending"
+  },
+  {
+   "name": "Load_Run",
+   "address": "%M0.0",
+   "comment": "loading started"
+  },
+  {
+   "name": "Blend_Run",
+   "address": "%M0.1",
+   "comment": "blending started"
+  },
+  {
+   "name": "Loading",
+   "address": "%M0.2",
+   "comment": "at least one arm loading"
+  },
+  {
+   "name": "Blending",
+   "address": "%M0.3",
+   "comment": "at least one blender running"
+  },
+  {
+   "name": "AL_TankHH",
+   "address": "%M1.0",
+   "comment": "#alarm A storage tank is above 95 % for 5 s"
+  },
+  {
+   "name": "AL_TankLow",
+   "address": "%M1.1",
+   "comment": "#alarm A storage tank is under 5 % for 30 s"
+  },
+  {
+   "name": "AL_NoPower_Stor",
+   "address": "%M1.2",
+   "comment": "#alarm Loading / blending unit commanded but without power"
+  },
+  {
+   "name": "AL_Overfill",
+   "address": "%M1.3",
+   "comment": "#alarm Tank above 98 %: overfill risk"
+  },
+  {
+   "name": "Tank_Max",
+   "address": "%MW0",
+   "comment": "fullest tank, %"
+  },
+  {
+   "name": "Tank_Min",
+   "address": "%MW1",
+   "comment": "emptiest tank, %"
+  },
+  {
+   "name": "Tank_Avg",
+   "address": "%MW2",
+   "comment": "mean tank level, %"
+  },
+  {
+   "name": "Loaded_Total",
+   "address": "%MW3",
+   "comment": "product loaded by the arms since start, mB"
+  },
+  {
+   "name": "HMI_AlmAck",
+   "address": "%M0.4",
+   "comment": "HMI: acknowledge alarms"
+  },
+  {
+   "name": "Shelved",
+   "address": "%M0.5",
+   "comment": "HMI: shelve product alarms"
+  },
+  {
+   "name": "HMI_AlmReset",
+   "address": "%M0.6",
+   "comment": "HMI: reset first-out"
+  },
+  {
+   "name": "AL_H201_Loading_Stop",
+   "address": "%M0.7",
+   "comment": "#alarm Loading stopped"
+  },
+  {
+   "name": "Pst1",
+   "address": "%Q0.0",
+   "comment": "product 1 stopped"
+  },
+  {
+   "name": "Rc1_0",
+   "address": "%Q0.1",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc1_1",
+   "address": "%Q0.2",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc1_2",
+   "address": "%Q0.3",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc1_3",
+   "address": "%Q0.4",
+   "comment": "root cause"
+  },
+  {
+   "name": "AL_L202_Sulfur_Stop",
+   "address": "%M1.4",
+   "comment": "#alarm Sulfur granulatio"
+  },
+  {
+   "name": "Pst2",
+   "address": "%Q0.5",
+   "comment": "product 2 stopped"
+  },
+  {
+   "name": "Rc2_0",
+   "address": "%Q0.6",
+   "comment": "root cause"
+  },
+  {
+   "name": "Rc2_1",
+   "address": "%Q0.7",
+   "comment": "root cause"
+  },
+  {
+   "name": "AL_Any",
+   "address": "%M1.5",
+   "comment": "any alarm active"
+  },
+  {
+   "name": "AL_Unack",
+   "address": "%M1.6",
+   "comment": "alarm not acknowledged"
+  },
+  {
+   "name": "Acked",
+   "address": "%M1.7",
+   "comment": "alarms acknowledged"
+  }
+ ],
+ "networks": [
+  {
+   "n": 1,
+   "title": "Process control (STORAGE_LOADING, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "STORAGE_LOADING"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Process control (ALARMS, ladder)",
+   "a": [],
+   "out": {
+    "op": "CALL",
+    "operand": "ALARMS"
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "name": "STORAGE_LOADING",
+   "networks": [
+    {
+     "title": "Latch Load_Run",
+     "lang": "LAD",
+     "a": [
+      "HMI_Start_Load",
+      "/HMI_Stop_Load"
+     ],
+     "comment": "STORAGE_LOADING - storage tanks, blending, sulfur granulation and loading arms, PLC STOR (orange ME network). Tank levels with high-high / low alarms, gasoline / diesel blending on the blenders, ship loading by the arms (Load_Run), sulfur granulator and oil blenders follow their stock.",
+     "b": [
+      "Load_Run",
+      "/HMI_Stop_Load"
+     ],
+     "out": {
+      "op": "COIL",
+      "operand": "Load_Run"
+     },
+     "n": 1
+    },
+    {
+     "title": "Latch Blend_Run",
+     "lang": "LAD",
+     "a": [
+      "HMI_Start_Blend",
+      "/HMI_Stop_Blend"
+     ],
+     "comment": "",
+     "b": [
+      "Blend_Run",
+      "/HMI_Stop_Blend"
+     ],
+     "out": {
+      "op": "COIL",
+      "operand": "Blend_Run"
+     },
+     "n": 2
+    },
+    {
+     "title": "Write Tank_Max",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Tank_Max\" := (MAX(STORAGE_TANK_1.TANK_LVL, STORAGE_TANK_2.TANK_LVL, STORAGE_TANK_3.TANK_LVL, STORAGE_TANK_4.TANK_LVL, STORAGE_TANK_5.TANK_LVL, STORAGE_TANK_6.TANK_LVL, STORAGE_TANK_7.TANK_LVL, STORAGE_TANK_8.TANK_LVL, STORAGE_TANK_9.TANK_LVL, STORAGE_TANK_10.TANK_LVL, STORAGE_TANK_11.TANK_LVL, STORAGE_TANK_12.TANK_LVL, STORAGE_TANK_13.TANK_LVL, STORAGE_TANK_14.TANK_LVL, STORAGE_TANK_15.TANK_LVL));"
+     },
+     "n": 3
+    },
+    {
+     "title": "Write Tank_Min",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Tank_Min\" := (MIN(STORAGE_TANK_1.TANK_LVL, STORAGE_TANK_2.TANK_LVL, STORAGE_TANK_3.TANK_LVL, STORAGE_TANK_4.TANK_LVL, STORAGE_TANK_5.TANK_LVL, STORAGE_TANK_6.TANK_LVL, STORAGE_TANK_7.TANK_LVL, STORAGE_TANK_8.TANK_LVL, STORAGE_TANK_9.TANK_LVL, STORAGE_TANK_10.TANK_LVL, STORAGE_TANK_11.TANK_LVL, STORAGE_TANK_12.TANK_LVL, STORAGE_TANK_13.TANK_LVL, STORAGE_TANK_14.TANK_LVL, STORAGE_TANK_15.TANK_LVL));"
+     },
+     "n": 4
+    },
+    {
+     "title": "Write Tank_Avg",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Tank_Avg\" := (STORAGE_TANK_1.TANK_LVL + STORAGE_TANK_2.TANK_LVL + STORAGE_TANK_3.TANK_LVL + STORAGE_TANK_4.TANK_LVL + STORAGE_TANK_5.TANK_LVL + STORAGE_TANK_6.TANK_LVL + STORAGE_TANK_7.TANK_LVL + STORAGE_TANK_8.TANK_LVL + STORAGE_TANK_9.TANK_LVL + STORAGE_TANK_10.TANK_LVL + STORAGE_TANK_11.TANK_LVL + STORAGE_TANK_12.TANK_LVL + STORAGE_TANK_13.TANK_LVL + STORAGE_TANK_14.TANK_LVL + STORAGE_TANK_15.TANK_LVL) / 15.0;"
+     },
+     "n": 5
+    },
+    {
+     "title": "Timer AL_TankHH",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := (MAX(STORAGE_TANK_1.TANK_LVL, STORAGE_TANK_2.TANK_LVL, STORAGE_TANK_3.TANK_LVL, STORAGE_TANK_4.TANK_LVL, STORAGE_TANK_5.TANK_LVL, STORAGE_TANK_6.TANK_LVL, STORAGE_TANK_7.TANK_LVL, STORAGE_TANK_8.TANK_LVL, STORAGE_TANK_9.TANK_LVL, STORAGE_TANK_10.TANK_LVL, STORAGE_TANK_11.TANK_LVL, STORAGE_TANK_12.TANK_LVL, STORAGE_TANK_13.TANK_LVL, STORAGE_TANK_14.TANK_LVL, STORAGE_TANK_15.TANK_LVL)) > 95.0, PT := T#5s, Q => \"AL_TankHH\")"
+     },
+     "n": 6
+    },
+    {
+     "title": "Timer AL_TankLow",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := (MIN(STORAGE_TANK_1.TANK_LVL, STORAGE_TANK_2.TANK_LVL, STORAGE_TANK_3.TANK_LVL, STORAGE_TANK_4.TANK_LVL, STORAGE_TANK_5.TANK_LVL, STORAGE_TANK_6.TANK_LVL, STORAGE_TANK_7.TANK_LVL, STORAGE_TANK_8.TANK_LVL, STORAGE_TANK_9.TANK_LVL, STORAGE_TANK_10.TANK_LVL, STORAGE_TANK_11.TANK_LVL, STORAGE_TANK_12.TANK_LVL, STORAGE_TANK_13.TANK_LVL, STORAGE_TANK_14.TANK_LVL, STORAGE_TANK_15.TANK_LVL)) < 5.0, PT := T#30s, Q => \"AL_TankLow\")"
+     },
+     "n": 7
+    },
+    {
+     "title": "SR LOADING_ARM_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Load_Run\" AND LOADING_ARM_1.PRODUCT_LVL > 10.0, R := NOT \"Load_Run\" OR LOADING_ARM_1.PRODUCT_LVL < 2.0);\nLOADING_ARM_1.RUN := L.Q1;"
+     },
+     "n": 8
+    },
+    {
+     "title": "SR LOADING_ARM_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Load_Run\" AND LOADING_ARM_2.PRODUCT_LVL > 10.0, R := NOT \"Load_Run\" OR LOADING_ARM_2.PRODUCT_LVL < 2.0);\nLOADING_ARM_2.RUN := L.Q1;"
+     },
+     "n": 9
+    },
+    {
+     "title": "SR LOADING_ARM_3.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Load_Run\" AND LOADING_ARM_3.PRODUCT_LVL > 10.0, R := NOT \"Load_Run\" OR LOADING_ARM_3.PRODUCT_LVL < 2.0);\nLOADING_ARM_3.RUN := L.Q1;"
+     },
+     "n": 10
+    },
+    {
+     "title": "SR LOADING_ARM_4.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Load_Run\" AND LOADING_ARM_4.PRODUCT_LVL > 10.0, R := NOT \"Load_Run\" OR LOADING_ARM_4.PRODUCT_LVL < 2.0);\nLOADING_ARM_4.RUN := L.Q1;"
+     },
+     "n": 11
+    },
+    {
+     "title": "SR LOADING_ARM_5.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Load_Run\" AND LOADING_ARM_5.PRODUCT_LVL > 10.0, R := NOT \"Load_Run\" OR LOADING_ARM_5.PRODUCT_LVL < 2.0);\nLOADING_ARM_5.RUN := L.Q1;"
+     },
+     "n": 12
+    },
+    {
+     "title": "SR LOADING_ARM_6.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Load_Run\" AND LOADING_ARM_6.PRODUCT_LVL > 10.0, R := NOT \"Load_Run\" OR LOADING_ARM_6.PRODUCT_LVL < 2.0);\nLOADING_ARM_6.RUN := L.Q1;"
+     },
+     "n": 13
+    },
+    {
+     "title": "Alarm / flag Loading",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "LOADING_ARM_1.RUN OR LOADING_ARM_2.RUN OR LOADING_ARM_3.RUN OR LOADING_ARM_4.RUN OR LOADING_ARM_5.RUN OR LOADING_ARM_6.RUN",
+     "out": {
+      "op": "COIL",
+      "operand": "Loading"
+     },
+     "n": 14
+    },
+    {
+     "title": "Write Loaded_Total",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "\"Loaded_Total\" := \"Loaded_Total\" + LOADING_ARM_1.RATE + LOADING_ARM_2.RATE + LOADING_ARM_3.RATE + LOADING_ARM_4.RATE + LOADING_ARM_5.RATE + LOADING_ARM_6.RATE;"
+     },
+     "n": 15
+    },
+    {
+     "title": "SR BLENDING_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Blend_Run\" AND BLENDING_1.REFORMATE_LVL > 10.0 AND BLENDING_1.NAPHTHA_LVL > 10.0 AND BLENDING_1.GASOLINE_LVL < 90.0, R := NOT \"Blend_Run\" OR BLENDING_1.REFORMATE_LVL < 2.0 OR BLENDING_1.GASOLINE_LVL > 97.0);\nBLENDING_1.RUN := L.Q1;"
+     },
+     "n": 16
+    },
+    {
+     "title": "SR BLENDING_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := \"Blend_Run\" AND BLENDING_2.REFORMATE_LVL > 10.0 AND BLENDING_2.NAPHTHA_LVL > 10.0 AND BLENDING_2.GASOLINE_LVL < 90.0, R := NOT \"Blend_Run\" OR BLENDING_2.REFORMATE_LVL < 2.0 OR BLENDING_2.GASOLINE_LVL > 97.0);\nBLENDING_2.RUN := L.Q1;"
+     },
+     "n": 17
+    },
+    {
+     "title": "SR SULFUR_GRANULATOR.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "VAR L : SR; END_VAR\nL(S1 := SULFUR_GRANULATOR.SULFUR_LVL > 10.0, R := SULFUR_GRANULATOR.SULFUR_LVL < 1.0 OR SULFUR_GRANULATOR.WATER_LVL < 1.0);\nSULFUR_GRANULATOR.RUN := L.Q1;"
+     },
+     "n": 18
+    },
+    {
+     "title": "Write OIL_BLENDER_1.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "OIL_BLENDER_1.RUN := \"Blend_Run\";"
+     },
+     "n": 19
+    },
+    {
+     "title": "Write OIL_BLENDER_2.RUN",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "out": {
+      "op": "BOX",
+      "code": "OIL_BLENDER_2.RUN := \"Blend_Run\";"
+     },
+     "n": 20
+    },
+    {
+     "title": "Alarm / flag Blending",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "BLENDING_1.RUN OR BLENDING_2.RUN OR SULFUR_GRANULATOR.RUN",
+     "out": {
+      "op": "COIL",
+      "operand": "Blending"
+     },
+     "n": 21
+    },
+    {
+     "title": "Alarm / flag AL_NoPower_Stor",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "(LOADING_ARM_1.RUN_CMD AND NOT LOADING_ARM_1.POWERED) OR (LOADING_ARM_2.RUN_CMD AND NOT LOADING_ARM_2.POWERED) OR (LOADING_ARM_3.RUN_CMD AND NOT LOADING_ARM_3.POWERED) OR (LOADING_ARM_4.RUN_CMD AND NOT LOADING_ARM_4.POWERED) OR (LOADING_ARM_5.RUN_CMD AND NOT LOADING_ARM_5.POWERED) OR (LOADING_ARM_6.RUN_CMD AND NOT LOADING_ARM_6.POWERED) OR (BLENDING_1.RUN_CMD AND NOT BLENDING_1.POWERED) OR (BLENDING_2.RUN_CMD AND NOT BLENDING_2.POWERED) OR (SULFUR_GRANULATOR.RUN_CMD AND NOT SULFUR_GRANULATOR.POWERED)",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_NoPower_Stor"
+     },
+     "n": 22
+    },
+    {
+     "title": "Alarm / flag AL_Overfill",
+     "lang": "LAD",
+     "a": [],
+     "comment": "",
+     "cond": "STORAGE_TANK_1.TANK_LVL > 98.0 OR STORAGE_TANK_2.TANK_LVL > 98.0 OR STORAGE_TANK_3.TANK_LVL > 98.0 OR STORAGE_TANK_4.TANK_LVL > 98.0 OR STORAGE_TANK_5.TANK_LVL > 98.0 OR STORAGE_TANK_6.TANK_LVL > 98.0 OR STORAGE_TANK_7.TANK_LVL > 98.0 OR STORAGE_TANK_8.TANK_LVL > 98.0 OR STORAGE_TANK_9.TANK_LVL > 98.0 OR STORAGE_TANK_10.TANK_LVL > 98.0 OR STORAGE_TANK_11.TANK_LVL > 98.0 OR STORAGE_TANK_12.TANK_LVL > 98.0 OR STORAGE_TANK_13.TANK_LVL > 98.0 OR STORAGE_TANK_14.TANK_LVL > 98.0 OR STORAGE_TANK_15.TANK_LVL > 98.0",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_Overfill"
+     },
+     "n": 23
+    }
+   ]
+  },
+  {
+   "name": "ALARMS",
+   "networks": [
+    {
+     "title": "Product 1 stopped: loading",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm H 201: Loading stopped. Chain walked: LOADING_ARM <- STORAGE_TANK <- BLENDING.",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Load_Run\" AND NOT (LOADING_ARM_1.RUNNING OR LOADING_ARM_2.RUNNING OR LOADING_ARM_3.RUNNING OR LOADING_ARM_4.RUNNING OR LOADING_ARM_5.RUNNING OR LOADING_ARM_6.RUNNING), PT := T#10s, Q => \"Pst1\")"
+     },
+     "n": 1
+    },
+    {
+     "title": "Alarm AL_H201_Loading_Stop",
+     "lang": "LAD",
+     "a": [
+      "Pst1",
+      "/Shelved"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_H201_Loading_Stop"
+     },
+     "n": 2
+    },
+    {
+     "title": "First-out root 1.0",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 0 of AL_H201_Loading_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND NOT (LOADING_ARM_1.PRODUCT_LVL < 5.0 AND LOADING_ARM_2.PRODUCT_LVL < 5.0 AND LOADING_ARM_3.PRODUCT_LVL < 5.0 AND LOADING_ARM_4.PRODUCT_LVL < 5.0 AND LOADING_ARM_5.PRODUCT_LVL < 5.0 AND LOADING_ARM_6.PRODUCT_LVL < 5.0) AND NOT (\"Rc1_1\" OR \"Rc1_2\" OR \"Rc1_3\")) OR (\"Rc1_0\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_0"
+     },
+     "n": 3
+    },
+    {
+     "title": "First-out root 1.1",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 1 of AL_H201_Loading_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND (LOADING_ARM_1.PRODUCT_LVL < 5.0 AND LOADING_ARM_2.PRODUCT_LVL < 5.0 AND LOADING_ARM_3.PRODUCT_LVL < 5.0 AND LOADING_ARM_4.PRODUCT_LVL < 5.0 AND LOADING_ARM_5.PRODUCT_LVL < 5.0 AND LOADING_ARM_6.PRODUCT_LVL < 5.0) AND NOT (STORAGE_TANK_1.TANK_LVL < 5.0 AND STORAGE_TANK_2.TANK_LVL < 5.0 AND STORAGE_TANK_3.TANK_LVL < 5.0 AND STORAGE_TANK_4.TANK_LVL < 5.0 AND STORAGE_TANK_5.TANK_LVL < 5.0 AND STORAGE_TANK_6.TANK_LVL < 5.0 AND STORAGE_TANK_7.TANK_LVL < 5.0 AND STORAGE_TANK_8.TANK_LVL < 5.0 AND STORAGE_TANK_9.TANK_LVL < 5.0 AND STORAGE_TANK_10.TANK_LVL < 5.0 AND STORAGE_TANK_11.TANK_LVL < 5.0 AND STORAGE_TANK_12.TANK_LVL < 5.0 AND STORAGE_TANK_13.TANK_LVL < 5.0 AND STORAGE_TANK_14.TANK_LVL < 5.0 AND STORAGE_TANK_15.TANK_LVL < 5.0) AND NOT (\"Rc1_0\" OR \"Rc1_2\" OR \"Rc1_3\")) OR (\"Rc1_1\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_1"
+     },
+     "n": 4
+    },
+    {
+     "title": "First-out root 1.2",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 2 of AL_H201_Loading_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND (LOADING_ARM_1.PRODUCT_LVL < 5.0 AND LOADING_ARM_2.PRODUCT_LVL < 5.0 AND LOADING_ARM_3.PRODUCT_LVL < 5.0 AND LOADING_ARM_4.PRODUCT_LVL < 5.0 AND LOADING_ARM_5.PRODUCT_LVL < 5.0 AND LOADING_ARM_6.PRODUCT_LVL < 5.0) AND (STORAGE_TANK_1.TANK_LVL < 5.0 AND STORAGE_TANK_2.TANK_LVL < 5.0 AND STORAGE_TANK_3.TANK_LVL < 5.0 AND STORAGE_TANK_4.TANK_LVL < 5.0 AND STORAGE_TANK_5.TANK_LVL < 5.0 AND STORAGE_TANK_6.TANK_LVL < 5.0 AND STORAGE_TANK_7.TANK_LVL < 5.0 AND STORAGE_TANK_8.TANK_LVL < 5.0 AND STORAGE_TANK_9.TANK_LVL < 5.0 AND STORAGE_TANK_10.TANK_LVL < 5.0 AND STORAGE_TANK_11.TANK_LVL < 5.0 AND STORAGE_TANK_12.TANK_LVL < 5.0 AND STORAGE_TANK_13.TANK_LVL < 5.0 AND STORAGE_TANK_14.TANK_LVL < 5.0 AND STORAGE_TANK_15.TANK_LVL < 5.0) AND NOT (BLENDING_1.REFORMATE_LVL < 5.0 AND BLENDING_2.REFORMATE_LVL < 5.0) AND NOT (\"Rc1_0\" OR \"Rc1_1\" OR \"Rc1_3\")) OR (\"Rc1_2\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_2"
+     },
+     "n": 5
+    },
+    {
+     "title": "First-out root 1.3",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 3 of AL_H201_Loading_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst1\" AND (LOADING_ARM_1.PRODUCT_LVL < 5.0 AND LOADING_ARM_2.PRODUCT_LVL < 5.0 AND LOADING_ARM_3.PRODUCT_LVL < 5.0 AND LOADING_ARM_4.PRODUCT_LVL < 5.0 AND LOADING_ARM_5.PRODUCT_LVL < 5.0 AND LOADING_ARM_6.PRODUCT_LVL < 5.0) AND (STORAGE_TANK_1.TANK_LVL < 5.0 AND STORAGE_TANK_2.TANK_LVL < 5.0 AND STORAGE_TANK_3.TANK_LVL < 5.0 AND STORAGE_TANK_4.TANK_LVL < 5.0 AND STORAGE_TANK_5.TANK_LVL < 5.0 AND STORAGE_TANK_6.TANK_LVL < 5.0 AND STORAGE_TANK_7.TANK_LVL < 5.0 AND STORAGE_TANK_8.TANK_LVL < 5.0 AND STORAGE_TANK_9.TANK_LVL < 5.0 AND STORAGE_TANK_10.TANK_LVL < 5.0 AND STORAGE_TANK_11.TANK_LVL < 5.0 AND STORAGE_TANK_12.TANK_LVL < 5.0 AND STORAGE_TANK_13.TANK_LVL < 5.0 AND STORAGE_TANK_14.TANK_LVL < 5.0 AND STORAGE_TANK_15.TANK_LVL < 5.0) AND (BLENDING_1.REFORMATE_LVL < 5.0 AND BLENDING_2.REFORMATE_LVL < 5.0) AND NOT (\"Rc1_0\" OR \"Rc1_1\" OR \"Rc1_2\")) OR (\"Rc1_3\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst1\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc1_3"
+     },
+     "n": 6
+    },
+    {
+     "title": "Product 2 stopped: sulfur",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm L 202: Sulfur granulation stopped. Chain walked: SULFUR_GRANULATOR.",
+     "out": {
+      "op": "BOX",
+      "code": "TON(IN := \"Load_Run\" AND NOT (SULFUR_GRANULATOR.RUNNING), PT := T#10s, Q => \"Pst2\")"
+     },
+     "n": 7
+    },
+    {
+     "title": "Alarm AL_L202_Sulfur_Stop",
+     "lang": "LAD",
+     "a": [
+      "Pst2",
+      "/Shelved"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_L202_Sulfur_Stop"
+     },
+     "n": 8
+    },
+    {
+     "title": "First-out root 2.0",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 0 of AL_L202_Sulfur_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND NOT (SULFUR_GRANULATOR.SULFUR_LVL < 5.0) AND NOT (\"Rc2_1\")) OR (\"Rc2_0\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_0"
+     },
+     "n": 9
+    },
+    {
+     "title": "First-out root 2.1",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Root cause 1 of AL_L202_Sulfur_Stop. First-out: only one root of this product is latched at a time; Reset clears it once the product runs again.",
+     "cond": "(\"Pst2\" AND (SULFUR_GRANULATOR.SULFUR_LVL < 5.0) AND NOT (\"Rc2_0\")) OR (\"Rc2_1\" AND NOT (\"HMI_AlmReset\" AND NOT \"Pst2\"))",
+     "out": {
+      "op": "COIL",
+      "operand": "Rc2_1"
+     },
+     "n": 10
+    },
+    {
+     "title": "Any alarm",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Alarm summary for the banner on every HMI screen.",
+     "cond": "\"AL_TankHH\" OR \"AL_TankLow\" OR \"AL_NoPower_Stor\" OR \"AL_Overfill\" OR \"AL_H201_Loading_Stop\" OR \"AL_L202_Sulfur_Stop\"",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_Any"
+     },
+     "n": 11
+    },
+    {
+     "title": "Alarms acknowledged",
+     "lang": "LAD",
+     "a": [],
+     "comment": "Ack latches while an alarm is active; it falls with the last alarm.",
+     "cond": "\"AL_Any\" AND (\"HMI_AlmAck\" OR \"Acked\")",
+     "out": {
+      "op": "COIL",
+      "operand": "Acked"
+     },
+     "n": 12
+    },
+    {
+     "title": "Alarm not acknowledged",
+     "lang": "LAD",
+     "a": [
+      "AL_Any",
+      "/Acked"
+     ],
+     "comment": "",
+     "out": {
+      "op": "COIL",
+      "operand": "AL_Unack"
+     },
+     "n": 13
+    }
+   ]
+  }
+ ]
+}

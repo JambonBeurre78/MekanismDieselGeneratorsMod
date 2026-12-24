@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit",
+  "particle": "mekanismdieselgenerators:block/tail_gas_unit/tail_gas_unit"
+ },
+ "elements": [
+  {
+   "name": "qcool_1a",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    13,
+    2,
+    7
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.96875,
+      6.92188,
+      13.17188,
+      6.95312
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      6.71875,
+      7.07812,
+      6.82812,
+      7.10938
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.79688,
+      6.53125,
+      15.0,
+      6.64062
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

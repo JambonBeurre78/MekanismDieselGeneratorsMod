@@ -1,0 +1,86 @@
+{
+ "loader": "mekanismdieselgenerators:connected",
+ "family": "pipe",
+ "multipart": [
+  {
+   "when": {
+    "core": "node"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/core_node"
+   }
+  },
+  {
+   "when": {
+    "core": "x"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/core_x"
+   }
+  },
+  {
+   "when": {
+    "core": "y"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/core_y"
+   }
+  },
+  {
+   "when": {
+    "core": "z"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/core_z"
+   }
+  },
+  {
+   "when": {
+    "north": "pipe|port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/arm_north"
+   }
+  },
+  {
+   "when": {
+    "south": "pipe|port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/arm_south"
+   }
+  },
+  {
+   "when": {
+    "east": "pipe|port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/arm_east"
+   }
+  },
+  {
+   "when": {
+    "west": "pipe|port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/arm_west"
+   }
+  },
+  {
+   "when": {
+    "up": "pipe|port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/arm_up"
+   }
+  },
+  {
+   "when": {
+    "down": "pipe|port"
+   },
+   "apply": {
+    "model": "mekanismdieselgenerators:block/fluidpipe/copper/normal/arm_down"
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/cooltower/cooltower",
+  "particle": "mekanismdieselgenerators:block/cooltower/cooltower"
+ },
+ "elements": [
+  {
+   "name": "upper",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    10
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10.65625,
+      0.90625,
+      10.96875,
+      1.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      13.21875,
+      0.90625,
+      13.53125,
+      1.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

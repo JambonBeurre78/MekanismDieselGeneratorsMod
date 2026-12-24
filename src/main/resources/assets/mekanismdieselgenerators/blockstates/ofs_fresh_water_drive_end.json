@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water/ofs_fresh_water_6_0_1"
+  },
+  "facing=east": {
+   "model": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water/ofs_fresh_water_6_0_1",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water/ofs_fresh_water_6_0_1",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water/ofs_fresh_water_6_0_1",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water/ofs_fresh_water_6_0_1"
+  },
+  "facing=down": {
+   "model": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water/ofs_fresh_water_6_0_1"
+  }
+ }
+}

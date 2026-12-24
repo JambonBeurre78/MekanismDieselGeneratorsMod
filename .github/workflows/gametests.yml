@@ -1,0 +1,31 @@
+name: Build and game tests
+on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'build.gradle', 'gradle.properties', 'settings.gradle']
+  pull_request:
+    branches: [main]
+    paths: ['src/**', 'build.gradle', 'gradle.properties', 'settings.gradle']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - run: ./gradlew build
+      - run: ./gradlew runGameTestServer
+      - name: Upload reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: |
+            build/reports/
+            run/gametest/logs/

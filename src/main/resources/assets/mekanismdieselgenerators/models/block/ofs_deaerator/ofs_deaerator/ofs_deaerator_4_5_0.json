@@ -1,0 +1,92 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator",
+  "particle": "mekanismdieselgenerators:block/ofs_deaerator/ofs_deaerator"
+ },
+ "elements": [
+  {
+   "name": "2_volute_b",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.96875,
+      8.34375,
+      3.46875,
+      8.375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.40625,
+      6.21875,
+      3.90625,
+      6.40625
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "2_cap_c",
+   "from": [
+    3,
+    0,
+    14
+   ],
+   "to": [
+    9,
+    5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.46875,
+      9.25,
+      14.65625,
+      9.40625
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      12.46875,
+      9.25,
+      12.53125,
+      9.40625
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      13.46875,
+      9.25,
+      13.53125,
+      9.40625
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.28125,
+      7.78125,
+      0.46875,
+      7.84375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

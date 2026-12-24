@@ -1,0 +1,140 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/petrol6/engine66",
+  "particle": "mekanismdieselgenerators:block/petrol6/engine66"
+ },
+ "elements": [
+  {
+   "name": "base_tank",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    15
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12.25,
+      9.75,
+      13.25,
+      10.125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.375,
+      2.0,
+      3.375,
+      2.9375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      5.0,
+      0.0625,
+      6.0,
+      1.0
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "oil_pan",
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    15,
+    3
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      6.875,
+      3.1875,
+      7.875,
+      3.375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "flywheel_housing",
+   "from": [
+    0,
+    7,
+    3
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.875,
+      1.4375,
+      10.875,
+      2.0
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      12.0,
+      1.4375,
+      13.0,
+      2.0
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.625,
+      5.125,
+      12.625,
+      5.9375
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "crankcase",
+   "from": [
+    0,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    3
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      1.75,
+      3.1875,
+      2.75,
+      3.375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

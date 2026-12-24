@@ -1,0 +1,41 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/turbine/t_encl",
+  "particle": "mekanismdieselgenerators:block/turbine/t_encl"
+ },
+ "elements": [
+  {
+   "name": "walls",
+   "from": [
+    2.0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    14.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      5.40625,
+      4.03125,
+      5.84375,
+      4.53125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      12.71875,
+      0.96875,
+      13.15625,
+      1.46875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "I": {
+      "item": "minecraft:iron_bars"
+    },
+    "S": {
+      "tag": "mekanismdieselgenerators:steel"
+    },
+    "X": [
+      {
+        "tag": "c:circuits/advanced"
+      },
+      {
+        "item": "minecraft:comparator"
+      }
+    ]
+  },
+  "pattern": [
+    "SIS",
+    "CXC",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismdieselgenerators:switchboard_incomer"
+  }
+}

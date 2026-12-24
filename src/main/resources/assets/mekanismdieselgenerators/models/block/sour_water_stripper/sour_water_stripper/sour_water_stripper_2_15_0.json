@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper",
+  "particle": "mekanismdieselgenerators:block/sour_water_stripper/sour_water_stripper"
+ },
+ "elements": [
+  {
+   "name": "col_head_b",
+   "from": [
+    0,
+    0,
+    9
+   ],
+   "to": [
+    7,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.03125,
+      12.0,
+      2.25,
+      12.03125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      5.75,
+      12.0,
+      5.96875,
+      12.03125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.6875,
+      6.59375,
+      14.90625,
+      6.8125
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

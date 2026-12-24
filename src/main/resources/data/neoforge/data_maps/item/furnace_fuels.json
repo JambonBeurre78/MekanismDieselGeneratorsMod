@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "values": {
+  "mekanismdieselgenerators:petroleum_coke": {
+   "burn_time": 3200
+  },
+  "mekanismdieselgenerators:oily_sludge": {
+   "burn_time": 800
+  }
+ }
+}

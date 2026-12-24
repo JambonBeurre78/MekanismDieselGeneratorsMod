@@ -1,0 +1,68 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water",
+  "particle": "mekanismdieselgenerators:block/ofs_fresh_water/ofs_fresh_water"
+ },
+ "elements": [
+  {
+   "name": "cheek_a",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    14,
+    12,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.1875,
+      2.46875,
+      3.625,
+      2.84375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      4.5625,
+      2.46875,
+      5.0,
+      2.84375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      14.375,
+      2.46875,
+      14.4375,
+      2.84375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.5625,
+      5.8125,
+      2.0,
+      5.875
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.5,
+      5.8125,
+      2.9375,
+      5.875
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

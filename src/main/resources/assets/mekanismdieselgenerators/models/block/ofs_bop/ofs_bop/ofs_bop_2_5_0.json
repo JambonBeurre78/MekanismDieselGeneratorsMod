@@ -1,0 +1,50 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/ofs_bop/ofs_bop",
+  "particle": "mekanismdieselgenerators:block/ofs_bop/ofs_bop"
+ },
+ "elements": [
+  {
+   "name": "annular_b_b",
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    1,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.0625,
+      9.9375,
+      14.125,
+      10.0
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      3.625,
+      10.6875,
+      3.6875,
+      10.75
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      9.0,
+      2.1875,
+      9.0625,
+      2.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "textures": {
+  "0": "mekanismdieselgenerators:block/steam_turbine/steam_turbine",
+  "particle": "mekanismdieselgenerators:block/steam_turbine/steam_turbine"
+ },
+ "elements": [
+  {
+   "name": "xo0_0",
+   "from": [
+    0,
+    0,
+    10
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.26562,
+      6.95312,
+      13.51562,
+      7.07812
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6.15625,
+      6.42188,
+      6.40625,
+      6.51562
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "inlet_chest",
+   "from": [
+    8,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.57812,
+      6.10938,
+      11.70312,
+      6.26562
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.32812,
+      6.10938,
+      10.45312,
+      6.26562
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      14.04688,
+      4.32812,
+      14.17188,
+      4.45312
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "lp_3a",
+   "from": [
+    0,
+    0,
+    9
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.8125,
+      8.78125,
+      7.0625,
+      8.8125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0.53125,
+      4.95312,
+      0.78125,
+      5.0625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

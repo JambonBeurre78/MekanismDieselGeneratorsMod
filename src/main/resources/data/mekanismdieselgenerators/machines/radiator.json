@@ -1,0 +1,214 @@
+{
+ "machine": "radiator",
+ "modules": {
+  "radiator": {
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ]
+  }
+ },
+ "cells": [
+  [
+   0,
+   0,
+   0,
+   "F",
+   "radiator",
+   0,
+   true
+  ],
+  [
+   1,
+   0,
+   0,
+   "4",
+   "radiator",
+   6,
+   true
+  ],
+  [
+   2,
+   0,
+   0,
+   "F",
+   "radiator",
+   12,
+   true
+  ],
+  [
+   0,
+   0,
+   1,
+   "H",
+   "radiator",
+   1,
+   true
+  ],
+  [
+   1,
+   0,
+   1,
+   "F",
+   "radiator",
+   7,
+   true
+  ],
+  [
+   2,
+   0,
+   1,
+   "B",
+   "radiator",
+   13,
+   true
+  ],
+  [
+   0,
+   0,
+   2,
+   "F",
+   "radiator",
+   2,
+   true
+  ],
+  [
+   1,
+   0,
+   2,
+   "F",
+   "radiator",
+   8,
+   true
+  ],
+  [
+   2,
+   0,
+   2,
+   "F",
+   "radiator",
+   14,
+   true
+  ],
+  [
+   0,
+   1,
+   0,
+   "E",
+   "radiator",
+   3,
+   true
+  ],
+  [
+   1,
+   1,
+   0,
+   "E",
+   "radiator",
+   9,
+   true
+  ],
+  [
+   2,
+   1,
+   0,
+   "E",
+   "radiator",
+   15,
+   true
+  ],
+  [
+   0,
+   1,
+   1,
+   "E",
+   "radiator",
+   4,
+   true
+  ],
+  [
+   1,
+   1,
+   1,
+   "K",
+   "radiator",
+   10,
+   true
+  ],
+  [
+   2,
+   1,
+   1,
+   "E",
+   "radiator",
+   16,
+   true
+  ],
+  [
+   0,
+   1,
+   2,
+   "E",
+   "radiator",
+   5,
+   true
+  ],
+  [
+   1,
+   1,
+   2,
+   "E",
+   "radiator",
+   11,
+   true
+  ],
+  [
+   2,
+   1,
+   2,
+   "E",
+   "radiator",
+   17,
+   true
+  ]
+ ],
+ "controller": [
+  1,
+  0,
+  0
+ ],
+ "category": "utilities",
+ "outlet": null,
+ "ports": [
+  {
+   "kind": "hot",
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "face": "west"
+  },
+  {
+   "kind": "cold",
+   "pos": [
+    2,
+    0,
+    1
+   ],
+   "face": "east"
+  }
+ ],
+ "fans": [],
+ "center": [
+  1.5,
+  1.0,
+  1.5
+ ]
+}

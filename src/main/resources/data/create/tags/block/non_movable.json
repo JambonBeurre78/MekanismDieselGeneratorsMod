@@ -1,0 +1,271 @@
+{
+ "values": [
+  "mekanismdieselgenerators:genset_radiator",
+  "mekanismdieselgenerators:genset_engine",
+  "mekanismdieselgenerators:genset_generator",
+  "mekanismdieselgenerators:genset_turbo",
+  "mekanismdieselgenerators:genset_gen_blower",
+  "mekanismdieselgenerators:genset_control_cabinet",
+  "mekanismdieselgenerators:genset12_radiator12",
+  "mekanismdieselgenerators:genset12_engine12",
+  "mekanismdieselgenerators:genset12_generator12",
+  "mekanismdieselgenerators:genset8_radiator8",
+  "mekanismdieselgenerators:genset8_engine8",
+  "mekanismdieselgenerators:genset8_generator8",
+  "mekanismdieselgenerators:genset6_radiator6",
+  "mekanismdieselgenerators:genset6_engine6",
+  "mekanismdieselgenerators:genset6_generator6",
+  "mekanismdieselgenerators:petrol8_radiator88",
+  "mekanismdieselgenerators:petrol8_engine88",
+  "mekanismdieselgenerators:petrol8_generator88",
+  "mekanismdieselgenerators:petrol6_radiator66",
+  "mekanismdieselgenerators:petrol6_engine66",
+  "mekanismdieselgenerators:petrol6_generator66",
+  "mekanismdieselgenerators:petrol4_radiator44",
+  "mekanismdieselgenerators:petrol4_engine44",
+  "mekanismdieselgenerators:petrol4_generator44",
+  "mekanismdieselgenerators:petrol3_petrol3",
+  "mekanismdieselgenerators:heli_heli",
+  "mekanismdieselgenerators:turbine_t_encl",
+  "mekanismdieselgenerators:turbine_t_filter",
+  "mekanismdieselgenerators:turbine_t_hrsg",
+  "mekanismdieselgenerators:turbine_t_alt",
+  "mekanismdieselgenerators:marine6_m_frame",
+  "mekanismdieselgenerators:marine6_m_scav",
+  "mekanismdieselgenerators:marine6_m_cyl",
+  "mekanismdieselgenerators:marine6_m_exh",
+  "mekanismdieselgenerators:marine6_m_alt",
+  "mekanismdieselgenerators:digester_digester",
+  "mekanismdieselgenerators:cooltower_cooltower",
+  "mekanismdieselgenerators:motor_motor",
+  {
+   "id": "mekanismdieselgenerators:motor_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:motor_m_motor_m",
+  {
+   "id": "mekanismdieselgenerators:motor_m_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:motor_xl_motor_xl",
+  {
+   "id": "mekanismdieselgenerators:motor_xl_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:tdi_tdi",
+  {
+   "id": "mekanismdieselgenerators:tdi_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:petrolunit_petrolunit",
+  {
+   "id": "mekanismdieselgenerators:petrolunit_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:w50_w50",
+  "mekanismdieselgenerators:separator_separator",
+  {
+   "id": "mekanismdieselgenerators:separator_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:radiator_radiator",
+  {
+   "id": "mekanismdieselgenerators:radiator_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:furnace_furnace",
+  {
+   "id": "mekanismdieselgenerators:furnace_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:column_column",
+  "mekanismdieselgenerators:vacuum_column_vacuum_column",
+  "mekanismdieselgenerators:vacuum_pump_vacuum_pump",
+  {
+   "id": "mekanismdieselgenerators:vacuum_pump_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:flare_flare",
+  "mekanismdieselgenerators:coker_coker",
+  {
+   "id": "mekanismdieselgenerators:coker_drive_end",
+   "required": false
+  },
+  {
+   "id": "mekanismdieselgenerators:coker_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:hydrotreater_hydrotreater",
+  "mekanismdieselgenerators:reformer_reformer",
+  "mekanismdieselgenerators:recycle_compressor_recycle_compressor",
+  {
+   "id": "mekanismdieselgenerators:recycle_compressor_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:claus_claus",
+  {
+   "id": "mekanismdieselgenerators:claus_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:storage_tank_storage_tank",
+  "mekanismdieselgenerators:blending_blending",
+  {
+   "id": "mekanismdieselgenerators:blending_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:fcc_fcc",
+  {
+   "id": "mekanismdieselgenerators:fcc_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:lube_separator_lube_separator",
+  {
+   "id": "mekanismdieselgenerators:lube_separator_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:fuel_purifier_fuel_purifier",
+  {
+   "id": "mekanismdieselgenerators:fuel_purifier_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:fuel_booster_fuel_booster",
+  {
+   "id": "mekanismdieselgenerators:fuel_booster_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_topdrive_ofs_topdrive",
+  {
+   "id": "mekanismdieselgenerators:ofs_topdrive_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_drawworks_ofs_drawworks",
+  {
+   "id": "mekanismdieselgenerators:ofs_drawworks_drive_end",
+   "required": false
+  },
+  {
+   "id": "mekanismdieselgenerators:ofs_drawworks_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_mud_pump_ofs_mud_pump",
+  {
+   "id": "mekanismdieselgenerators:ofs_mud_pump_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_mud_system_ofs_mud_system",
+  {
+   "id": "mekanismdieselgenerators:ofs_mud_system_drive_end",
+   "required": false
+  },
+  {
+   "id": "mekanismdieselgenerators:ofs_mud_system_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_bop_ofs_bop",
+  "mekanismdieselgenerators:ofs_accumulator_ofs_accumulator",
+  {
+   "id": "mekanismdieselgenerators:ofs_accumulator_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_xmas_tree_ofs_xmas_tree",
+  "mekanismdieselgenerators:ofs_manifold_ofs_manifold",
+  "mekanismdieselgenerators:ofs_hp_separator_ofs_hp_separator",
+  "mekanismdieselgenerators:ofs_lp_separator_ofs_lp_separator",
+  "mekanismdieselgenerators:ofs_test_separator_ofs_test_separator",
+  "mekanismdieselgenerators:ofs_centrifuge_ofs_centrifuge",
+  {
+   "id": "mekanismdieselgenerators:ofs_centrifuge_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_metering_ofs_metering",
+  "mekanismdieselgenerators:ofs_pig_launcher_ofs_pig_launcher",
+  "mekanismdieselgenerators:ofs_compressor_train_ofs_compressor_train",
+  "mekanismdieselgenerators:ofs_glycol_ofs_glycol",
+  "mekanismdieselgenerators:ofs_ko_drum_ofs_ko_drum",
+  "mekanismdieselgenerators:ofs_lift_pump_ofs_lift_pump",
+  {
+   "id": "mekanismdieselgenerators:ofs_lift_pump_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_deaerator_ofs_deaerator",
+  {
+   "id": "mekanismdieselgenerators:ofs_deaerator_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_injection_pump_ofs_injection_pump",
+  {
+   "id": "mekanismdieselgenerators:ofs_injection_pump_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:ofs_hydrocyclones_ofs_hydrocyclones",
+  "mekanismdieselgenerators:ofs_fresh_water_ofs_fresh_water",
+  {
+   "id": "mekanismdieselgenerators:ofs_fresh_water_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:amine_unit_amine_unit",
+  {
+   "id": "mekanismdieselgenerators:amine_unit_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:sour_water_stripper_sour_water_stripper",
+  "mekanismdieselgenerators:gas_plant_gas_plant",
+  {
+   "id": "mekanismdieselgenerators:gas_plant_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:hydrogen_plant_hydrogen_plant",
+  {
+   "id": "mekanismdieselgenerators:hydrogen_plant_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:isomerisation_isomerisation",
+  "mekanismdieselgenerators:sulfur_granulator_sulfur_granulator",
+  {
+   "id": "mekanismdieselgenerators:sulfur_granulator_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:steam_plant_steam_plant",
+  {
+   "id": "mekanismdieselgenerators:steam_plant_drive_end",
+   "required": false
+  },
+  {
+   "id": "mekanismdieselgenerators:steam_plant_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:loading_arm_loading_arm",
+  {
+   "id": "mekanismdieselgenerators:loading_arm_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:waste_water_treatment_waste_water_treatment",
+  {
+   "id": "mekanismdieselgenerators:waste_water_treatment_drive_end",
+   "required": false
+  },
+  {
+   "id": "mekanismdieselgenerators:waste_water_treatment_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:hydrocracker_hydrocracker",
+  {
+   "id": "mekanismdieselgenerators:hydrocracker_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:alkylation_alkylation",
+  {
+   "id": "mekanismdieselgenerators:alkylation_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:kerosene_hydrotreater_kerosene_hydrotreater",
+  "mekanismdieselgenerators:tail_gas_unit_tail_gas_unit",
+  "mekanismdieselgenerators:steam_boiler_steam_boiler",
+  {
+   "id": "mekanismdieselgenerators:steam_boiler_drive_end",
+   "required": false
+  },
+  "mekanismdieselgenerators:steam_turbine_steam_turbine",
+  "mekanismdieselgenerators:steam_condenser_steam_condenser"
+ ]
+}
