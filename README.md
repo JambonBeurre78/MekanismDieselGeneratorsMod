@@ -1,1 +1,1 @@
-# MekanismDieselGenerators-public
+# MekanismDieselGeneratorsMod
